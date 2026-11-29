@@ -234,10 +234,11 @@ body.dk.sc .top{background:transparent;-webkit-backdrop-filter:none;backdrop-fil
 
 /* ---------- pie: 404/GROWTH gigante que se desvanece ---------- */
 .foot{position:relative;z-index:1;max-width:1180px;margin:70px auto 0;padding:0 var(--gutr) calc(30px + env(safe-area-inset-bottom,0px)) var(--gut);text-align:center}
-.foot svg{display:block;width:100%;height:auto}
-.foot text{font:800 160px var(--font);letter-spacing:-.04em;fill:url(#gF)}
+/* grabado hacia dentro: la letra es un hueco en la página (sombra interior arriba, luz en la pared de abajo y en el borde de fuera) */
+.foot svg{display:block;width:100%;height:auto;overflow:visible;-webkit-mask-image:linear-gradient(#000 30%,rgba(0,0,0,.18) 100%);mask-image:linear-gradient(#000 30%,rgba(0,0,0,.18) 100%)}
+.foot text{font:800 160px var(--font);letter-spacing:-.04em;fill:#E3E8DF;filter:url(#deb)}
 .foot p{margin:4px 0 0;color:var(--mute);font-size:13.5px}
-body.dk .foot text{fill:url(#gFd)}
+body.dk .foot text{fill:#0F302A;filter:url(#debd)}
 body.dk .foot p{color:#A9CDBE}
 
 #toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:40;background:var(--forest);color:var(--lime);padding:11px 18px;border-radius:99px;font-size:14.5px;font-weight:600;transition:opacity .25s ease,transform .25s ease;box-shadow:0 12px 30px -12px rgba(0,0,0,.45);white-space:nowrap}
@@ -277,13 +278,13 @@ body.dk .foot p{color:#A9CDBE}
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <linearGradient id="gG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FD3B6"/><stop offset="1" stop-color="#2E7A64"/></linearGradient>
-<linearGradient id="gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B2B26" stop-opacity=".9"/><stop offset="1" stop-color="#0B2B26" stop-opacity="0"/></linearGradient>
-<linearGradient id="gFd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D4F27A" stop-opacity=".85"/><stop offset="1" stop-color="#D4F27A" stop-opacity="0"/></linearGradient>
+<filter id="deb" x="-4%" y="-25%" width="108%" height="150%" color-interpolation-filters="sRGB"><feComponentTransfer in="SourceAlpha" result="inv"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer><feOffset in="inv" dy="6" result="o1"/><feGaussianBlur in="o1" stdDeviation="4.5" result="b1"/><feFlood flood-color="#0B2B26" flood-opacity="0.42"/><feComposite in2="b1" operator="in"/><feComposite in2="SourceAlpha" operator="in" result="sh"/><feOffset in="inv" dy="1.6" result="o3"/><feGaussianBlur in="o3" stdDeviation=".6" result="b3"/><feFlood flood-color="#0B2B26" flood-opacity="0.46"/><feComposite in2="b3" operator="in"/><feComposite in2="SourceAlpha" operator="in" result="sh2"/><feOffset in="inv" dy="-2.2" result="o2"/><feGaussianBlur in="o2" stdDeviation="1.4" result="b2"/><feFlood flood-color="#FFFFFF" flood-opacity="0.95"/><feComposite in2="b2" operator="in"/><feComposite in2="SourceAlpha" operator="in" result="hl"/><feOffset in="SourceAlpha" dy="1.8" result="o4"/><feGaussianBlur in="o4" stdDeviation=".7" result="b4"/><feFlood flood-color="#FFFFFF" flood-opacity="1"/><feComposite in2="b4" operator="in"/><feComposite in2="SourceAlpha" operator="out" result="rm"/><feMerge><feMergeNode in="rm"/><feMergeNode in="SourceGraphic"/><feMergeNode in="sh"/><feMergeNode in="sh2"/><feMergeNode in="hl"/></feMerge></filter>
+<filter id="debd" x="-4%" y="-25%" width="108%" height="150%" color-interpolation-filters="sRGB"><feComponentTransfer in="SourceAlpha" result="inv"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer><feOffset in="inv" dy="6" result="o1"/><feGaussianBlur in="o1" stdDeviation="4.5" result="b1"/><feFlood flood-color="#000000" flood-opacity="0.6"/><feComposite in2="b1" operator="in"/><feComposite in2="SourceAlpha" operator="in" result="sh"/><feOffset in="inv" dy="1.6" result="o3"/><feGaussianBlur in="o3" stdDeviation=".6" result="b3"/><feFlood flood-color="#000000" flood-opacity="0.83"/><feComposite in2="b3" operator="in"/><feComposite in2="SourceAlpha" operator="in" result="sh2"/><feOffset in="inv" dy="-2.2" result="o2"/><feGaussianBlur in="o2" stdDeviation="1.4" result="b2"/><feFlood flood-color="#7FD3B6" flood-opacity="0.35"/><feComposite in2="b2" operator="in"/><feComposite in2="SourceAlpha" operator="in" result="hl"/><feOffset in="SourceAlpha" dy="1.8" result="o4"/><feGaussianBlur in="o4" stdDeviation=".7" result="b4"/><feFlood flood-color="#7FD3B6" flood-opacity="0.22"/><feComposite in2="b4" operator="in"/><feComposite in2="SourceAlpha" operator="out" result="rm"/><feMerge><feMergeNode in="rm"/><feMergeNode in="SourceGraphic"/><feMergeNode in="sh"/><feMergeNode in="sh2"/><feMergeNode in="hl"/></feMerge></filter>
 </defs></svg>
 <div class="sky" aria-hidden="true"></div>
 <header class="top anim" id="top"><div class="in"><a class="brand" href="#" aria-label="404 Growth, inicio"><span class="badge"><svg viewBox="20 60 362 280" aria-hidden="true"><g class="w" transform="skewX(-12) translate(52 0)"><rect class="s" pathLength="1" x="140" y="90" width="120" height="220" rx="60"/><path class="s s2" pathLength="1" d="M155.1 110.2 L40 240 L140 240"/><path class="s s3" pathLength="1" d="M244.9 110.2 L360 240 L260 240"/></g></svg></span><span class="wm"><b>404</b><i>Growth</i></span></a><nav id="nav"></nav></div></header>
 <main id="app"><p class="ld">Cargando…</p></main>
-<footer class="foot" aria-hidden="true"><svg viewBox="0 0 1000 150"><text x="500" y="128" text-anchor="middle" textLength="990" lengthAdjust="spacingAndGlyphs">404/GROWTH</text></svg><p>Growth es el programa de 404 Growth · Hecho por Christian Silva</p></footer>
+<footer class="foot" aria-hidden="true"><svg viewBox="0 -10 1000 162"><text x="500" y="128" text-anchor="middle" textLength="990" lengthAdjust="spacingAndGlyphs">404/GROWTH</text></svg><p>Growth es el programa de 404 Growth · Hecho por Christian Silva</p></footer>
 <div id="toast" role="status" aria-live="polite"></div>
 <script>
 (function(){'use strict';

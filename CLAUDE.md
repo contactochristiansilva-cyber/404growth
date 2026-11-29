@@ -488,6 +488,7 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
     - portada en una tarjeta verde bosque con el 404 grande de fondo, el anillo del % visto y las cifras: vídeos vistos, tareas hechas, categorías completadas y el tiempo que le queda;
     - cada categoría lleva su estado (Por empezar, En curso, Completada o Muy pronto), su anillo con el %, un tramo por vídeo (visto, a medias o sin publicar), vistos, tareas, minutos y «Sigue con / Empieza por / Repasar» el vídeo que toca. Arriba se filtran por estado;
     - entrar y «sin acceso» van sobre fondo verde bosque, y abajo va «404/GROWTH» gigante que se desvanece, como en la portada.
+    - **el «404/GROWTH» del pie va grabado hacia dentro** (v86c, Chris: «profundidad inversa, metido hacia adentro y la página por fuera»): letra un poco más oscura que el fondo con el filtro SVG `#deb` (sombra interior arriba, luz en la pared de abajo y un borde claro debajo de la letra) y `#debd` en los fondos verdes; se desvanece con `mask-image`. Solo sombras, sin imágenes.
 - **Admin › Growth** (grupo Clientes, `/admin#growth`, vista `vGrowth`, API `growthApi`):
   - pestaña «Vídeos»: las categorías (nombre y frase editables) con sus vídeos, y «+ Vídeo». En cada vídeo se editan título, categoría, orden, descripción, tarea, material y si se ve; se sube o se quita el vídeo, y se borra pidiendo un segundo clic;
   - el vídeo se sube a R2 (binding `TV`, bucket 404growth-talento, carpeta `growth/<id>/`) en partes de 16 MiB, hasta 4 GB. La duración, las medidas y la portada (fotograma del segundo 3, `poster.jpg`) las saca el navegador al subirlo; por eso `media-src` del admin admite `blob:`;
@@ -499,7 +500,7 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
   - Pruebas en `test/`: `t_v86.mjs` (62 comprobaciones de la API) y `ui86.cjs` con `SERVE=1 node srv86.mjs` (39 en Chromium: entrar, el saludo, la cabecera sin línea, subir un vídeo desde el admin, verlo entero, que saltar al final no cuente, y sin scroll lateral a 390 y 1440 px).
   - `demo86.cjs` (con `GROWTH_HTML=../growth.html SERVE=1 node srv86.mjs`, que sirve la página sin volver a parchear) saca capturas con 3 categorías con vídeo y progreso.
   - Necesitan `w86mod.mjs` (el worker + `export { DDL, MIGR, growthPublic, growthApi, gReady, kdf, ITER };`) y `muestra.webm` (`ffmpeg -f lavfi -i testsrc2=size=1280x720:rate=25 -f lavfi -i sine -t 6 -c:v libvpx-vp9 -c:a libopus muestra.webm`).
-- En el Mac: admin 9f008c7fd93d4d71 (v86b), que lleva también la v85. Copias de antes: `anterior/worker-v85-29nov-antes-growth.js` y `anterior/admin-wrangler-29nov-antes-growth.jsonc`; fuentes en `fuentes-v86/`. Falta `subir.command`.
+- En el Mac: admin b4b01e339f219590 (v86c), que lleva también la v85. Copias de antes: `anterior/worker-v85-29nov-antes-growth.js` y `anterior/admin-wrangler-29nov-antes-growth.jsonc`; fuentes en `fuentes-v86/`. Falta `subir.command`.
 
 ## Contabilidad › Archivos (admin v70, 13/11/2026)
 
