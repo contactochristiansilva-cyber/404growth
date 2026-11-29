@@ -472,6 +472,29 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
 - `tools/cobros/v85/` (`br_server.js`, `patch_v85.py <worker> <salida>`) y prueba `test/t_v85.mjs` (17 comprobaciones; necesita `w85mod.mjs` = el worker + `export { billRemind, brParts, DDL, getMeta, setMeta };`).
 - En el Mac: admin c67935043609c38b (copia de antes en `anterior/worker-v84-27nov-antes-avisos-mensualidades.js`, fuentes en `fuentes-v85/`). Falta `subir.command`.
 
+## Growth: la plataforma de vídeos para clientes (admin v86, 29/11/2026)
+
+- Chris (29/11/2026): el upsell pasa de gestionar paid media a un programa en vídeo. Es una plataforma con vídeos grabados por él, ordenados por categorías, y al vender se da acceso. El plan está en el doc «La Trastienda 404 · el nuevo upsell» (claude.ai/artifact/Mg9kSbPyyrv7hpPyBhsYTs).
+- **Las categorías se llaman tal cual son** (Chris: «no quiero que le pongas esos nombres»). Nada de nombres inventados como «El escaparate» o «La caja». Son 15: Primeros pasos, Branding, Posicionamiento en el mercado, Tráfico orgánico, Paid media, Cómo grabar anuncios, Anuncios ganadores, Lanzamientos, Conversión, Email marketing y fidelización, Campañas del año, Números y rentabilidad, Logística y atención al cliente, IA para tu tienda y Casos reales.
+  - Entran ya con 79 vídeos planificados (`G_SEED`, una sola vez, meta `growth_seed1`). Los que no tienen vídeo salen como «Muy pronto».
+- **404growth.com/growth** (worker del admin, rutas `404growth.com/growth*` y www en `admin/wrangler.jsonc`; `growthPublic`, página `PAGES.growth`):
+  - se entra con el email y la contraseña del portal (`/growth/api/login` = `login(…, "client")`; la cookie vale para toda la web). El admin la ve entera;
+  - un cliente entra si su ficha tiene fila en `gacc` (`until` = fecha o '' sin límite). Si no tiene acceso o le ha caducado, ve un aviso con un botón de WhatsApp a Chris. La primera vez que entra, a Chris le llega un aviso push;
+  - lo que ve: inicio («Hola, Ana», su progreso y «Tu siguiente vídeo»), las categorías, cada categoría y cada vídeo con descripción, «Tu tarea» (casilla «Hecho»), «Material» (enlaces https) y anterior/siguiente. Retoma donde lo dejó;
+  - **«visto» = 90 % de los segundos reproducidos de verdad**, sumados entre visitas en ese navegador (`localStorage g404w:<id>`). Saltar al final no cuenta;
+  - aspecto: el del admin (fondo #F6F7F3 con salvia, cristal solo en el ordenador, negro para lo importante, SF Pro).
+- **Admin › Growth** (grupo Clientes, `/admin#growth`, vista `vGrowth`, API `growthApi`):
+  - pestaña «Vídeos»: las categorías (nombre y frase editables) con sus vídeos, y «+ Vídeo». En cada vídeo se editan título, categoría, orden, descripción, tarea, material y si se ve; se sube o se quita el vídeo, y se borra pidiendo un segundo clic;
+  - el vídeo se sube a R2 (binding `TV`, bucket 404growth-talento, carpeta `growth/<id>/`) en partes de 16 MiB, hasta 4 GB. La duración, las medidas y la portada (fotograma del segundo 3, `poster.jpg`) las saca el navegador al subirlo; por eso `media-src` del admin admite `blob:`;
+  - formato: mejor MP4 (H.264). Los .mov del iPhone en HEVC solo se ven bien en Safari;
+  - pestaña «Acceso de clientes»: 90 días, 1 año, sin límite o quitar, por cliente. Enseña cuántos vídeos ha visto, cuántas tareas ha hecho y cuándo entró. Un cliente sin usuario del portal sale avisado: así no puede entrar.
+- Tablas: `gcat`, `gles`, `gprog` (por usuario: `pct`, `pos`, `seen`, `done`) y `gacc` (se crean solas con `gReady`).
+- Falta todavía: cobrar la cuota y cerrar el acceso solos, abrir los vídeos por días, el buscador y el alta para quien no es cliente.
+- Fuentes en `tools/growth/v86/`: `growth_server.js`, `growth.html`, `growth_client.js` y `patch_v86.py <worker> <salida> [wrangler.jsonc]`.
+  - Pruebas en `test/`: `t_v86.mjs` (62 comprobaciones de la API) y `ui86.cjs` con `SERVE=1 node srv86.mjs` (32 en Chromium: entrar, subir un vídeo desde el admin, verlo entero, que saltar al final no cuente, y sin scroll lateral a 390 y 1440 px).
+  - Necesitan `w86mod.mjs` (el worker + `export { DDL, MIGR, growthPublic, growthApi, gReady, kdf, ITER };`) y `muestra.webm` (`ffmpeg -f lavfi -i testsrc2=size=1280x720:rate=25 -f lavfi -i sine -t 6 -c:v libvpx-vp9 -c:a libopus muestra.webm`).
+- En el Mac: admin 1a54d2a3a5dcc0a3, que lleva también la v85. Copias de antes: `anterior/worker-v85-29nov-antes-growth.js` y `anterior/admin-wrangler-29nov-antes-growth.jsonc`; fuentes en `fuentes-v86/`. Falta `subir.command`.
+
 ## Contabilidad › Archivos (admin v70, 13/11/2026)
 
 - Chris pidió «una carpeta donde suba archivos de mi ordenador importantes a tener ahí siempre guardados». Es la cuarta pestaña de Contabilidad, «Archivos» (`/admin#archivos`).
