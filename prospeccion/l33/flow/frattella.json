@@ -1,0 +1,44 @@
+{
+ "slug": "frattella",
+ "msgs": [
+  {
+   "ids": [
+    "h",
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "refs": [
+    "frattella-03.jpg",
+    "frattella-18.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional female fashion model (a elegant Spanish woman in her fifties). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «h» (formato 16:9, sin referencia, aplica la REGLA A): An elegant Spanish woman in her fifties wearing a grey speckled tweed jacket with a long necklace, a white top and a long pleated black skirt from the reference, walking at a modern street of the centre of Lleida, Spain, with plane trees, golden hour. One single continuous photograph, never a split screen, diptych, panel or collage. The subject stands in the right third of the frame and the same scene continues to the left, softly out of focus and calm, with room for a headline. Wide editorial campaign image, cinematic natural light. IMAGEN 2 «p1» (formato 3:4, referencia frattella-03.jpg, aplica la REGLA B): E-commerce product photo of a rust orange high-neck knit jumper (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 3 «p2» (formato 3:4, sin referencia, aplica la REGLA B): E-commerce product photo of a camouflage print bomber jacket in khaki and brown (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 4 «p3» (formato 3:4, sin referencia, aplica la REGLA B): E-commerce product photo of wide brown and green checked trousers (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 5 «p4» (formato 3:4, referencia frattella-18.jpg, aplica la REGLA B): E-commerce product photo of a crochet waistcoat in black and cream (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail."
+  },
+  {
+   "ids": [
+    "p5",
+    "p6",
+    "l1",
+    "l2",
+    "b"
+   ],
+   "refs": [
+    "frattella-10.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional female fashion model (a elegant Spanish woman in her fifties). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA C: Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «p5» (formato 3:4, sin referencia, aplica la REGLA A): E-commerce product photo of a long chunky necklace with amber and wooden beads (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 2 «p6» (formato 3:4, sin referencia, aplica la REGLA B): E-commerce product photo for a fashion boutique: a model wearing a multicoloured striped knit jumper in grey, rust and teal from the reference, standing naturally, framed from just above the lips (face cropped at the mouth) down to the shoes so the whole outfit is visible, centred, on a seamless warm light (#ECE7E0) studio background with a soft natural floor shadow, soft diffused daylight from the left. IMAGEN 3 «l1» (formato 3:4, sin referencia, aplica la REGLA B): Lifestyle fashion photo: a model wearing a woman with grey curly hair in a green knit jumper and a purple midi skirt in a modern boutique from the reference, candid and relaxed in a sunny street of Lleida, Spain, natural light, framed from the knees up, editorial, shallow depth of field. IMAGEN 4 «l2» (formato 3:4, sin referencia, aplica la REGLA B): Lifestyle fashion photo: a model wearing a clothes rail with a rust jumper, checked trousers and a leather bag, close up from the reference, candid and relaxed in a sunny street of Lleida, Spain, natural light, framed from the knees up, editorial, shallow depth of field. IMAGEN 5 «b» (formato 16:9, referencia frattella-10.jpg, aplica la REGLA C): Wide interior photo: the inside of a modern boutique with a light wooden floor, a black metal staircase, yellow armchairs and white shelves with bags and shoes, no people, no text, inspired by the reference, photographed like a design magazine, beautiful natural light, inviting and tidy. One single continuous photograph, never a split screen or collage."
+  }
+ ],
+ "K": {
+  "h": "An elegant Spanish woman in her fifties wearing a grey speck",
+  "p1": "E-commerce product photo of a rust orange high-neck knit jum",
+  "p2": "E-commerce product photo of a camouflage print bomber jacket",
+  "p3": "E-commerce product photo of wide brown and green checked tro",
+  "p4": "E-commerce product photo of a crochet waistcoat in black and",
+  "p5": "E-commerce product photo of a long chunky necklace with ambe",
+  "p6": "E-commerce product photo for a fashion boutique: a model wea",
+  "l1": "Lifestyle fashion photo: a model wearing a woman with grey c",
+  "l2": "Lifestyle fashion photo: a model wearing a clothes rail with",
+  "b": "Wide interior photo: the inside of a modern boutique with a "
+ }
+}
