@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Auro Boutique",
+ "ig": "auro.lopez.boutique",
+ "f": 3482,
+ "city": "Los Palacios y Villafranca",
+ "cityfull": "Los Palacios y Villafranca (Sevilla)",
+ "address": "",
+ "logo": {
+  "text": "Auro Boutique"
+ },
+ "cats": [
+  [
+   "Pantalones",
+   "p1"
+  ],
+  [
+   "Vestidos",
+   "p2"
+  ],
+  [
+   "Chaquetas",
+   "p3"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Pantalón de cebra"
+  },
+  {
+   "id": "p2",
+   "name": "Vestido de encaje"
+  },
+  {
+   "id": "p3",
+   "name": "Chaqueta de borrego"
+  },
+  {
+   "id": "p4",
+   "name": "Falda de piel"
+  },
+  {
+   "id": "p5",
+   "name": "Chaqueta con pelo"
+  },
+  {
+   "id": "p6",
+   "name": "Blusa burdeos"
+  }
+ ],
+ "theme": {}
+}

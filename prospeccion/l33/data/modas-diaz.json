@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Modas Díaz",
+ "ig": "modasdiazz",
+ "f": 2756,
+ "city": "Vila-seca",
+ "cityfull": "Vila-seca (Tarragona)",
+ "address": "",
+ "logo": {
+  "text": "Modas Díaz"
+ },
+ "cats": [
+  [
+   "Abrigos",
+   "p1"
+  ],
+  [
+   "Botines",
+   "p3"
+  ],
+  [
+   "Jerseys",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Abrigo corto"
+  },
+  {
+   "id": "p2",
+   "name": "Plumífero largo"
+  },
+  {
+   "id": "p3",
+   "name": "Botín marrón"
+  },
+  {
+   "id": "p4",
+   "name": "Jersey gris"
+  },
+  {
+   "id": "p5",
+   "name": "Jersey rojo"
+  },
+  {
+   "id": "p6",
+   "name": "Pantalón deportivo"
+  }
+ ],
+ "theme": {}
+}

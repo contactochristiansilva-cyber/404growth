@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "La Vie",
+ "ig": "lavievinaros",
+ "f": 2725,
+ "city": "Vinaròs",
+ "cityfull": "Vinaròs (Castellón)",
+ "address": "",
+ "logo": {
+  "text": "La Vie"
+ },
+ "cats": [
+  [
+   "Blusas",
+   "p1"
+  ],
+  [
+   "Conjuntos",
+   "p2"
+  ],
+  [
+   "Vestidos",
+   "p3"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Blusa de cuadros"
+  },
+  {
+   "id": "p2",
+   "name": "Conjunto crema"
+  },
+  {
+   "id": "p3",
+   "name": "Vestido estampado"
+  },
+  {
+   "id": "p4",
+   "name": "Conjunto coral"
+  },
+  {
+   "id": "p5",
+   "name": "Vestido rojo"
+  },
+  {
+   "id": "p6",
+   "name": "Pantalón de topos"
+  }
+ ],
+ "theme": {}
+}

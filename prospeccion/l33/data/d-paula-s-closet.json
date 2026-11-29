@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "D'Paula's Closet",
+ "ig": "dpaulascloset",
+ "f": 6947,
+ "city": "Las Torres de Cotillas",
+ "cityfull": "Las Torres de Cotillas (Murcia)",
+ "address": "",
+ "logo": {
+  "text": "D'Paula's Closet"
+ },
+ "cats": [
+  [
+   "Bolsos",
+   "p1"
+  ],
+  [
+   "Jerseys",
+   "p2"
+  ],
+  [
+   "Conjuntos",
+   "p3"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Bolso de ante"
+  },
+  {
+   "id": "p2",
+   "name": "Jersey rosa"
+  },
+  {
+   "id": "p3",
+   "name": "Conjunto de rayas"
+  },
+  {
+   "id": "p4",
+   "name": "Top rojo"
+  },
+  {
+   "id": "p5",
+   "name": "Traje burdeos"
+  },
+  {
+   "id": "p6",
+   "name": "Conjunto gris"
+  }
+ ],
+ "theme": {}
+}

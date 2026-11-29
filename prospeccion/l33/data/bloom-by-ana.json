@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Bloom by Ana",
+ "ig": "bloombyana1",
+ "f": 2014,
+ "city": "Prado del Rey",
+ "cityfull": "Prado del Rey (Cádiz)",
+ "address": "",
+ "logo": {
+  "text": "Bloom by Ana"
+ },
+ "cats": [
+  [
+   "Chaquetas",
+   "p1"
+  ],
+  [
+   "Jerseys",
+   "p3"
+  ],
+  [
+   "Vestidos",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Blazer de piel"
+  },
+  {
+   "id": "p2",
+   "name": "Chaqueta leopardo"
+  },
+  {
+   "id": "p3",
+   "name": "Polar crema"
+  },
+  {
+   "id": "p4",
+   "name": "Jersey de rayas"
+  },
+  {
+   "id": "p5",
+   "name": "Vestido cruzado"
+  },
+  {
+   "id": "p6",
+   "name": "Vestido de punto"
+  }
+ ],
+ "theme": {}
+}

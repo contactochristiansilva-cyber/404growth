@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Las Ideas de Sandra",
+ "ig": "lasideasdsandra",
+ "f": 1794,
+ "city": "Manzanilla",
+ "cityfull": "Manzanilla (Huelva)",
+ "address": "",
+ "logo": {
+  "text": "Las Ideas de Sandra"
+ },
+ "cats": [
+  [
+   "Botines",
+   "p1"
+  ],
+  [
+   "Bolsos",
+   "p3"
+  ],
+  [
+   "Faldas",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Botín calcetín"
+  },
+  {
+   "id": "p2",
+   "name": "Botín marrón"
+  },
+  {
+   "id": "p3",
+   "name": "Bolso de coco"
+  },
+  {
+   "id": "p4",
+   "name": "Falda de leopardo"
+  },
+  {
+   "id": "p5",
+   "name": "Pantalón de cebra"
+  },
+  {
+   "id": "p6",
+   "name": "Chaqueta estampada"
+  }
+ ],
+ "theme": {}
+}

@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Merche Moda",
+ "ig": "merche_moda",
+ "f": 2172,
+ "city": "Polinyà",
+ "cityfull": "Polinyà (Barcelona)",
+ "address": "",
+ "logo": {
+  "text": "Merche Moda"
+ },
+ "cats": [
+  [
+   "Jerseys",
+   "p1"
+  ],
+  [
+   "Chalecos",
+   "p2"
+  ],
+  [
+   "Vaqueros",
+   "p3"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Jersey de pico"
+  },
+  {
+   "id": "p2",
+   "name": "Chaleco de borrego"
+  },
+  {
+   "id": "p3",
+   "name": "Vaquero ancho"
+  },
+  {
+   "id": "p4",
+   "name": "Jersey de punto"
+  },
+  {
+   "id": "p5",
+   "name": "Jersey de rombos"
+  },
+  {
+   "id": "p6",
+   "name": "Jersey con tachas"
+  }
+ ],
+ "theme": {}
+}

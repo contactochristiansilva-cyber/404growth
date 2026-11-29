@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Dolores Mesa Boutique",
+ "ig": "doloresmesaboutique",
+ "f": 2051,
+ "city": "Écija",
+ "cityfull": "Écija (Sevilla)",
+ "address": "",
+ "logo": {
+  "text": "Dolores Mesa Boutique"
+ },
+ "cats": [
+  [
+   "Jerseys",
+   "p1"
+  ],
+  [
+   "Bolsos",
+   "p2"
+  ],
+  [
+   "Faldas",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Jersey de topos"
+  },
+  {
+   "id": "p2",
+   "name": "Bolso de coco"
+  },
+  {
+   "id": "p3",
+   "name": "Blusa de cuadros"
+  },
+  {
+   "id": "p4",
+   "name": "Falda de piel"
+  },
+  {
+   "id": "p5",
+   "name": "Poncho de punto"
+  },
+  {
+   "id": "p6",
+   "name": "Jersey de volante"
+  }
+ ],
+ "theme": {}
+}

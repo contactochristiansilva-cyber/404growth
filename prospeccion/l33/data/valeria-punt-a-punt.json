@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Valeria Punt a Punt",
+ "ig": "valeriapuntapunt",
+ "f": 2376,
+ "city": "Ontinyent",
+ "cityfull": "Ontinyent (Valencia)",
+ "address": "",
+ "logo": {
+  "text": "Valeria Punt a Punt"
+ },
+ "cats": [
+  [
+   "Conjuntos",
+   "p2"
+  ],
+  [
+   "Blusas",
+   "p3"
+  ],
+  [
+   "Vestidos",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Chaqueta de borrego"
+  },
+  {
+   "id": "p2",
+   "name": "Conjunto de punto"
+  },
+  {
+   "id": "p3",
+   "name": "Blusa de leopardo"
+  },
+  {
+   "id": "p4",
+   "name": "Blusa verde"
+  },
+  {
+   "id": "p5",
+   "name": "Blusa con lazada"
+  },
+  {
+   "id": "p6",
+   "name": "Vestido plisado"
+  }
+ ],
+ "theme": {}
+}

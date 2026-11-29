@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Mónica Guiyo",
+ "ig": "monicaguiyo",
+ "f": 2724,
+ "city": "Vigo",
+ "cityfull": "Vigo",
+ "address": "",
+ "logo": {
+  "text": "Mónica Guiyo"
+ },
+ "cats": [
+  [
+   "Complementos",
+   "p2"
+  ],
+  [
+   "Jerseys",
+   "p3"
+  ],
+  [
+   "Chaquetas",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Bufanda de cuadros"
+  },
+  {
+   "id": "p2",
+   "name": "Pendientes hechos a mano"
+  },
+  {
+   "id": "p3",
+   "name": "Jersey de rayas"
+  },
+  {
+   "id": "p4",
+   "name": "Chaqueta teja"
+  },
+  {
+   "id": "p5",
+   "name": "Túnica de punto"
+  },
+  {
+   "id": "p6",
+   "name": "Jersey de rombos"
+  }
+ ],
+ "theme": {}
+}

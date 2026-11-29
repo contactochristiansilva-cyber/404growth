@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Sistercinas",
+ "ig": "sistercinasmodaycreaciones",
+ "f": 2252,
+ "city": "Ferrol",
+ "cityfull": "Ferrol (A Coruña)",
+ "address": "",
+ "logo": {
+  "text": "Sistercinas"
+ },
+ "cats": [
+  [
+   "Collares",
+   "p1"
+  ],
+  [
+   "Bolsos",
+   "p2"
+  ],
+  [
+   "Camisas",
+   "p3"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Collar hecho a mano"
+  },
+  {
+   "id": "p2",
+   "name": "Bolsos de piel"
+  },
+  {
+   "id": "p3",
+   "name": "Camisa de rayas"
+  },
+  {
+   "id": "p4",
+   "name": "Blusa estampada"
+  },
+  {
+   "id": "p5",
+   "name": "Pantalón de rayas"
+  },
+  {
+   "id": "p6",
+   "name": "Vestido de flores"
+  }
+ ],
+ "theme": {}
+}

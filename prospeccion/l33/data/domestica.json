@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Doméstica",
+ "ig": "domestica_plasencia",
+ "f": 2145,
+ "city": "Plasencia",
+ "cityfull": "Plasencia (Cáceres)",
+ "address": "",
+ "logo": {
+  "text": "Doméstica"
+ },
+ "cats": [
+  [
+   "Chaquetas",
+   "p1"
+  ],
+  [
+   "Jerseys",
+   "p2"
+  ],
+  [
+   "Blusas",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Chaqueta de pelo"
+  },
+  {
+   "id": "p2",
+   "name": "Jersey de grecas"
+  },
+  {
+   "id": "p3",
+   "name": "Conjunto de rayas"
+  },
+  {
+   "id": "p4",
+   "name": "Chaleco de ante"
+  },
+  {
+   "id": "p5",
+   "name": "Blusa de cachemir"
+  },
+  {
+   "id": "p6",
+   "name": "Americana camel"
+  }
+ ],
+ "theme": {}
+}

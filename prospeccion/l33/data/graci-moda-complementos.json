@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Graci Moda & Complementos",
+ "ig": "gracimodaycomplementos",
+ "f": 3419,
+ "city": "Puertollano y Valdepeñas",
+ "cityfull": "Puertollano y Valdepeñas (Ciudad Real)",
+ "address": "",
+ "logo": {
+  "text": "Graci Moda & Complementos"
+ },
+ "cats": [
+  [
+   "Chaquetas",
+   "p1"
+  ],
+  [
+   "Abrigos",
+   "p4"
+  ],
+  [
+   "Pantalones",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Chaqueta de pelo"
+  },
+  {
+   "id": "p2",
+   "name": "Top de flores"
+  },
+  {
+   "id": "p3",
+   "name": "Chaqueta encerada"
+  },
+  {
+   "id": "p4",
+   "name": "Gabardina gris"
+  },
+  {
+   "id": "p5",
+   "name": "Pantalón de topos"
+  },
+  {
+   "id": "p6",
+   "name": "Blusa satinada"
+  }
+ ],
+ "theme": {}
+}

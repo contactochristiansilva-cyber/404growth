@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Frattella",
+ "ig": "frattella_shop",
+ "f": 1926,
+ "city": "Lleida",
+ "cityfull": "Lleida",
+ "address": "",
+ "logo": {
+  "text": "Frattella"
+ },
+ "cats": [
+  [
+   "Jerseys",
+   "p1"
+  ],
+  [
+   "Chaquetas",
+   "p2"
+  ],
+  [
+   "Complementos",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Jersey teja"
+  },
+  {
+   "id": "p2",
+   "name": "Bomber camuflaje"
+  },
+  {
+   "id": "p3",
+   "name": "Pantalón de cuadros"
+  },
+  {
+   "id": "p4",
+   "name": "Chaleco de ganchillo"
+  },
+  {
+   "id": "p5",
+   "name": "Collar largo"
+  },
+  {
+   "id": "p6",
+   "name": "Jersey de rayas"
+  }
+ ],
+ "theme": {}
+}

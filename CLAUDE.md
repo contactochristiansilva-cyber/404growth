@@ -1473,6 +1473,20 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
   - `gen42.py` no rehace los `.webp` que ya existen en `out42/`: si se cambia una foto, borrar antes su `.webp`.
   - Las dos fotos de novia de Lenana (`l1`, `l2`) fallaron tres veces con «actividad inusual»; salieron al cambiar «bride»/«wedding dress» por «white lace gown» / «white satin gown». La `b` de Dizeño se rehízo «sin arcos».
 
+## Lote 49 (29/11/2026): 34 propuestas del scrapeo del 29/11 (perfil de las que más respondieron)
+
+- El scrapeo y sus filtros están en `prospeccion/scrapeo-29nov/revision.md`: moda o calzado, sin web, ya venden a distancia, 1.500–12.000 seguidores, activas, ciudad media o pueblo. Salieron 35, pero **Guapa (Burgos) ya estaba en el primer `SEED`** y alguien la quitó del CRM a mano: fuera (su propuesta, en `web117-404growth/_to_delete/guapa-burgos-29nov/`). Quedan 34.
+- Generador del lote 44–48: `l33/sel49.json`, `specs49.py`, `jobs44.py sel49.json > flow/q49.json` (385 fotos), `mkjobs.py`, `L33_AI=<fotos> gen37a.py` → `gen33v.py` → `gen42.py` (`out42/`). Miniaturas de WhatsApp con `og/wa_og45.py` y `render_mac.js` (`og-wa49/`).
+- **Flow (cuenta personal), lo nuevo:**
+  - la referencia se añade **por JS**: tras buscarla en el selector, `click()` en su `[role=option]` (función `__pick`). Así cada trabajo es una llamada de JS (`__gj(i)`: espera, escribe, busca y elige las referencias) y un clic real en enviar (1032, 685 en la ventana de 1470×745). Ya no hacen falta las teclas «Down Return»;
+  - de 12 a 13 trabajos por `browser_batch` (con 20 la herramienta da «did not respond in time», aunque el lote sigue en la página);
+  - con 7 s entre envíos, a los ~300 salió «actividad inusual» en unos 35 seguidos. Esos errores no se guardan: al recargar el proyecto desaparecen. Pasados ~20 minutos volvió a ir bien con 9 s entre envíos;
+  - en la página del proyecto las fotos están en una lista virtual: `img[data-media-id]` solo existe para las que se ven; para abrir la más nueva se baja la lista y se coge la primera.
+  - `file_upload` de Chrome solo acepta lo que está en `/mnt/user-data/uploads/…`: se manda al Mac con `device_commit_files` y se vuelve a subir con `device_stage_files`. Ojo: `device_commit_files` volvió a escribir un archivo viejo con el mismo nombre de `outputs`: nombre nuevo siempre.
+- Rehechas: Guts p2 y p6 y el hero (la palabra «boots» hace que salga solo el calzado), Love p6 (la camisa llevaba letras) y Mónica Guiyó p2 (los pendientes salían puestos en una modelo).
+- Revisadas con Playwright a 390 y 1440 px (las 70 páginas): sin scroll lateral, con «Los números», sin errores ni fotos rotas. Publicadas en el Mac (`web117-404growth`, con `p/<slug>/index.html` y `--wa.jpg`).
+- **CRM:** `SEED11_KEY = "seed_20261129"` / `SEED11` (undécima lista de `seedOnce`), con `slug`, `pageUrl`, `lotDay` 2026-12-01 (Sistercinas y Tintarella el 2026-12-02: Morriña y Valeria son de los mismos pueblos) y `order` 4001–4034 por puntuación. `waOk: false` en las que no publican el número como WhatsApp; Luna Modas, Doméstica y Tintarella con prioridad 50 y «AVISO» (fijo o sin número). `scrapeo-29nov/mkrows49.py`, `patch_s49.py`, `t_s49.mjs` (10 comprobaciones). Admin del Mac con la huella 711f63181ffcbef8 (copia en `anterior/worker-v86c-29nov-antes-seed29.js`, fuentes en `fuentes-s49/`). Falta `subir.command` y `subir-web.command`.
+
 ## Udalaitz: presupuesto de 1.640 € (25/11/2026)
 
 - Udalaitz (Postas 5, Vitoria-Gasteiz, @udalaitzshop, marca vasca de fabricación propia) salió del lote 46. Chris les manda la apertura de la tienda online con unas 30 prendas al empezar por **1.640 €** (pago único, puesto como IVA incluido, como Qué Locura), sin plan mensual.
