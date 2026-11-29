@@ -31,6 +31,7 @@ export async function call(path, o = {}) {
 if (process.env.SERVE === '1') {
   http.createServer(async (q, s) => {
     const chunks = []; for await (const c of q) chunks.push(c); const buf = Buffer.concat(chunks);
+    if (process.env.GROWTH_HTML && /^\/growth\/?(\?|$)/.test(q.url)) { s.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }); s.end((await import('node:fs')).readFileSync(process.env.GROWTH_HTML)); return; }   // para revisar growth.html sin volver a parchear el worker
     const hd = Object.assign({}, q.headers, { 'cf-connecting-ip': '9.9.9.9' });
     const r = await W.default.fetch(new Request(ORIGIN + q.url, { method: q.method, headers: hd, body: ['GET', 'HEAD'].includes(q.method) ? undefined : buf }), env, { waitUntil() {} });
     const h = {}; r.headers.forEach((v, k) => { if (k !== 'strict-transport-security') h[k] = v; }); s.writeHead(r.status, h); s.end(Buffer.from(await r.arrayBuffer()));

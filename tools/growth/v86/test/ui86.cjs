@@ -37,7 +37,9 @@ let ok = 0, bad = 0; const eq = (a, b, m) => { if (JSON.stringify(a) === JSON.st
     await p.goto(O + '/growth'); await p.waitForSelector('#lf');
     if (vp.n === 'm') await p.waitForTimeout(450); await p.screenshot({ path: OUT + '/c-login-' + vp.n + '.png' });
     await p.fill('#le', 'ana@ejemplo.com'); await p.fill('#lp', 'clave-de-prueba-123'); await p.click('#lb');
-    await p.waitForSelector('.hero'); eq((await p.textContent('.hero h1')).startsWith('Hola, Ana.'), true, vp.n + ': saluda');
+    await p.waitForSelector('.hero'); eq(/^(Buenos días|Buenas tardes|Buenas noches), ¡Ana!/.test(await p.textContent('.hero h1')), true, vp.n + ': saluda según la hora con ¡Ana!');
+    eq(await p.locator('.cat .rw').count(), 15, vp.n + ': un anillo por categoría'); eq(await p.locator('.cat .seg i').count(), 79, vp.n + ': un tramo por vídeo');
+    eq(await p.evaluate(() => getComputedStyle(document.querySelector('.top')).borderBottomWidth), '0px', vp.n + ': cabecera sin línea');
     eq(await p.locator('.cat').count(), 15, vp.n + ': 15 categorías'); eq(await p.locator('.cont').count(), vp.n === 'm' ? 1 : 0, vp.n + ': siguiente vídeo (en el ordenador ya está visto)');
     eq(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, vp.n + ': sin scroll lateral en el inicio');
     await p.waitForTimeout(450); await p.screenshot({ path: OUT + '/c-inicio-' + vp.n + '.png', fullPage: vp.n === 'd' });
@@ -57,7 +59,7 @@ let ok = 0, bad = 0; const eq = (a, b, m) => { if (JSON.stringify(a) === JSON.st
     }
     await p.waitForTimeout(450); await p.screenshot({ path: OUT + '/c-video-' + vp.n + '.png', fullPage: vp.n === 'd' });
     await p.goto(O + '/growth#'); await p.waitForSelector('.hero');
-    if (vp.n === 'd') { eq((await p.textContent('.top nav')).includes('1 de 1'), true, 'd: 1 de 1 visto arriba'); }
+    if (vp.n === 'd') { eq((await p.textContent('.top nav')).includes('100 %'), true, 'd: 100 % arriba'); eq(await p.textContent('.cat.done .chip'), '✓ Completada', 'd: Branding completada'); }
     eq(pe, [], vp.n + ': sin errores');
     await cx.close();
   }
