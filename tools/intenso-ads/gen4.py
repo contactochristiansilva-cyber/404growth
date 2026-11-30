@@ -5,10 +5,9 @@ CTA_END = [
 ]
 ADS = [
  dict(tag="Sin equivalencias", t="Te apuesto a que lo tenemos", d="Unos 30 s",
-  ang="Convertir la búsqueda en un juego: quien juega, escribe en la lupa.",
+  ang="Un reto directo: «dime un perfume, apuesto a que lo tenemos». Convierte la búsqueda en un juego y quien juega, escribe en la lupa.",
   rows=[
-   ("«Piensa en tu perfume favorito. Ese que te encanta.»","PIENSA EN TU PERFUME FAVORITO"),
-   ("«¿Lo tienes?»","¿LO TIENES? 🤔"),
+   ("«Dime un perfume. El que quieras.»","DIME UN PERFUME"),
    ("«Te apuesto a que lo tenemos.»","APUESTO A QUE LO TENEMOS"),
    ("«Compruébalo tú: entra en intensofragancias.com y toca la lupa.»","🔍 TOCA LA LUPA"),
    ("«Escribe su nombre.»","ESCRIBE TU PERFUME"),
