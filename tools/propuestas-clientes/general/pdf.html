@@ -1,0 +1,141 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<title>Propuesta · Tienda online y lanzamientos · 404 Growth</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<style>
+@page{size:A4;margin:0}
+:root{--ink:#0B2B26;--txt:#33403C;--mut:#6F7C77;--line:#E1E6E2;--soft:#F2F5F1;--lima:#D4F27A;--menta:#7FD3B6;--verde:#2E7A64;
+--f:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:210mm;height:297mm;background:#fff}
+body{font-family:var(--f);color:var(--txt);-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:8.5pt;line-height:1.38;-webkit-font-smoothing:antialiased}
+b{font-weight:600;color:var(--ink)}
+ul,ol{list-style:none}
+.pg{position:relative;width:210mm;height:297mm;overflow:hidden;display:flex;flex-direction:column}
+.big{position:absolute;right:-6mm;top:-14mm;font-size:76mm;font-weight:800;letter-spacing:-.06em;line-height:1;color:#F1F4EF;z-index:0}
+.hd{position:relative;z-index:1;padding:9mm 13mm 0}
+.top{display:flex;justify-content:space-between;align-items:flex-start}
+.logo{display:flex;align-items:center;gap:2.4mm;font-size:12pt;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.logo i{display:grid;place-items:center;width:8.4mm;height:8.4mm;border-radius:2.2mm;background:var(--ink);color:var(--lima);font-style:normal;font-size:8pt;font-weight:800;letter-spacing:-.03em}
+.logo span{font-weight:300}
+.meta{text-align:right;font-size:7.8pt;line-height:1.5;color:var(--mut)}
+.meta b{font-size:8.4pt}
+h1{font-size:24pt;line-height:1.06;letter-spacing:-.03em;font-weight:700;color:var(--ink);margin-top:6mm;max-width:178mm}
+h1 em{font-style:normal;font-weight:300;color:var(--verde)}
+.sub{margin-top:3.4mm;font-size:9.8pt;line-height:1.45;max-width:168mm}
+.tl{position:relative;z-index:1;margin:4.5mm 13mm 0;display:grid;grid-template-columns:repeat(3,1fr);gap:2.4mm}
+.st{background:var(--soft);border-radius:3mm;padding:3.4mm 4mm}
+.st .d{font-size:7pt;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--verde)}
+.st .h{margin-top:1mm;font-size:10pt;font-weight:700;letter-spacing:-.015em;color:var(--ink)}
+.st p{margin-top:.8mm;font-size:7.8pt;color:var(--mut)}
+.st.on{background:var(--ink)}
+.st.on .d{color:var(--lima)}.st.on .h{color:#fff}.st.on p{color:#B9C6C1}
+.sv{margin:4mm 13mm 0;display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.card{border-radius:3mm;padding:5mm 5mm 4.6mm;display:flex;flex-direction:column}
+.c1{border:.3mm solid var(--line)}
+.c2{background:var(--ink);color:#DCE5E1}
+.c2 b{color:#fff}
+.k{font-size:7.2pt;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--mut)}
+.c2 .k{color:var(--lima)}
+h2{font-size:13pt;line-height:1.15;letter-spacing:-.02em;font-weight:700;color:var(--ink);margin-top:1.4mm}
+.c2 h2{color:#fff}
+.pr{display:flex;align-items:baseline;gap:2.2mm;margin-top:3mm;padding-bottom:3.4mm;border-bottom:.25mm solid var(--line)}
+.c2 .pr{border-color:#244740}
+.v{font-size:25pt;font-weight:700;letter-spacing:-.035em;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
+.v small{font-size:12pt;letter-spacing:-.01em;font-weight:600}
+.c2 .v{color:var(--lima)}
+.iva{font-size:8pt;font-weight:600}
+.c2 .iva{color:#B9C6C1}
+.card ul{margin-top:2.6mm}
+.card li{position:relative;padding-left:3.6mm;margin-top:1.55mm}
+.card li:before{content:"";position:absolute;left:.3mm;top:1.55mm;width:1.4mm;height:1.4mm;border-radius:50%;background:var(--menta)}
+.c2 li:before{background:var(--lima)}
+.note{margin-top:auto;padding-top:3mm;font-size:7.4pt;color:var(--mut)}
+.c2 .note{color:#9FB0AA}
+.you{margin:4mm 13mm 0;border-radius:3mm;background:var(--lima);padding:4.2mm 5mm;display:grid;grid-template-columns:44mm 1fr 1fr;gap:5mm;align-items:start}
+.you h3{font-size:12pt;line-height:1.12;letter-spacing:-.02em;font-weight:700;color:var(--ink)}
+.you h3 span{display:block;font-size:7.6pt;font-weight:500;letter-spacing:0;margin-top:1.4mm;color:#3C4A1E}
+.you .n{font-size:7pt;font-weight:800;letter-spacing:.07em;color:var(--ink);opacity:.6}
+.you .t{margin-top:.6mm;font-size:9pt;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.you p{margin-top:.8mm;font-size:7.8pt;color:#2E3A12}
+.std{margin:4mm 13mm 0;border-top:.25mm solid var(--line);padding-top:3.4mm;display:grid;grid-template-columns:auto 1fr;column-gap:6mm;align-items:start}
+.std h4{font-size:7.2pt;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--mut);padding-top:.4mm;width:30mm}
+.std ul{display:grid;grid-template-columns:1fr 1fr;column-gap:6mm;row-gap:1.3mm}
+.std li{display:flex;gap:1.8mm;align-items:flex-start}
+.std li svg{width:3.1mm;height:3.1mm;flex:none;margin-top:.2mm}
+.std .ap{grid-column:2;margin-top:2.6mm;font-size:7.6pt;color:var(--mut)}
+.ft{margin:auto 13mm 8mm;padding-top:3.4mm;border-top:.25mm solid var(--line);display:flex;align-items:center;gap:4.5mm}
+#qr{width:15mm;height:15mm;flex:none}
+#qr svg{width:100%;height:100%;display:block}
+.ft .t{flex:1;font-size:7.8pt;line-height:1.5}
+.ft .t b,.ft .r b{font-size:8.6pt}
+.ft .r{text-align:right;font-size:7.8pt;line-height:1.5}
+</style></head><body><div class="pg">
+<div class="big" aria-hidden="true">404</div>
+<header class="hd">
+ <div class="top">
+  <div class="logo"><i>404</i>404<span>Growth</span></div>
+  <div class="meta"><b>Propuesta · Tienda online y lanzamientos</b><br>Christian Silva · 404 Growth<br>30 de noviembre de 2026</div>
+ </div>
+ <h1>Vuestra tienda online abierta a toda España,<br><em>y dos lanzamientos cada semana.</em></h1>
+ <p class="sub">Abrimos vuestra tienda online en 15 días y después la llevamos nosotros. Vosotros seguís en la tienda física: solo nos decís qué entra en cada lanzamiento y enviáis los pedidos.</p>
+</header>
+<div class="tl">
+ <div class="st"><div class="d">Día 0</div><div class="h">Llamada de arranque</div><p>60 minutos: marca, productos, pagos y envíos.</p></div>
+ <div class="st"><div class="d">Día 15</div><div class="h">Tienda abierta</div><p>Con vuestros productos dentro y lista para vender.</p></div>
+ <div class="st on"><div class="d">Cada semana</div><div class="h">2 lanzamientos</div><p>Día y hora fijos, todo preparado por nosotros.</p></div>
+</div>
+<div class="sv">
+ <section class="card c1">
+  <div class="k">01 · Para empezar</div>
+  <h2>La tienda online</h2>
+  <div class="pr"><div class="v">1.440 €</div><div class="iva">IVA incluido · pago único</div></div>
+  <ul>
+   <li><b>Tienda Shopify con vuestra marca:</b> logo, colores y tono, pensada para el móvil y en vuestro dominio.</li>
+   <li><b>Unos 30 productos ya dentro al abrir,</b> con fotos hechas a partir de los vuestros, descripción, tallas, colores, precio y stock.</li>
+   <li><b>Pagos</b> con tarjeta, Apple Pay y Google Pay (Bizum o PayPal si los queréis), <b>envíos a toda España</b> y recogida en la tienda.</li>
+   <li><b>Stock y pedidos conectados:</b> lo vendido se descuenta solo y cada pedido os llega al móvil.</li>
+   <li><b>Lista de espera</b> de lo agotado y correos automáticos: bienvenida y recordatorio de la compra sin terminar.</li>
+   <li><b>Políticas legales,</b> Instagram y Facebook Shopping y píxel de Meta, listos desde el primer pedido.</li>
+  </ul>
+  <p class="note">Abierta en 15 días desde la llamada de arranque.</p>
+ </section>
+ <section class="card c2">
+  <div class="k">02 · Cada mes</div>
+  <h2>Dos lanzamientos a la semana</h2>
+  <div class="pr"><div class="v">490 €<small>/mes</small></div><div class="iva">IVA incluido · sin permanencia</div></div>
+  <ul>
+   <li><b>2 lanzamientos cada semana</b> (unos 8 al mes), a día y hora fijos, con stock ajustado para que se agoten.</li>
+   <li><b>Preparamos cada producto:</b> fotos a partir de las vuestras, ficha, tallas, precio y stock, y lo publicamos.</li>
+   <li><b>Avisamos a vuestros clientes</b> de cada lanzamiento por email y a quien esperaba una prenda en cuanto vuelve.</li>
+   <li><b>Retargeting en Meta</b> para quien visitó la tienda y no compró.</li>
+   <li><b>Quitamos lo agotado y llevamos el stock online.</b> Portada y colecciones al día en cada temporada.</li>
+   <li><b>Resumen cada mes:</b> qué se ha vendido, qué funciona y qué lanzar después.</li>
+  </ul>
+  <p class="note">Recomendamos al menos 3 meses para ver resultados. La inversión en anuncios va aparte.</p>
+ </section>
+</div>
+<div class="you">
+ <h3>Vuestra parte, solo dos cosas<span>Todo lo demás lo hacemos nosotros.</span></h3>
+ <div><div class="n">01</div><div class="t">Decirnos qué va en cada lanzamiento</div><p>Qué productos, tallas y unidades. Con una foto del móvil por WhatsApp basta.</p></div>
+ <div><div class="n">02</div><div class="t">Preparar y enviar los pedidos</div><p>Os llegan al móvil con todos los datos del envío.</p></div>
+</div>
+<div class="std">
+ <h4>Y además</h4>
+ <ul>
+  <li><svg viewBox="0 0 12 12"><path d="M2.5 6.3l2.3 2.3 4.7-5" fill="none" stroke="#2E7A64" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Vuestro portal: avance, contrato y facturas</span></li>
+  <li><svg viewBox="0 0 12 12"><path d="M2.5 6.3l2.3 2.3 4.7-5" fill="none" stroke="#2E7A64" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Guías de Shopify y un chat para dudas</span></li>
+  <li><svg viewBox="0 0 12 12"><path d="M2.5 6.3l2.3 2.3 4.7-5" fill="none" stroke="#2E7A64" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Todo a vuestro nombre: tienda, dominio y pagos</span></li>
+  <li><svg viewBox="0 0 12 12"><path d="M2.5 6.3l2.3 2.3 4.7-5" fill="none" stroke="#2E7A64" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Habláis conmigo, Christian, no con un bot</span></li>
+ </ul>
+ <p class="ap">Aparte y a vuestro nombre: la cuota de Shopify, los envíos (según transportista) y los anuncios. Os detallamos cualquier coste antes de empezar.</p>
+</div>
+<footer class="ft">
+ <div id="qr"></div>
+ <div class="t"><b>Conócenos</b><br>404growth.com</div>
+ <div class="r"><b>Christian · fundador de 404 Growth</b><br>WhatsApp 610 594 450 · hola@404growth.com</div>
+</footer>
+</div>
+<script>
+try{var q=qrcode(0,'M');q.addData('https://404growth.com/');q.make();document.getElementById('qr').innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true})}catch(e){}
+</script>
+</body></html>
