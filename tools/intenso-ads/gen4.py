@@ -93,7 +93,7 @@ h2{font-size:23pt;font-weight:800;letter-spacing:-.015em;line-height:1.1}
 .logo{height:5.5mm;margin-left:auto;margin-top:1mm}
 .ang{background:#F4F4F2;border-radius:3mm;padding:4mm 5mm;font-size:10.5pt;line-height:1.45;margin-bottom:6mm}
 .ang b{color:#9A7B45;font-size:8pt;letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:1mm}
-table{width:100%;border-collapse:collapse;font-size:11pt;line-height:1.4}
+.h{font-size:8pt;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#888;padding-bottom:2mm;border-bottom:1.5px solid #141414;margin-bottom:2mm}.g .l{font-size:12.5pt;line-height:1.5;padding:3mm 0;border-bottom:1px solid #eaeaea}.sub{font-size:9pt;color:#888;margin-top:4mm}
 th{text-align:left;font-size:8pt;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#888;padding:0 3mm 2mm;border-bottom:1.5px solid #141414}
 td{padding:3.4mm 3mm;border-bottom:1px solid #eaeaea;vertical-align:top}
 td.v{font-style:italic;width:58%}td.t{font-weight:700;font-size:10pt;letter-spacing:.02em}
@@ -101,10 +101,10 @@ td.v{font-style:italic;width:58%}td.t{font-weight:700;font-size:10pt;letter-spac
 pages = []
 for i, a in enumerate(ADS, 1):
     cls = 'act' if a['tag'].startswith('Actualidad') else ('no' if a['tag'].startswith('Sin') else 'si')
-    rows = ''.join(f'<tr><td class="v">{E(v)}</td><td class="t">{E(t)}</td></tr>' for v, t in a['rows'])
+    rows = ''.join(f'<p class="l">{E(v)}</p>' for v, t in a['rows'])
     pages.append(f'''<section class="page"><div class="top"><span class="num">{i}</span><div>
 <span class="tag {cls}">{E(a["tag"])}</span><h2>{E(a["t"])}</h2><div class="d">{E(a["d"])}</div></div>
 <img class="logo" src="logo-k.svg" alt=""></div>
 <div class="ang"><b>Ángulo</b>{E(a["ang"])}</div>
-<table><thead><tr><th>Voz en off</th><th>Texto en pantalla</th></tr></thead><tbody>{rows}</tbody></table></section>''')
+<div class="h">Guion · voz en off</div><div class="g">{rows}</div><div class="sub">Subtítulos: la locución completa, palabra por palabra.</div></section>''')
 open('guiones4.html', 'w').write(f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Intenso · 5 guiones</title><style>{css}</style></head><body>{"".join(pages)}</body></html>')
