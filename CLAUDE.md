@@ -1496,6 +1496,13 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
 - **Lote del lunes 30/11 (29/11/2026, Chris: «todas las que están preparadas deben aparecer en el lote de hoy»):** `lotCap` = 100 (`PUT crm/config` con `{data: <config.main entera>}`) y `lotDay` 2026-11-30 en las 65 sin enviar con propuesta (lote 48 y lote 49), por la API en vivo. El Lote de hoy enseña 68: esas 65 y, al final, las 3 mercerías del lote 39 sin `lotDay` (Cast Tejidos, Sederías Natalia y Teixits Donna).
 - **CRM:** `SEED11_KEY = "seed_20261129"` / `SEED11` (undécima lista de `seedOnce`), con `slug`, `pageUrl`, `lotDay` 2026-12-01 (Sistercinas y Tintarella el 2026-12-02: Morriña y Valeria son de los mismos pueblos) y `order` 4001–4034 por puntuación. `waOk: false` en las que no publican el número como WhatsApp; Luna Modas, Doméstica y Tintarella con prioridad 50 y «AVISO» (fijo o sin número). `scrapeo-29nov/mkrows49.py`, `patch_s49.py`, `t_s49.mjs` (10 comprobaciones). Admin del Mac con la huella 711f63181ffcbef8 (copia en `anterior/worker-v86c-29nov-antes-seed29.js`, fuentes en `fuentes-s49/`). Falta `subir.command` y `subir-web.command`.
 
+## La Flamenca 12 Palmas: cerrada en 2.100 € (1/12/2026)
+
+- Chris la cerró en la llamada del 1/12/2026: tienda online por **2.100 € IVA incluido** (pago único). Salió del lote 47 (propuesta `404growth.com/p/la-flamenca-12-palmas/`).
+- En Presupuestos (en vivo, por la API): `q_XCNdOo0gRA_7`, aceptado el 1/12, así que en Facturación está el cobro sin cobrar `p_q_XCNdOo0gRA_7` (falta «Cobrado hoy»). Aún no tiene ficha en Clientes (`cid` vacío).
+- Factura **2026-154** del 1/12/2026 (vence el 8/12), hecha con `factura.py`: datos en el Mac en `facturas-src/facturas/datos/2026-154-12palmas.json`, PDF en `~/Downloads/Factura 2026-154 · La Flamenca 12 Palmas.pdf`. Concepto de la transferencia «Tienda online 12 Palmas». La siguiente es la 2026-155.
+- Ojo: la tabla de facturas del admin solo tiene la 2026-151 (las 152–154 se hicieron fuera), así que su numeración automática no está al día.
+
 ## Udalaitz: presupuesto de 1.640 € (25/11/2026)
 
 - Udalaitz (Postas 5, Vitoria-Gasteiz, @udalaitzshop, marca vasca de fabricación propia) salió del lote 46. Chris les manda la apertura de la tienda online con unas 30 prendas al empezar por **1.640 €** (pago único, puesto como IVA incluido, como Qué Locura), sin plan mensual.
