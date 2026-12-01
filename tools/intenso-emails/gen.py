@@ -250,7 +250,7 @@ T04 = page("Listo para recoger", (
     + row(f'<div style="text-align:center">{btn("Cómo llegar", MAPS)}{btn("Avisar de que voy", WA + "?text=Hola%2C%20voy%20a%20recoger%20mi%20pedido%20{{ order_name | url_encode }}", False)}</div>', "26px 40px 0")
     + row(f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{CREAM2};border-radius:20px;font-size:14px">'
           f'<tr><td style="padding:18px 22px 8px;color:{MUTED}">Qué traer</td><td align="right" style="padding:18px 22px 8px;font-weight:700">Tu nombre o el número {{{{ order_name }}}}</td></tr>'
-          f'<tr><td valign="top" style="padding:8px 22px 18px;color:{MUTED}">Horario</td><td align="right" style="padding:8px 22px 18px;font-weight:700">L a V: 10:00–14:00 y 18:00–20:30<br>Sábados: 10:00–14:00</td></tr></table>'
+          f'<tr><td valign="top" style="padding:8px 22px 18px;color:{MUTED}">Horario</td><td align="right" style="padding:8px 22px 18px;font-weight:700">L a V: 10:00–14:00 y 17:00–20:30<br>Sábados: 10:00–14:00</td></tr></table>'
           '{% if pickup_instructions != blank %}<p style="margin:12px 0 0;font-size:13px;color:#473F34">{{ pickup_instructions }}</p>{% endif %}', "24px 40px 0")
     + row(f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid {LINE};border-radius:20px"><tr>'
           f'<td width="104" style="padding:18px 0 18px 18px"><img src="{img("intenso-lineas-nicho.jpg", 88)}" width="88" alt="Perfumes de Intenso" style="display:block;width:88px;height:auto;border-radius:14px"></td>'
