@@ -48,12 +48,15 @@ function crearDrive() {
   var ss = SpreadsheetApp.openById(c.getId());
   var cat = ss.getSheetByName('Catálogo');
   cat.getRange('A1').setValue('Catálogo de productos · ' + tienda);
+  // Enlaces como texto enlazado (no fórmula): una fórmula con «,» da #ERROR! en hojas en español.
   var f = [];
   for (var i = 0; i < PRODUCTOS; i++) {
     var n = (i + 1 < 10 ? '0' : '') + (i + 1);
-    f.push(['=HYPERLINK("https://drive.google.com/drive/folders/' + ids[i] + '","' + n + '")']);
+    f.push([SpreadsheetApp.newRichTextValue().setText(n)
+      .setLinkUrl('https://drive.google.com/drive/folders/' + ids[i]).build()]);
   }
-  cat.getRange(6, 1, PRODUCTOS, 1).setFormulas(f);
+  var rng = cat.getRange(6, 1, PRODUCTOS, 1);
+  rng.clearContent().setNumberFormat('@').setRichTextValues(f);
 
   if (correo) raiz.addEditor(correo);   // le llega el aviso de Google con el enlace
   sh.getRange(r, 3).setValue(correo ? 'Compartido' : 'Creado (sin compartir)');
