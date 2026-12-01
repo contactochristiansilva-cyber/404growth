@@ -11,3 +11,9 @@ Para un cliente nuevo (lo hace Claude con el conector de Google Drive; Drive no 
 1. Crear la carpeta raíz «<Tienda> · 404 Growth», las 4 carpetas y las 50 de productos; guardar los ids en un `ids.txt` («clave id»).
 2. `python3 catalogo.py ids.txt catalogo.xlsx "<Tienda>"` y `python3 guia.py guia.docx "<Tienda>"`; subirlos convertidos a Google.
 3. Compartir la carpeta raíz con el correo del cliente como editor.
+
+## Botón para hacerlo sin Claude (1/12/2026)
+- Hoja «Altas de clientes · 404 Growth» (raíz del Drive de contactochristiansilva, id 1Yq_cOwdiAxFwxKFQ3mQKg8iF6vAQxcvjkPZeZAapaos), hecha con `altas.py`.
+- Lleva dentro el Apps Script «Altas de clientes 404 Growth» (`altas.gs`): menú «404 Growth › Crear Drive de cliente (fila seleccionada)». Con la tienda en A y el correo en B, crea el Drive desde cero (copia la guía y el catálogo de la PLANTILLA, crea las carpetas y rehace los 50 enlaces), lo comparte como editor y apunta estado, enlace y fecha.
+- La primera vez Google pide autorizar el script (lo acepta Chris: «Revisar permisos» › su cuenta › «Configuración avanzada» › «Ir a…» › «Permitir»).
+- Si se rehace la plantilla, hay que cambiar los ids de `PLANTILLA` en el script.
