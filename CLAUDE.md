@@ -960,6 +960,14 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
 - En el Mac: admin c8f15297f634a253, visitas 2dcb23e04fdc3e8c, `agenda.js` 4a65691258cb67aa. Copias de antes en `anterior/` (`*-23nov-antes-*`), fuentes en `fuentes-v82/`.
 - Falta `subir.command` (admin y contador) y `subir-web.command` (`agenda.js` y las propuestas).
 
+## La invitación de Google solo lleva lo del cliente (admin v87, 1/12/2026)
+
+- Chris: la descripción del evento la ve el invitado, y salían sus notas internas («Inversión: no se pregunta en las propuestas», WhatsApp, «Reservada en su propuesta»).
+- Ahora, al reservar (`/l/book`), la invitación de Google lleva solo «Antes de la llamada, 8 vídeos cortos con las dudas de siempre: /metodo?c=<lead>» y «¿Necesitas cambiar la hora? <enlace de rsLink>».
+- Las notas internas van al calendario del admin (y a la ficha del lead), debajo de la marca `CAL_PRIV` («—— Solo para ti (el cliente no lo ve) ——»). `gbCreate` usa `notes` (lo del cliente) e `inner` (lo interno), y `gsToGoogle` sube a Google solo lo que va encima de la marca (`calPub`), así que editar el evento en el admin tampoco lo enseña. Vale también para la llamada de arranque.
+- Las reservas de antes (12 Palmas y Maison Shop del 1/12) se quedaron como estaban.
+- En el Mac: admin 08c048b7a8768921 (copia de antes en `anterior/worker-seed29-1dic-antes-notas-privadas.js`, prueba `fuentes-v87/t87.mjs`, 4 comprobaciones). Falta `subir.command`.
+
 ## YouTube: «Te preparo tu tienda» y los enlaces de los vídeos (admin v83, 23/11/2026)
 
 - Chris: los que vienen de YouTube entran «en el mismo carril» que los de los anuncios. Por eso cada vídeo tiene dos salidas:
