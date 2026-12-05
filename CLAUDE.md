@@ -1607,3 +1607,15 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
 - `404growth.com/brief/intenso-meta/?k=HRhLGfEMgck9jCJZopUdbIo4` (`web117-404growth/brief/intenso-meta/index.html`, `noindex`). 7 pasos con enlaces directos a Meta Business y Shopify y 18 casillas; al final, WhatsApp a Christian (34610594450) con el mensaje ya escrito. Nuestro portfolio: «404 Growth | Convertimos tiendas físicas en tiendas online», ID 986957000573444.
 - Usa el sistema de briefs del admin (`/l/brief`, sección Briefs) con la clave fija en `BRIEF_SEED`. Briefs con `"live": true` avisan al móvil al abrir la guía (como mucho cada 20 min), al entrar en cada paso (`{a:'open', s}`, primera vez) y al completar cada paso; la página se refresca cada 5 s. Con `?interno=1` (`c404int`) se ve en directo sin tocar nada ni avisar.
 - Fuentes en `tools/intenso-ads/meta/` (`pasos.json`, `tpl.html`, `build.py <salida> [brief_q.json]`, `patch_meta.py <worker> <brief_q.json> <salida>`, prueba `t_meta.mjs`, 16 comprobaciones). En el Mac: admin c110d2972def0e5a (copia de antes en `anterior/worker-v85-5dic-antes-intenso-meta.js`, fuentes en `fuentes-intenso-meta/`).
+
+## Intenso · anuncios de vídeo para Meta (5–6/12/2026)
+
+- Página para que Intenso los revise: `404growth.com/brief/intenso-anuncios/` = `web117-404growth/brief/intenso-anuncios/` (`index.html` + `v/adN.mp4` y `v/adN.jpg`, `noindex`). La genera `tools/intenso-ads/landing/build.py <salida> tools/intenso-ads/logo-k.svg`. Los vídeos van a 5,2 Mbps (unos 20 MB, por debajo del límite de 25 MB de Cloudflare). El botón «Escribir a Christian» abre WhatsApp.
+- **La edición que aprobó Chris** (con el anuncio 1, 5/12/2026; «mantener voz, esencia y edición para los demás»):
+  - voz de **Martin Osborne** (ElevenLabs, Eleven v4, desde la web con su cuenta) a 1,25x y sin silencios entre frases (`voz/pausas.py … 0.06` + `atempo=1.25`);
+  - un plano por frase (no cortes cada medio segundo: «desvaría la atención»); los carruseles de 4 fotos sí, a unos 0,3 s;
+  - subtítulos palabra a palabra, Inter Black en mayúsculas, **blancos sin borde** y con una sombra mínima (`subs/subs_blanco.js`); ni borde negro ni inversión del vídeo;
+  - música de cine bajita (Suno, `music_1`) con efectos discretos y cierre con el logo, la barra del buscador e intensofragancias.com (`endcard/endcard.js`).
+- Montaje: `ad1/montaje.py` (común) con `ad1/edit_full.py` (anuncio 1) y `ad1/ads25.py` (anuncios 2–5, plano a plano). Fuentes de plano: B-rolls de Kling v3 (`vid/`), fotos de Nano Banana Pro (`img/`), grabaciones de la web real (`seq:`; Playwright del Mac, móvil 432×768 a 2,5x, rechazando cookies y ocultando `.pop`/`.ovl`) y fundidos entre fotos (`xf:`) para «desnudamos» (cada paso es una edición de la foto anterior: `shots25.py`).
+- Equivalencias comprobadas en el buscador de la web: Good Girl → Nº 187, Sauvage → Nº 222, Libre → Nº 1031; 100 ml a 16,95 €.
+- Coste: unos 9 $ de Apimart los 5 (quedaban unos 40 $ el 6/12/2026).
