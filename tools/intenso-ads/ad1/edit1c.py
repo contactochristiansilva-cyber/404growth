@@ -1,4 +1,4 @@
-"""Anuncio 1 · tramo 1, ritmo de la v1 (un plano por frase), voz de Martin Osborne (ElevenLabs) a 1,25x.
+"""Anuncio 1 · tramo 1, ritmo de la v1 (un plano por frase), subtítulos en negativo (la letra invierte el vídeo), voz de Martin Osborne (ElevenLabs) a 1,25x.
 Cada plano se renderiza aparte (recorte 9:16, velocidad, zoom con curva, destello) y luego se unen con subtítulos, voz, música y efectos.
 Uso: python3 edit1c.py <carpeta de trabajo con img/ vid/ vo4/ aud/ ed/subs1c/> <salida.mp4>"""
 import os, sys, subprocess
@@ -69,8 +69,9 @@ def main(D, OUT):
     lst = os.path.join(tmp, 'list.txt'); open(lst, 'w').write(''.join(f"file '{p}'\n" for p in parts))
     base = os.path.join(tmp, 'base.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', base], check=True)
-    ins = ['-i', base, '-framerate', str(FPS), '-i', 'ed/subs1c/%05d.png', '-i', 'vo4/vo_final.wav', '-i', 'aud/music_1.wav']
-    fc = [f"[0:v][1:v]overlay=0:0:eof_action=pass,trim=0:{END},setpts=PTS-STARTPTS[vout]",
+    ins = ['-i', base, '-framerate', str(FPS), '-i', 'ed/subs1n/%05d.png', '-i', 'vo4/vo_final.wav', '-i', 'aud/music_1.wav']
+    fc = [f"[0:v]format=gbrp,split=2[va][vb];[vb]negate[vn];[1:v]format=rgba,alphaextract,format=gbrp[mk];"
+          f"[va][vn][mk]maskedmerge,format=yuv420p,trim=0:{END},setpts=PTS-STARTPTS[vout]",
           f"[2:a]atrim=0:{END},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,asplit=2[vo][vok]",
           f"[3:a]atrim=4:{4 + END},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,volume=-10dB,"
           f"afade=t=in:d=0.3,afade=t=out:st={END - 0.6}:d=0.6[mu]",
