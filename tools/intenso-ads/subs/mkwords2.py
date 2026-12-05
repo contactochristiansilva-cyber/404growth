@@ -7,6 +7,11 @@ w = json.load(open(src))['words'][:n]
 toks = []; i = 0
 while i < len(w):
     t = w[i]['word'].strip('.,¿?¡!')
+    nx = lambda k: w[i + k]['word'].lower().strip('.,¿?') if i + k < len(w) else ''
+    if t.isdigit() and nx(1).isdigit() and nx(2) == 'euros':  # «6 95 euros» → «6,95 €»
+        toks.append(dict(t=t + ',' + nx(1) + ' €', a=w[i]['start'], g=1)); i += 3; continue
+    if nx(1) == 'com' and t.lower().endswith('fragancias'):  # «Intensofragancias com» → una sola palabra
+        toks.append(dict(t=t + '.com', a=w[i]['start'], g=0)); i += 2; continue
     if t.replace(',', '').isdigit() and i + 1 < len(w) and w[i + 1]['word'].lower().strip('.,') == 'euros':
         toks.append(dict(t=t + ' €', a=w[i]['start'], g=1)); i += 2; continue
     toks.append(dict(t=t, a=w[i]['start'], g=1 if t.lower() in GOLD else 0)); i += 1
