@@ -1,0 +1,40 @@
+# Intenso · Campaña de Meta (lanzamiento 7/12/2026, 00:00)
+
+- Campaña «Intenso · Ventas · Navidad 2026»: Ventas (Advantage+), presupuesto de campaña 10 €/día, subasta, volumen más alto.
+- Conjunto «Península · Compra · Advantage+»: sitio web, píxel INTENSO - Fragancias's pixel, evento Compra, inicio 7/12/2026 00:00 (GMT+1), sin fin. Audiencia Advantage+ España 18-65+, excluidas Islas Baleares, Canarias, Ceuta y Melilla (solo envían a la Península). Ubicaciones Advantage+. Anunciante y pagador: Intenso Fragancias.
+- Identidad: página Intenso Fragancias y @intenso_fragancias.
+- Destinos personalizados apagados (optimizar destino, tienda, navegación, complemento de WhatsApp) y sin anuncios multianunciante: cada anuncio lleva a su URL exacta.
+
+- Anuncios sin nada de IA de Meta: sin variaciones de texto, imágenes de IA, mejoras (retoques, subtítulos, detalles de diseño, etiquetas de producto), traducción, contenido relacionado, productos del catálogo junto al vídeo, «Optimizar texto por persona» ni promociones. El catálogo de Shopify queda unido a la campaña (Advantage+ de ventas no deja quitarlo).
+- Píxel comprobado el 6/12/2026: Compra llega por navegador y servidor (canal de Meta de Shopify, calidad 7,6) con los pedidos #1010–#1015.
+- Estado el 6/12/2026: campaña, conjunto y los 3 anuncios en borrador. Falta el sí de Chris para publicar.
+
+## Anuncios
+
+| Anuncio | Vídeo | URL | Parámetros |
+|---|---|---|---|
+| A1 · Tenemos que hablar · Portada (buscador) | ad1-v3 | https://intensofragancias.com/ | utm_source=meta&utm_medium=paid&utm_campaign=navidad26&utm_content=a1-tenemos-que-hablar |
+| A4 · Sauvage · Nº 222 | ad4-v3 | https://intensofragancias.com/products/222 | …&utm_content=a4-sauvage-222 |
+| A3 · Good Girl · Nº 187 | ad3-v3 | https://intensofragancias.com/products/187 | …&utm_content=a3-good-girl-187 |
+
+### A1 · Tenemos que hablar (portada)
+- Texto principal: «Tu perfume caro tiene algo que contarte.
+Escribe su nombre en el buscador de intensofragancias.com y encuentra el tuyo en segundos. Desde 6,95 €, 100 ml por 16,95 €.
+Envío gratis desde 59 € y 2 decants de regalo en cada pedido.»
+- Titular: «Escribe tu perfume favorito»
+- Descripción: «Envío gratis desde 59 €»
+- Botón: Comprar
+
+### A4 · Sauvage (Nº 222)
+- Texto principal: «Lo que de verdad te pones es lo que va dentro del frasco.
+Nuestro Nº 222: 100 ml por 16,95 €, de 8 a 12 horas en la piel.
+Envío gratis desde 59 € y 2 decants de regalo en cada pedido.»
+- Titular: «Nº 222 · 100 ml por 16,95 €»
+- Descripción: «Envío gratis desde 59 €»
+- Botón: Comprar
+
+### A3 · Good Girl (Nº 187)
+- Texto principal: igual que A4 con «Nuestro Nº 187».
+- Titular: «Nº 187 · 100 ml por 16,95 €»
+- Descripción: «Envío gratis desde 59 €»
+- Botón: Comprar
