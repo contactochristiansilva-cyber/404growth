@@ -3,7 +3,7 @@ Uso: python3 build.py <carpeta de salida> <logo.svg>   (los vídeos van en <sali
 import html, os, sys
 E = html.escape
 WA = '34610594450'
-VER = '-v2'   # nombre nuevo de los archivos en cada versión, para que nadie vea la anterior en caché
+VER = '-v3'   # nombre nuevo de los archivos en cada versión, para que nadie vea la anterior en caché
 ADS = [
     dict(n=1, tag='Sin equivalencias', t='Tenemos que hablar', d='30 s',
          a='Habla tu perfume caro, celoso, como en una ruptura: es él quien te cuenta que existe Intenso.',
@@ -68,7 +68,7 @@ def main(out, logo):
 <header>{svg}<span class="x">×</span><span class="g">404 Growth</span></header>
 <h1>Vuestros anuncios, <em>listos para revisar.</em></h1>
 <p class="lead">Cinco vídeos para Instagram y Facebook. Miradlos con sonido y decidnos qué os parece: si algo no os encaja, lo cambiamos antes de lanzarlos.</p>
-<p class="upd"><b>Versión nueva (6 de diciembre).</b> Vuestros frascos salen siempre de vuestras fotos reales, con su forma y su diseño. Hemos quitado los planos que no tenían sentido, el movimiento es más suave y el arranque de cada vídeo engancha más.</p>
+<p class="upd"><b>Versión nueva (6 de diciembre, tarde).</b> El frasco que pulveriza es ya vuestro frasco de 100 ml, el de vuestras fotos. La búsqueda en la web se ha grabado de nuevo y ahora va fluida, y hemos revisado cada plano para que todo lo que pasa tenga sentido (por ejemplo, el perfume ya no se guarda en un cajón que no cierra).</p>
 <div class="how"><span>Vertical 9:16 · Stories y Reels</span><span>Unos 30 segundos</span><span>Voz en castellano</span><span>Subtítulos en pantalla</span></div>
 <div class="grid">{''.join(card(a) for a in ADS)}</div>
 <div class="foot"><p><b>¿Todo bien o cambiamos algo?</b> Decidnos qué anuncio y qué parte (el texto, una imagen, el ritmo…). Con vuestro visto bueno, los montamos en Meta.</p>

@@ -11,7 +11,7 @@ Plano: (inicio, fin, fuente, desde, velocidad, mov[, opciones])
   opciones: fx, fy (centro del encuadre, 0–1), z0 (zoom de partida), amt (cuánto se mueve, 0.07 por defecto),
             fade (segundos de fundido con el plano anterior), grade (False para no tocar el color), shade (oscurece arriba y abajo)
 Uso: from montaje2 import render; render(carpeta, AD, salida)"""
-import os, subprocess, glob
+import os, subprocess, glob, json, re
 import numpy as np, cv2
 
 FPS, W, H = 30, 1080, 1920
@@ -142,6 +142,11 @@ def shot_gen(s, D):
     if src.startswith('vid/'):
         v = Vid(P(src), ss, sp, (b - a) + 0.5)
         return n, o, lambda i: frame_at(v.get(i / FPS), *cam(o, kind, i / max(n - 1, 1)))
+    if src.startswith('rec:'):   # rec:<nombre>:<desde>:<hasta> → grabación fluida de la web (rec3/<nombre>.mp4 + .json)
+        _, nm, x0, x1 = src.split(':'); M = json.load(open(P(f'rec3/{nm}.json')))
+        T = lambda x: sum(M[t] if t in M else float(t) for t in re.findall(r'[a-z]+|[-+]?\d*\.?\d+', x))
+        t0, t1 = T(x0), T(x1); v = Vid(P(f'rec3/{nm}.mp4'), t0, (t1 - t0) / (n / FPS), (b - a) + 0.5)
+        return n, o, lambda i: frame_at(v.get(i / FPS), *cam(o, kind, i / max(n - 1, 1)))
     if src.startswith('seq:'):
         _, dd, i0, i1 = src.split(':'); fr = [P(f'{dd}/{k:04d}.jpg') for k in range(int(i0), int(i1) + 1)]
         ims = [prep(load(f)) for f in fr]
@@ -199,7 +204,7 @@ def auto_sfx(shots):
         a, b, src = s[:3]; o = s[6] if len(s) > 6 else {}
         if src.startswith('xf:'):
             sx.append(('aud/sfx_whoosh_1.wav', 0.10, 0.9, -24, a + (b - a) * 0.3))
-        if src.startswith('seq:') and o.get('keys'):
+        if src.startswith(('seq:', 'rec:')) and o.get('keys'):
             k0, nk = o['keys']
             sx += [('aud/sfx_tick_1.wav', 0.0, 0.25, -28, a + k0 + 0.16 * i) for i in range(nk)]
     return sx
