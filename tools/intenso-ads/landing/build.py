@@ -1,8 +1,9 @@
 """Página para que Intenso vea y revise los anuncios de vídeo: 404growth.com/brief/intenso-anuncios/ (noindex).
-Uso: python3 build.py <carpeta de salida> <logo.svg>   (los vídeos van en <salida>/v/adN.mp4 y sus pósters en v/adN.jpg)"""
+Uso: python3 build.py <carpeta de salida> <logo.svg>   (los vídeos van en <salida>/v/adN<VER>.mp4 y sus pósters en v/adN<VER>.jpg)"""
 import html, os, sys
 E = html.escape
 WA = '34610594450'
+VER = '-v2'   # nombre nuevo de los archivos en cada versión, para que nadie vea la anterior en caché
 ADS = [
     dict(n=1, tag='Sin equivalencias', t='Tenemos que hablar', d='30 s',
          a='Habla tu perfume caro, celoso, como en una ruptura: es él quien te cuenta que existe Intenso.',
@@ -27,6 +28,7 @@ body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSys
 header{display:flex;align-items:center;gap:12px;padding:22px 0 8px}header svg{height:20px;width:auto}header .x{color:var(--mut);font-size:14px}header .g{font-weight:700;font-size:15px;letter-spacing:-.01em}
 h1{font-size:clamp(30px,6vw,46px);line-height:1.05;letter-spacing:-.03em;font-weight:700;margin:26px 0 12px}h1 em{font-style:normal;font-weight:300;color:var(--gold)}
 .lead{font-size:18px;color:#3b3833;max-width:680px}
+.upd{margin-top:14px;max-width:680px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold2);border-radius:12px;padding:12px 15px;font-size:15px;color:#3b3833}
 .how{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.how span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:7px 13px;font-size:14px;color:#3b3833}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;margin-top:30px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
@@ -49,11 +51,11 @@ details p{font-size:14px;color:#3b3833;margin-top:8px;line-height:1.55}
 
 def card(a):
     cls = 'act' if a['tag'].startswith('Actualidad') else ('si' if a['tag'].startswith('Con') else '')
-    return f'''<article class="card" id="anuncio-{a['n']}"><div class="vid"><video controls playsinline preload="metadata" poster="v/ad{a['n']}.jpg" src="v/ad{a['n']}.mp4"></video></div>
+    return f'''<article class="card" id="anuncio-{a['n']}"><div class="vid"><video controls playsinline preload="metadata" poster="v/ad{a['n']}{VER}.jpg" src="v/ad{a['n']}{VER}.mp4"></video></div>
 <div class="body"><div class="top"><span class="num">{a['n']}</span><span class="tag {cls}">{E(a['tag'])}</span></div>
 <h2>{E(a['t'])}</h2><div class="d">{E(a['d'])} · vertical 9:16 · con subtítulos</div><p class="a">{E(a['a'])}</p>
 <details><summary>Guion completo</summary><p>{E(a['g'])}</p></details>
-<a class="dl" href="v/ad{a['n']}.mp4" download="Intenso · Anuncio {a['n']} · {E(a['t'])}.mp4">Descargar el vídeo</a></div></article>'''
+<a class="dl" href="v/ad{a['n']}{VER}.mp4" download="Intenso · Anuncio {a['n']} · {E(a['t'])}.mp4">Descargar el vídeo</a></div></article>'''
 
 
 def main(out, logo):
@@ -66,6 +68,7 @@ def main(out, logo):
 <header>{svg}<span class="x">×</span><span class="g">404 Growth</span></header>
 <h1>Vuestros anuncios, <em>listos para revisar.</em></h1>
 <p class="lead">Cinco vídeos para Instagram y Facebook. Miradlos con sonido y decidnos qué os parece: si algo no os encaja, lo cambiamos antes de lanzarlos.</p>
+<p class="upd"><b>Versión nueva (6 de diciembre).</b> Vuestros frascos salen siempre de vuestras fotos reales, con su forma y su diseño. Hemos quitado los planos que no tenían sentido, el movimiento es más suave y el arranque de cada vídeo engancha más.</p>
 <div class="how"><span>Vertical 9:16 · Stories y Reels</span><span>Unos 30 segundos</span><span>Voz en castellano</span><span>Subtítulos en pantalla</span></div>
 <div class="grid">{''.join(card(a) for a in ADS)}</div>
 <div class="foot"><p><b>¿Todo bien o cambiamos algo?</b> Decidnos qué anuncio y qué parte (el texto, una imagen, el ritmo…). Con vuestro visto bueno, los montamos en Meta.</p>
