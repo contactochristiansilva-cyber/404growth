@@ -1,19 +1,21 @@
 # Intenso · Campaña de Meta (lanzamiento 7/12/2026, 00:00)
 
-- Campaña «Intenso · Ventas · Navidad 2026»: Ventas (Advantage+), presupuesto de campaña 10 €/día, subasta, volumen más alto.
+- Campaña «Intenso · Ventas · Navidad 2026»: Ventas (Advantage+), presupuesto de campaña 20 €/día (Chris, 6/12/2026; Meta puede gastar hasta 35 € un día y 140 € a la semana), subasta, volumen más alto.
 - Conjunto «Península · Compra · Advantage+»: sitio web, píxel INTENSO - Fragancias's pixel, evento Compra, inicio 7/12/2026 00:00 (GMT+1), sin fin. Audiencia Advantage+ España 18-65+, excluidas Islas Baleares, Canarias, Ceuta y Melilla (solo envían a la Península). Ubicaciones Advantage+. Anunciante y pagador: Intenso Fragancias.
 - Identidad: página Intenso Fragancias y @intenso_fragancias.
 - Destinos personalizados apagados (optimizar destino, tienda, navegación, complemento de WhatsApp) y sin anuncios multianunciante: cada anuncio lleva a su URL exacta.
 
-- Anuncios sin nada de IA de Meta: sin variaciones de texto, imágenes de IA, mejoras (retoques, subtítulos, detalles de diseño, etiquetas de producto), traducción, contenido relacionado, productos del catálogo junto al vídeo, «Optimizar texto por persona» ni promociones. El catálogo de Shopify queda unido a la campaña (Advantage+ de ventas no deja quitarlo).
+- Los 4 anuncios llevan marcada la casilla «El anuncio incluye contenido multimedia creado o editado con IA» (Chris, 6/12/2026).
+- Anuncios sin nada de IA de Meta: sin variaciones de texto, imágenes de IA, mejoras (retoques, subtítulos, detalles de diseño, etiquetas de producto), mejoras esenciales (comentarios pertinentes, mejorar llamada a la acción, efectos de vídeo; vienen activadas por defecto y se apagan en «Mejoras de contenido de Advantage+ › Editar» del formulario, no en el asistente), traducción, contenido relacionado, productos del catálogo junto al vídeo, «Optimizar texto por persona» ni promociones. El catálogo de Shopify queda unido a la campaña (Advantage+ de ventas no deja quitarlo).
 - Píxel comprobado el 6/12/2026: Compra llega por navegador y servidor (canal de Meta de Shopify, calidad 7,6) con los pedidos #1010–#1015.
-- Estado el 6/12/2026: campaña, conjunto y los 3 anuncios en borrador. Falta el sí de Chris para publicar.
+- Estado el 6/12/2026: campaña, conjunto y los 4 anuncios en borrador. Falta el sí de Chris para publicar.
 
 ## Anuncios
 
 | Anuncio | Vídeo | URL | Parámetros |
 |---|---|---|---|
 | A1 · Tenemos que hablar · Portada (buscador) | ad1-v3 | https://intensofragancias.com/ | utm_source=meta&utm_medium=paid&utm_campaign=navidad26&utm_content=a1-tenemos-que-hablar |
+| A2 · Tu perfume en 3 segundos · Portada (buscador) | ad2-v3 | https://intensofragancias.com/ | …&utm_content=a2-tu-perfume-3-segundos |
 | A4 · Sauvage · Nº 222 | ad4-v3 | https://intensofragancias.com/products/222 | …&utm_content=a4-sauvage-222 |
 | A3 · Good Girl · Nº 187 | ad3-v3 | https://intensofragancias.com/products/187 | …&utm_content=a3-good-girl-187 |
 
@@ -22,6 +24,14 @@
 Escribe su nombre en el buscador de intensofragancias.com y encuentra el tuyo en segundos. Desde 6,95 €, 100 ml por 16,95 €.
 Envío gratis desde 59 € y 2 decants de regalo en cada pedido.»
 - Titular: «Escribe tu perfume favorito»
+- Descripción: «Envío gratis desde 59 €»
+- Botón: Comprar
+
+### A2 · Tu perfume en 3 segundos (portada)
+- Texto principal: «Piensa en tu perfume favorito. Ese de más de 200 €.
+Entra en intensofragancias.com, toca la lupa y escribe su nombre: lo encuentras en segundos. Desde 6,95 €, 100 ml por 16,95 €.
+Envío gratis desde 59 € y 2 decants de regalo en cada pedido.»
+- Titular: «Tu perfume, en 3 segundos»
 - Descripción: «Envío gratis desde 59 €»
 - Botón: Comprar
 
