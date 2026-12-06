@@ -3,6 +3,7 @@
 - Campaña «Intenso · Ventas · Navidad 2026»: Ventas (Advantage+), presupuesto de campaña 20 €/día (Chris, 6/12/2026; Meta puede gastar hasta 35 € un día y 140 € a la semana), subasta, volumen más alto.
 - Conjunto «Península · Compra · Advantage+»: sitio web, píxel INTENSO - Fragancias's pixel, evento Compra, inicio 7/12/2026 00:00 (GMT+1), sin fin. Audiencia Advantage+ España 18-65+, excluidas Islas Baleares, Canarias, Ceuta y Melilla (solo envían a la Península). Ubicaciones Advantage+. Anunciante y pagador: Intenso Fragancias.
 - Identidad: página Intenso Fragancias y @intenso_fragancias.
+- Audience Network excluido (Chris, 6/12/2026): Meta ya no deja excluir ubicaciones en el conjunto; se hace en Configuración de publicidad › Controles de ubicación de la cuenta (desmarcar «Nativo, banner e intersticial» y «Vídeos con premio» de Audience Network). Vale para todas las campañas de la cuenta y no obliga a volver a publicar.
 - Destinos personalizados apagados (optimizar destino, tienda, navegación, complemento de WhatsApp) y sin anuncios multianunciante: cada anuncio lleva a su URL exacta.
 
 - Los 4 anuncios llevan marcada la casilla «El anuncio incluye contenido multimedia creado o editado con IA» (Chris, 6/12/2026).
