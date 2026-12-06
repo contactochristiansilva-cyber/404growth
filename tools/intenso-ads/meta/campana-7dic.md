@@ -8,7 +8,7 @@
 - Los 4 anuncios llevan marcada la casilla «El anuncio incluye contenido multimedia creado o editado con IA» (Chris, 6/12/2026).
 - Anuncios sin nada de IA de Meta: sin variaciones de texto, imágenes de IA, mejoras (retoques, subtítulos, detalles de diseño, etiquetas de producto), mejoras esenciales (comentarios pertinentes, mejorar llamada a la acción, efectos de vídeo; vienen activadas por defecto y se apagan en «Mejoras de contenido de Advantage+ › Editar» del formulario, no en el asistente), traducción, contenido relacionado, productos del catálogo junto al vídeo, «Optimizar texto por persona» ni promociones. El catálogo de Shopify queda unido a la campaña (Advantage+ de ventas no deja quitarlo).
 - Píxel comprobado el 6/12/2026: Compra llega por navegador y servidor (canal de Meta de Shopify, calidad 7,6) con los pedidos #1010–#1015.
-- Estado el 6/12/2026: campaña, conjunto y los 4 anuncios en borrador. Falta el sí de Chris para publicar.
+- Publicada el 6/12/2026 a las 19:12 con el sí de Chris: conjunto «Programado» para el 7/12 a las 00:00 y los 4 anuncios «En proceso» (revisión de Meta).
 
 ## Anuncios
 
