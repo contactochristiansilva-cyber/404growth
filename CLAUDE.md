@@ -792,6 +792,15 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
   - la ficha de Google Maps (`/search?tbm=map`) da la web que no ponen en Instagram: así se vieron webs cerradas con contraseña o sin tienda;
   - desde Instagram, sin pestaña compartida, las listas pasan de una pestaña a otra a mano: conviene filtrar mucho antes (Latinoamérica, CRM) para pasar pocas.
 
+## Scrapeo del 9/12 para el 10 y el 11/12: más de 10.000 seguidores y anuncios en Meta (`seed_20261210`)
+
+- Chris (9/12/2026): las de pocos seguidores «ni siquiera lo han planteado en su vida». Ahora **mínimo 10.000 seguidores** y, mejor, que hayan anunciado en Meta (activos o en algún momento). **Orden:** primero las que han anunciado, de más a menos seguidores; después las que no, de más a menos seguidores. Mismos filtros de siempre (tienda física en España, moda/calzado/joyería, sin tienda online que venda o muy floja, activas, fuera del CRM, nada árabe).
+- **67 tiendas** (no se llegó a 70 tras unas 1.250 búsquedas y 9.700 perfiles: casi todas las de +10.000 ya venden online): 36 con anuncios (22 con anuncios en noviembre o diciembre) y 31 sin; 64 de moda, 2 joyerías y 1 zapatería. La primera es Anna Mandara (Bilbao, 276.000 seguidores, web en mantenimiento, 21 anuncios).
+- Todo en `prospeccion/scrapeo-9dic/` (`mkleads.py` + `stats.json` → `leads.json`, `mkrows.py`, `patch_s12.py`, prueba `t_s12.mjs 67` con 13 comprobaciones, `revision.md`).
+- En el CRM como `SEED12` (duodécima lista de `seedOnce`), **sin propuesta**, `order` 5001–5067 en el orden pedido, 34 el 10/12 y 33 el 11/12. Las que han anunciado llevan `flags: ['meta-ads']`, prioridad 95 y en las notas cuántos anuncios y de cuándo. 14 con `waOk: false`; 22 con prioridad 50 (solo fijo o sin teléfono).
+- Anuncios: `AdLibrarySearchPaginationQuery` desde facebook.com/ads/library por la página enlazada o por frase exacta del nombre; **revisar el nombre del anunciante a mano** (la coincidencia por nombre da falsos: «Embutidos Pedro y Ana», «Cuinem per tu»).
+- Admin del Mac con la huella 3f2900f6164b7a37 (copia de antes en `anterior/worker-c110d297-9dic-antes-seed12.js`, fuentes en `fuentes-seed12/`). Falta `subir.command`.
+
 ## Lote 39 (17/11/2026): 30 propuestas sin moda ni comida, fotos de Google Flow
 
 - Las 30 del scrapeo del 17/11 (arriba), con la tienda «Editorial» del lote 37 (`gen37a.py`) y la propuesta de siempre (`gen33v.py`). Publicadas en el Mac (`web117-404growth`, con sus `p/<slug>/index.html`), a falta de `subir-web.command` y `subir.command`.
