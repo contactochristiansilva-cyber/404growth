@@ -1,0 +1,47 @@
+{
+ "slug": "colonial",
+ "msgs": [
+  {
+   "ids": [
+    "h",
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "refs": [
+    "colonial-05.jpg",
+    "colonial-06.jpg",
+    "colonial-18.jpg",
+    "colonial-09.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional male fashion model (a man). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «h» (formato 16:9, referencia colonial-05.jpg, aplica la REGLA A): A stylish Spanish man in his thirties wearing a light beige wool overshirt jacket over a brown hoodie and blue jeans from the reference, walking at a pedestrian shopping street of the centre of Sabadell, Barcelona, Spain, golden hour. One single continuous photograph, never a split screen, diptych, panel or collage. The subject stands in the right third of the frame and the same scene continues to the left, softly out of focus and calm, with room for a headline. Wide editorial campaign image, cinematic natural light. IMAGEN 2 «p1» (formato 3:4, referencia colonial-06.jpg, aplica la REGLA A): E-commerce product photo for a fashion boutique: a model wearing a brown and black check fleece zip jacket with a high collar, no logo from the reference, standing naturally, framed from just above the lips (face cropped at the mouth) down to the shoes so the whole outfit is visible, centred, on a seamless warm light (#ECE7E0) studio background with a soft natural floor shadow, soft diffused daylight from the left. IMAGEN 3 «p2» (formato 3:4, referencia colonial-18.jpg, aplica la REGLA A): E-commerce product photo for a fashion boutique: a model wearing a brown suede biker jacket over a white t-shirt and jeans, no logo from the reference, standing naturally, framed from just above the lips (face cropped at the mouth) down to the shoes so the whole outfit is visible, centred, on a seamless warm light (#ECE7E0) studio background with a soft natural floor shadow, soft diffused daylight from the left. IMAGEN 4 «p3» (formato 3:4, referencia colonial-09.jpg, aplica la REGLA B): E-commerce product photo of a brown houndstooth wool coat with a cream scarf, no logo from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 5 «p4» (formato 3:4, sin referencia, aplica la REGLA B): E-commerce product photo of a dark navy quilted puffer jacket with a high collar, plain, no logo (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail."
+  },
+  {
+   "ids": [
+    "p5",
+    "p6",
+    "l1",
+    "l2",
+    "b"
+   ],
+   "refs": [
+    "colonial-16.jpg",
+    "colonial-23.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional male fashion model (a man). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA C: Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «p5» (formato 3:4, sin referencia, aplica la REGLA A): E-commerce product photo of a pair of dark blue straight jeans, plain, no labels, no logo (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 2 «p6» (formato 3:4, referencia colonial-16.jpg, aplica la REGLA B): E-commerce product photo for a fashion boutique: a model wearing two short-sleeve knit polo jumpers with argyle pattern, one brown and blue, one pink and magenta, on wooden hangers, no logo from the reference, standing naturally, framed from just above the lips (face cropped at the mouth) down to the shoes so the whole outfit is visible, centred, on a seamless warm light (#ECE7E0) studio background with a soft natural floor shadow, soft diffused daylight from the left. IMAGEN 3 «l1» (formato 3:4, referencia colonial-23.jpg, aplica la REGLA B): Lifestyle fashion photo: a model wearing a mannequin in a red fluffy knit cardigan over a white lace top and a check mini skirt in a fashion store, no logo from the reference, candid and relaxed in a sunny street of Sabadell, Spain, natural light, framed from the knees up, editorial, shallow depth of field. IMAGEN 4 «l2» (formato 3:4, sin referencia, aplica la REGLA B): Lifestyle fashion photo: a model wearing a stack of folded knit jumpers in navy, cream and grey on a round stool, close up, no labels, no logo from the reference, candid and relaxed in a sunny street of Sabadell, Spain, natural light, framed from the knees up, editorial, shallow depth of field. IMAGEN 5 «b» (formato 16:9, sin referencia, aplica la REGLA C): Wide interior photo: the inside of a modern men's and women's fashion store with vertical wooden slats, light floor, mannequins in autumn jackets and knitwear, autumn flowers, warm spotlights, no people, no text, no brand names, inspired by the reference, photographed like a design magazine, beautiful natural light, inviting and tidy. One single continuous photograph, never a split screen or collage."
+  }
+ ],
+ "K": {
+  "h": "A stylish Spanish man in his thirties wearing a light beige ",
+  "p1": "ct photo for a fashion boutique: a model wearing a brown and",
+  "p2": "ct photo for a fashion boutique: a model wearing a brown sue",
+  "p3": "E-commerce product photo of a brown houndstooth wool coat wi",
+  "p4": "E-commerce product photo of a dark navy quilted puffer jacke",
+  "p5": "E-commerce product photo of a pair of dark blue straight jea",
+  "p6": "ce product photo for a fashion boutique: a model wearing two",
+  "l1": "Lifestyle fashion photo: a model wearing a mannequin in a re",
+  "l2": "Lifestyle fashion photo: a model wearing a stack of folded k",
+  "b": "Wide interior photo: the inside of a modern men's and women'"
+ }
+}
