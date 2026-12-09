@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Boutique Aura",
+ "ig": "auramoda",
+ "f": 14452,
+ "city": "Agramunt",
+ "cityfull": "Agramunt (Lleida)",
+ "address": "Calle Sió 8",
+ "logo": {
+  "text": "Boutique Aura"
+ },
+ "cats": [
+  [
+   "Chaquetas",
+   "p3"
+  ],
+  [
+   "Bolsos",
+   "p2"
+  ],
+  [
+   "Calzado",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Pantalón de piel"
+  },
+  {
+   "id": "p2",
+   "name": "Bolso de ante"
+  },
+  {
+   "id": "p3",
+   "name": "Chaqueta cruda"
+  },
+  {
+   "id": "p4",
+   "name": "Capa de lana"
+  },
+  {
+   "id": "p5",
+   "name": "Chaqueta corta"
+  },
+  {
+   "id": "p6",
+   "name": "Botas altas"
+  }
+ ],
+ "theme": {}
+}

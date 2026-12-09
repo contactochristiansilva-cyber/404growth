@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "ROSS",
+ "ig": "rosscaballero_",
+ "f": 12463,
+ "city": "Torredelcampo",
+ "cityfull": "Torredelcampo (Jaén)",
+ "address": "",
+ "logo": {
+  "text": "ROSS"
+ },
+ "cats": [
+  [
+   "Ceremonia",
+   "p1"
+  ],
+  [
+   "Americanas",
+   "p3"
+  ],
+  [
+   "Abrigos",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Traje de ceremonia"
+  },
+  {
+   "id": "p2",
+   "name": "Traje beige"
+  },
+  {
+   "id": "p3",
+   "name": "Americana mostaza"
+  },
+  {
+   "id": "p4",
+   "name": "Abrigo de paño"
+  },
+  {
+   "id": "p5",
+   "name": "Cazadora de ante"
+  },
+  {
+   "id": "p6",
+   "name": "Chaqueta de punto"
+  }
+ ],
+ "theme": {}
+}

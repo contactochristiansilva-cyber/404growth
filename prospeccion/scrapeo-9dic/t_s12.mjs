@@ -1,8 +1,8 @@
 // 9/12: SEED12 (seed_20261210), las tiendas del scrapeo del 9/12 (más de 10.000 seguidores; primero las que han anunciado en Meta).
-// uso: node t_s12.mjs <número de tiendas> (desde una carpeta con d1shim.mjs y w12mod.mjs = copia del worker con export {…})
+// uso: node t_s12.mjs <número de tiendas> [con propuesta] (desde una carpeta con d1shim.mjs y w12mod.mjs = copia del worker con export {…})
 import { makeD1 } from './d1shim.mjs';
 import * as W from './w12mod.mjs';
-const N = +process.argv[2];
+const N = +process.argv[2]; const P = +(process.argv[3] || 0);
 const { seedOnce, DDL, SEED12, SEED12_KEY, LEAD_DEL } = W;
 let ok = 0, ko = 0; const t = (c, m) => { if (c) ok++; else { ko++; console.log('FALLO:', m); } };
 const K = ['', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11'];
@@ -21,7 +21,7 @@ t(o.slice(0, nAds).every(x => x.flags.includes('meta-ads')) && o.slice(nAds).eve
 const desc = (a) => a.every((x, i) => !i || a[i - 1].igFollowers >= x.igFollowers);
 t(desc(o.slice(0, nAds)) && desc(o.slice(nAds)), 'cada grupo de más a menos seguidores');
 t(o.every((x, i) => x.order === 5001 + i), 'order 5001…');
-t(o.every(x => !x.slug && !x.pageUrl), 'sin propuesta');
+t(o.filter(x => x.slug).length === P && o.every(x => x.slug ? x.pageUrl === `https://404growth.com/p/${x.slug}/` && x.notes.includes('/p/' + x.slug + '/') : !x.pageUrl), P + ' con propuesta, el resto sin');
 const env = { DB: makeD1(), SEED_LOCAL: 1 }; for (const s of DDL) env.DB._db.exec(s); const db = env.DB._db;
 for (const k of keys) db.prepare("INSERT INTO meta (k, v) VALUES (?, '1')").run(k);
 db.prepare("INSERT INTO meta (k, v) VALUES ('crm_rev', '9')").run();

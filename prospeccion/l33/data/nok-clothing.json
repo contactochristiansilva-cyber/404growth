@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "NOK Clothing",
+ "ig": "nok_clothing",
+ "f": 17085,
+ "city": "Barcelona",
+ "cityfull": "Barcelona",
+ "address": "C/ Casanova 262 (showroom, cita previa)",
+ "logo": {
+  "text": "NOK Clothing"
+ },
+ "cats": [
+  [
+   "Faldas",
+   "p2"
+  ],
+  [
+   "Vestidos",
+   "p4"
+  ],
+  [
+   "Bolsos",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Pantalón de terciopelo"
+  },
+  {
+   "id": "p2",
+   "name": "Falda de cuadros"
+  },
+  {
+   "id": "p3",
+   "name": "Falda midi de cuadros"
+  },
+  {
+   "id": "p4",
+   "name": "Vestido camisero floral"
+  },
+  {
+   "id": "p5",
+   "name": "Clutch de rafia"
+  },
+  {
+   "id": "p6",
+   "name": "Top de terciopelo"
+  }
+ ],
+ "theme": {}
+}

@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "El Espacio de la Novia",
+ "ig": "el_espaciodelanovia",
+ "f": 24230,
+ "city": "Badalona",
+ "cityfull": "Badalona (Barcelona)",
+ "address": "Av. Martí i Pujol 104",
+ "logo": {
+  "text": "El Espacio de la Novia"
+ },
+ "cats": [
+  [
+   "Novias",
+   "p1"
+  ],
+  [
+   "Capas",
+   "p3"
+  ],
+  [
+   "Invitadas",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Novia de encaje"
+  },
+  {
+   "id": "p2",
+   "name": "Novia boho"
+  },
+  {
+   "id": "p3",
+   "name": "Vestido con capa"
+  },
+  {
+   "id": "p4",
+   "name": "Novia de tul"
+  },
+  {
+   "id": "p5",
+   "name": "Invitada brillo"
+  },
+  {
+   "id": "p6",
+   "name": "Invitada negro"
+  }
+ ],
+ "theme": {}
+}

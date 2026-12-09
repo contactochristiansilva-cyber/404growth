@@ -1,0 +1,51 @@
+{
+ "slug": "agurcho",
+ "msgs": [
+  {
+   "ids": [
+    "h",
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "refs": [
+    "agurcho-05.jpg",
+    "agurcho-03.jpg",
+    "agurcho-06.jpg",
+    "agurcho-15.jpg",
+    "agurcho-22.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «h» (formato 4:3, referencia agurcho-05.jpg, aplica la REGLA A): Luxury campaign still life of an art deco ring with an oval emerald surrounded by small diamonds on a grey velvet stand from the reference, arranged on pale travertine stone with soft late-afternoon sunlight and delicate shadows, the piece filling the centre-right of the frame, warm ivory tones, macro-sharp detail. One single continuous photograph. IMAGEN 2 «p1» (formato 3:4, referencia agurcho-03.jpg, aplica la REGLA A): Luxury jewellery e-commerce photo of an antique gold ring with a yellow diamond framed by small square emeralds from the reference, centred on a seamless ivory (#F4EFE6) background with a soft natural shadow, the whole piece visible and large in the frame, macro-sharp metal and stone detail, soft diffused daylight. IMAGEN 3 «p2» (formato 3:4, referencia agurcho-06.jpg, aplica la REGLA A): Luxury jewellery e-commerce photo of an antique ring with a triangle of rubies and two small diamonds from the reference, centred on a seamless ivory (#F4EFE6) background with a soft natural shadow, the whole piece visible and large in the frame, macro-sharp metal and stone detail, soft diffused daylight. IMAGEN 4 «p3» (formato 3:4, referencia agurcho-15.jpg, aplica la REGLA A): Luxury jewellery e-commerce photo of an antique gold brooch shaped like a clover with three big oval amethysts from the reference, centred on a seamless ivory (#F4EFE6) background with a soft natural shadow, the whole piece visible and large in the frame, macro-sharp metal and stone detail, soft diffused daylight. IMAGEN 5 «p4» (formato 3:4, referencia agurcho-22.jpg, aplica la REGLA A): Luxury jewellery e-commerce photo of a pair of antique gold bow drop earrings with small diamonds from the reference, centred on a seamless ivory (#F4EFE6) background with a soft natural shadow, the whole piece visible and large in the frame, macro-sharp metal and stone detail, soft diffused daylight."
+  },
+  {
+   "ids": [
+    "p5",
+    "p6",
+    "l1",
+    "l2",
+    "b"
+   ],
+   "refs": [
+    "agurcho-04.jpg",
+    "agurcho-23.jpg",
+    "agurcho-16.jpg",
+    "agurcho-21.jpg",
+    "agurcho-08.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «p5» (formato 3:4, referencia agurcho-04.jpg, aplica la REGLA A): Luxury jewellery e-commerce photo of an antique gold bangle with three small diamond flowers from the reference, centred on a seamless ivory (#F4EFE6) background with a soft natural shadow, the whole piece visible and large in the frame, macro-sharp metal and stone detail, soft diffused daylight. IMAGEN 2 «p6» (formato 3:4, referencia agurcho-23.jpg, aplica la REGLA A): Luxury jewellery e-commerce photo of an antique ring with a big oval ruby surrounded by old cut diamonds from the reference, centred on a seamless ivory (#F4EFE6) background with a soft natural shadow, the whole piece visible and large in the frame, macro-sharp metal and stone detail, soft diffused daylight. IMAGEN 3 «l1» (formato 3:4, referencia agurcho-16.jpg, aplica la REGLA A): Lifestyle photo: an antique gold link bracelet on a soft grey background, like in the reference, soft natural light, editorial, warm and inviting, shallow depth of field. IMAGEN 4 «l2» (formato 3:4, referencia agurcho-21.jpg, aplica la REGLA A): Lifestyle photo: a pair of platinum earrings with baguette diamonds shaped like ribbons, close up, like in the reference, soft natural light, editorial, warm and inviting, shallow depth of field. IMAGEN 5 «b» (formato 16:9, referencia agurcho-08.jpg, aplica la REGLA B): Wide interior photo: the inside of an antique jewellery shop with glass display cases full of jewels, warm lights and old wooden furniture, no people, no text, inspired by the reference, photographed like a design magazine, beautiful natural light, inviting and tidy. One single continuous photograph, never a split screen or collage."
+  }
+ ],
+ "K": {
+  "h": "Luxury campaign still life of an art deco ring with an oval ",
+  "p1": "Luxury jewellery e-commerce photo of an antique gold ring wi",
+  "p2": "ry jewellery e-commerce photo of an antique ring with a tria",
+  "p3": "Luxury jewellery e-commerce photo of an antique gold brooch ",
+  "p4": "Luxury jewellery e-commerce photo of a pair of antique gold ",
+  "p5": "Luxury jewellery e-commerce photo of an antique gold bangle ",
+  "p6": "ry jewellery e-commerce photo of an antique ring with a big ",
+  "l1": "Lifestyle photo: an antique gold link bracelet on a soft gre",
+  "l2": "Lifestyle photo: a pair of platinum earrings with baguette d",
+  "b": "Wide interior photo: the inside of an antique jewellery shop"
+ }
+}

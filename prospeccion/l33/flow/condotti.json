@@ -1,0 +1,50 @@
+{
+ "slug": "condotti",
+ "msgs": [
+  {
+   "ids": [
+    "h",
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "refs": [
+    "condotti-06.jpg",
+    "condotti-03.jpg",
+    "condotti-15.jpg",
+    "condotti-13.jpg",
+    "condotti-24.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional male fashion model (a man). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «h» (formato 16:9, referencia condotti-06.jpg, aplica la REGLA A): A stylish Spanish man in his thirties wearing a brown and grey check wool blazer with a brown roll neck and brown trousers from the reference, walking at a street of the centre of Santander, Spain, with elegant buildings and trees, golden hour. One single continuous photograph, never a split screen, diptych, panel or collage. The subject stands in the right third of the frame and the same scene continues to the left, softly out of focus and calm, with room for a headline. Wide editorial campaign image, cinematic natural light. IMAGEN 2 «p1» (formato 3:4, referencia condotti-03.jpg, aplica la REGLA B): E-commerce product photo of a navy blue padded technical jacket with a high collar (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 3 «p2» (formato 3:4, referencia condotti-15.jpg, aplica la REGLA A): E-commerce product photo for a fashion boutique: a model wearing a long grey and burgundy check wool overcoat from the reference, standing naturally, framed from just above the lips (face cropped at the mouth) down to the shoes so the whole outfit is visible, centred, on a seamless warm light (#ECE7E0) studio background with a soft natural floor shadow, soft diffused daylight from the left. IMAGEN 4 «p3» (formato 3:4, referencia condotti-13.jpg, aplica la REGLA B): E-commerce product photo of a chocolate brown knit jumper with a small denim patch pocket (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 5 «p4» (formato 3:4, referencia condotti-24.jpg, aplica la REGLA B): E-commerce product photo of a mustard and brown paisley print shirt (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail."
+  },
+  {
+   "ids": [
+    "p5",
+    "p6",
+    "l1",
+    "l2",
+    "b"
+   ],
+   "refs": [
+    "condotti-16.jpg",
+    "condotti-12.jpg",
+    "condotti-19.jpg",
+    "condotti-17.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional male fashion model (a man). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA C: Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «p5» (formato 3:4, referencia condotti-16.jpg, aplica la REGLA A): E-commerce product photo of a brown herringbone tweed blazer (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 2 «p6» (formato 3:4, referencia condotti-12.jpg, aplica la REGLA B): E-commerce product photo for a fashion boutique: a model wearing a beige knit waistcoat over a navy roll neck from the reference, standing naturally, framed from just above the lips (face cropped at the mouth) down to the shoes so the whole outfit is visible, centred, on a seamless warm light (#ECE7E0) studio background with a soft natural floor shadow, soft diffused daylight from the left. IMAGEN 3 «l1» (formato 3:4, referencia condotti-19.jpg, aplica la REGLA B): Lifestyle fashion photo: a model wearing a man in a navy overshirt jacket, a white t-shirt and navy wide trousers on a city street from the reference, candid and relaxed in a sunny street of Santander, Spain, natural light, framed from the knees up, editorial, shallow depth of field. IMAGEN 4 «l2» (formato 3:4, referencia condotti-17.jpg, aplica la REGLA B): Lifestyle photo: a brown tweed baseball cap and a black roll neck, close up, like in the reference, soft natural light, editorial, warm and inviting, shallow depth of field. IMAGEN 5 «b» (formato 16:9, sin referencia, aplica la REGLA C): Wide interior photo: the inside of a men's Italian fashion shop with wooden shelves full of folded knitwear, shirts and caps, blue walls and warm lights, no people, no text, inspired by the reference, photographed like a design magazine, beautiful natural light, inviting and tidy. One single continuous photograph, never a split screen or collage."
+  }
+ ],
+ "K": {
+  "h": "A stylish Spanish man in his thirties wearing a brown and gr",
+  "p1": "E-commerce product photo of a navy blue padded technical jac",
+  "p2": "ce product photo for a fashion boutique: a model wearing a l",
+  "p3": "E-commerce product photo of a chocolate brown knit jumper wi",
+  "p4": "E-commerce product photo of a mustard and brown paisley prin",
+  "p5": "E-commerce product photo of a brown herringbone tweed blazer",
+  "p6": "ce product photo for a fashion boutique: a model wearing a b",
+  "l1": "Lifestyle fashion photo: a model wearing a man in a navy ove",
+  "l2": "Lifestyle photo: a brown tweed baseball cap and a black roll",
+  "b": "Wide interior photo: the inside of a men's Italian fashion s"
+ }
+}

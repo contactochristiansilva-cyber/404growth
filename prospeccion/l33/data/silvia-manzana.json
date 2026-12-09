@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Silvia Manzana",
+ "ig": "silvia_manzana",
+ "f": 10154,
+ "city": "Sant Cugat del Vallès",
+ "cityfull": "Sant Cugat del Vallès (Barcelona)",
+ "address": "Plaza Galtes 5 (tienda) y Manel Farrés 15 (taller)",
+ "logo": {
+  "text": "Silvia Manzana"
+ },
+ "cats": [
+  [
+   "Abrigos",
+   "p1"
+  ],
+  [
+   "Vestidos",
+   "p2"
+  ],
+  [
+   "Faldas",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Abrigo de cuadros"
+  },
+  {
+   "id": "p2",
+   "name": "Vestido cruzado"
+  },
+  {
+   "id": "p3",
+   "name": "Vestido de volumen"
+  },
+  {
+   "id": "p4",
+   "name": "Vestido de raso"
+  },
+  {
+   "id": "p5",
+   "name": "Chaqueta con cuello"
+  },
+  {
+   "id": "p6",
+   "name": "Pantalón globo"
+  }
+ ],
+ "theme": {}
+}

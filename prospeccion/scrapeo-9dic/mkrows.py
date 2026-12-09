@@ -1,11 +1,14 @@
 # 9/12/2026: filas del CRM (SEED12) para las tiendas de leads.json, en el orden que pidió Chris:
 #   1) las que han tenido anuncios en Meta, de más a menos seguidores; 2) las que no, de más a menos seguidores.
 # Sin propuesta todavía. Reparto: las primeras PER_DAY al primer día, las siguientes al segundo… sin dos del mismo pueblo el mismo día.
-# uso: python3 mkrows.py leads.json <primer día AAAA-MM-DD> <por día> rows.js
+# uso: python3 mkrows.py leads.json <primer día AAAA-MM-DD> <por día> rows.js [sel51.json …]  (con sel: las que ya tienen propuesta llevan slug y pageUrl)
 import datetime, json, re, sys, unicodedata
 src, day0, per, out = sys.argv[1], sys.argv[2], int(sys.argv[3]), sys.argv[4]
+SEL = {x['ig']: x['slug'] for f in sys.argv[5:] for x in json.load(open(f, encoding='utf-8'))}
 PFX = {'moda': 'mod', 'joya': 'joy', 'sneakers': 'snk'}
 NAMES = {'moda': 'moda', 'joya': 'joyería', 'sneakers': 'zapatería'}
+# Fuera del lote (sin propuesta, sin día, prioridad 20): no encajan al revisar sus fotos
+OUT = {'elpandita_desavio': 'AVISO (9/12): no es tienda de moda, vende golosinas, juguetes y pasteles (perecedero). Fuera del lote.'}
 MES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
 leads = json.load(open(src, encoding='utf-8'))
 
@@ -82,7 +85,7 @@ for i, x in enumerate(order):
     if fijo:
         c.append(f"fijo {tel(fijo)}" + (' (lo publican como WhatsApp)' if wa_pub and not mob else ''))
     notes.append('Contacto: ' + (' · '.join(c) if c else 'ninguno publicado: escribir por Instagram'))
-    notes.append(f"Scrapeo del 9/12 (más de 10.000 seguidores; primero las que han anunciado en Meta). Orden {i + 1} de {len(order)}. Falta su propuesta.")
+    notes.append(f"Scrapeo del 9/12 (más de 10.000 seguidores; primero las que han anunciado en Meta). Orden {i + 1} de {len(order)}. " + (f"Propuesta (lote 51, v42b con «Resultados reales en Shopify»): 404growth.com/p/{SEL[x['ig']]}/" if x['ig'] in SEL else "Falta su propuesta."))
     if x['aviso']:
         notes.append('AVISO: ' + x['aviso'])
     pr = 95 if x['ads'] else 85
@@ -96,15 +99,20 @@ for i, x in enumerate(order):
          "priority": pr, "region": x['region'], "lotDay": days[x['ig']], "order": 5001 + i}
     if mob and not wa_pub:
         d['waOk'] = False   # el negocio no dice que ese móvil tenga WhatsApp: «Instagram» sale primero
+    if x['ig'] in SEL:
+        d['slug'] = SEL[x['ig']]; d['pageUrl'] = f"https://404growth.com/p/{SEL[x['ig']]}/"
+    if x['ig'] in OUT:
+        d['notes'] = d['notes'].replace('Falta su propuesta.', 'Sin propuesta.') + '\n' + OUT[x['ig']]
+        d['priority'] = 20; d.pop('lotDay')
     rows.append([lid, d])
 
 cnt = {}
 for _, d in rows:
     cnt[d['niche']] = cnt.get(d['niche'], 0) + 1
 desc = ", ".join(f"{v} de {NAMES[k]}" for k, v in sorted(cnt.items(), key=lambda kv: -kv[1]))
-js = (f'const SEED12_KEY = "seed_20261210";   // 9/12: {len(rows)} tiendas con más de 10.000 seguidores ({desc}); primero las {len(ads)} que han anunciado en Meta, de más a menos seguidores; sin propuesta todavía\n'
+js = (f'const SEED12_KEY = "seed_20261210";   // 9/12: {len(rows)} tiendas con más de 10.000 seguidores ({desc}); primero las {len(ads)} que han anunciado en Meta, de más a menos seguidores; {sum(1 for _, d in rows if "slug" in d)} con propuesta (lote 51)\n'
       'const SEED12 = ' + json.dumps(rows, ensure_ascii=False) + ';\n')
 open(out, 'w', encoding='utf-8').write(js)
 for _, d in rows:
-    print(d['order'], d['lotDay'], d['priority'], d.get('waOk', ''), d['igFollowers'], 'ADS' if 'meta-ads' in d['flags'] else '-', d['name'], '|', d['zone'])
+    print(d['order'], d.get('lotDay', '-'), d['priority'], d.get('waOk', ''), d['igFollowers'], 'ADS' if 'meta-ads' in d['flags'] else '-', d['name'], '|', d['zone'])
 print(len(rows), cnt, 'con anuncios:', len(ads), 'waOk false:', sum(1 for _, d in rows if d.get('waOk') is False), 'sin teléfono:', sum(1 for _, d in rows if not d['phone']))

@@ -1,0 +1,53 @@
+{
+ "niche": "joya",
+ "name": "Agurcho Iruretagoyena",
+ "ig": "agurcho",
+ "f": 28487,
+ "city": "Pamplona",
+ "cityfull": "Pamplona (Navarra)",
+ "address": "Av. Baja Navarra 8 (Pamplona) y C/ Miramar 4 (San Sebastián)",
+ "logo": {
+  "text": "Agurcho Iruretagoyena"
+ },
+ "cats": [
+  [
+   "Anillos",
+   "p1"
+  ],
+  [
+   "Broches",
+   "p3"
+  ],
+  [
+   "Pendientes",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Anillo esmeraldas"
+  },
+  {
+   "id": "p2",
+   "name": "Anillo de rubíes"
+  },
+  {
+   "id": "p3",
+   "name": "Broche de amatistas"
+  },
+  {
+   "id": "p4",
+   "name": "Pendientes de lazo"
+  },
+  {
+   "id": "p5",
+   "name": "Brazalete antiguo"
+  },
+  {
+   "id": "p6",
+   "name": "Anillo rosetón"
+  }
+ ],
+ "theme": {}
+}

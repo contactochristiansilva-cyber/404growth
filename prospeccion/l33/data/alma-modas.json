@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Alma Modas",
+ "ig": "almamodas",
+ "f": 90772,
+ "city": "Torremolinos",
+ "cityfull": "Torremolinos (Málaga)",
+ "address": "Calle Eduardo Aguilera Romero 15",
+ "logo": {
+  "text": "Alma Modas"
+ },
+ "cats": [
+  [
+   "Graduación",
+   "p1"
+  ],
+  [
+   "Invitada",
+   "p2"
+  ],
+  [
+   "Monos",
+   "p3"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Vestido de lentejuelas"
+  },
+  {
+   "id": "p2",
+   "name": "Vestido halter"
+  },
+  {
+   "id": "p3",
+   "name": "Mono de encaje"
+  },
+  {
+   "id": "p4",
+   "name": "Mono de lentejuelas"
+  },
+  {
+   "id": "p5",
+   "name": "Vestido champán"
+  },
+  {
+   "id": "p6",
+   "name": "Vestido azul noche"
+  }
+ ],
+ "theme": {}
+}

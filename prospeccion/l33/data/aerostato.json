@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Aerostato",
+ "ig": "aerostatoronda",
+ "f": 13228,
+ "city": "Ronda",
+ "cityfull": "Ronda (Málaga)",
+ "address": "C/ Espinel 39",
+ "logo": {
+  "text": "Aerostato"
+ },
+ "cats": [
+  [
+   "Complementos",
+   "p2"
+  ],
+  [
+   "Punto",
+   "p4"
+  ],
+  [
+   "Bolsos",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Gorra de borreguito"
+  },
+  {
+   "id": "p2",
+   "name": "Bufanda de lana"
+  },
+  {
+   "id": "p3",
+   "name": "Cuello de pelo"
+  },
+  {
+   "id": "p4",
+   "name": "Jersey de rayas"
+  },
+  {
+   "id": "p5",
+   "name": "Bolso acolchado"
+  },
+  {
+   "id": "p6",
+   "name": "Vestido americana"
+  }
+ ],
+ "theme": {}
+}

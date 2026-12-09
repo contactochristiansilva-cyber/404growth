@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "El Armario de Paula",
+ "ig": "elarmariodepaula.cmb",
+ "f": 19871,
+ "city": "Cambrils",
+ "cityfull": "Cambrils (Tarragona)",
+ "address": "Plaza Catalunya 2 y C/ Consolat de Mar 7",
+ "logo": {
+  "text": "El Armario de Paula"
+ },
+ "cats": [
+  [
+   "Chaquetas",
+   "p1"
+  ],
+  [
+   "Blusas",
+   "p4"
+  ],
+  [
+   "Jerseys",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Chaqueta de cuadros"
+  },
+  {
+   "id": "p2",
+   "name": "Peto de pana"
+  },
+  {
+   "id": "p3",
+   "name": "Top de punto"
+  },
+  {
+   "id": "p4",
+   "name": "Blusa bordada"
+  },
+  {
+   "id": "p5",
+   "name": "Jersey de rayas"
+  },
+  {
+   "id": "p6",
+   "name": "Abrigo bordado"
+  }
+ ],
+ "theme": {}
+}

@@ -1,0 +1,48 @@
+{
+ "slug": "odet-sauc",
+ "msgs": [
+  {
+   "ids": [
+    "h",
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "refs": [
+    "odet-sauc-15.jpg",
+    "odet-sauc-07.jpg",
+    "odet-sauc-19.jpg",
+    "odet-sauc-03.jpg",
+    "odet-sauc-02.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional female fashion model (a woman). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «h» (formato 16:9, referencia odet-sauc-15.jpg, aplica la REGLA A): A stylish Spanish woman in her thirties wearing a boho lace wedding dress with long open bell sleeves from the reference, walking at a sunny garden of an old modernist house in Mollet del Vallès, near Barcelona, Spain, with tall grass and olive trees, golden hour. One single continuous photograph, never a split screen, diptych, panel or collage. The subject stands in the right third of the frame and the same scene continues to the left, softly out of focus and calm, with room for a headline. Wide editorial campaign image, cinematic natural light. IMAGEN 2 «p1» (formato 3:4, referencia odet-sauc-07.jpg, aplica la REGLA A): E-commerce product photo for a fashion boutique: a model wearing a boho ivory lace wedding dress with a deep V neck on a dress form from the reference, standing naturally, framed from just above the lips (face cropped at the mouth) down to the shoes so the whole outfit is visible, centred, on a seamless warm light (#ECE7E0) studio background with a soft natural floor shadow, soft diffused daylight from the left. IMAGEN 3 «p2» (formato 3:4, referencia odet-sauc-19.jpg, aplica la REGLA A): E-commerce product photo for a fashion boutique: a model wearing a boho white wedding dress with small embroidered red and pink flowers from the reference, standing naturally, framed from just above the lips (face cropped at the mouth) down to the shoes so the whole outfit is visible, centred, on a seamless warm light (#ECE7E0) studio background with a soft natural floor shadow, soft diffused daylight from the left. IMAGEN 4 «p3» (formato 3:4, referencia odet-sauc-03.jpg, aplica la REGLA A): E-commerce product photo for a fashion boutique: a model wearing an ivory crochet lace wedding dress with an open back from the reference, standing naturally, framed from just above the lips (face cropped at the mouth) down to the shoes so the whole outfit is visible, centred, on a seamless warm light (#ECE7E0) studio background with a soft natural floor shadow, soft diffused daylight from the left. IMAGEN 5 «p4» (formato 3:4, referencia odet-sauc-02.jpg, aplica la REGLA A): E-commerce product photo for a fashion boutique: a model wearing a long sheer bridal cape embroidered with a golden sun and moon from the reference, standing naturally, framed from just above the lips (face cropped at the mouth) down to the shoes so the whole outfit is visible, centred, on a seamless warm light (#ECE7E0) studio background with a soft natural floor shadow, soft diffused daylight from the left."
+  },
+  {
+   "ids": [
+    "p5",
+    "p6",
+    "l1",
+    "l2",
+    "b"
+   ],
+   "refs": [
+    "odet-sauc-22.jpg",
+    "odet-sauc-01.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional female fashion model (a woman). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «p5» (formato 3:4, sin referencia, aplica la REGLA A): E-commerce product photo for a fashion boutique: a model wearing a short ivory lace bridal jacket with long sleeves from the reference, standing naturally, framed from just above the lips (face cropped at the mouth) down to the shoes so the whole outfit is visible, centred, on a seamless warm light (#ECE7E0) studio background with a soft natural floor shadow, soft diffused daylight from the left. IMAGEN 2 «p6» (formato 3:4, sin referencia, aplica la REGLA A): E-commerce product photo for a fashion boutique: a model wearing an ivory bridal veil with a delicate lace border from the reference, standing naturally, framed from just above the lips (face cropped at the mouth) down to the shoes so the whole outfit is visible, centred, on a seamless warm light (#ECE7E0) studio background with a soft natural floor shadow, soft diffused daylight from the left. IMAGEN 3 «l1» (formato 3:4, referencia odet-sauc-22.jpg, aplica la REGLA A): Lifestyle fashion photo: a model wearing a bride in a boho lace dress and a groom in white dancing at sunset in a courtyard from the reference, candid and relaxed in a sunny street of Mollet del Vallès, Spain, natural light, framed from the knees up, editorial, shallow depth of field. IMAGEN 4 «l2» (formato 3:4, sin referencia, aplica la REGLA A): Lifestyle fashion photo: a model wearing the hem of a boho ivory lace wedding dress on a patterned tile floor, close up from the reference, candid and relaxed in a sunny street of Mollet del Vallès, Spain, natural light, framed from the knees up, editorial, shallow depth of field. IMAGEN 5 «b» (formato 16:9, referencia odet-sauc-01.jpg, aplica la REGLA B): Wide interior photo: the inside of a romantic bridal boutique in an old house with patterned hydraulic floor tiles, white doors with stained glass and lace wedding dresses on hangers, no people, no text, inspired by the reference, photographed like a design magazine, beautiful natural light, inviting and tidy. One single continuous photograph, never a split screen or collage."
+  }
+ ],
+ "K": {
+  "h": "A stylish Spanish woman in her thirties wearing a boho lace ",
+  "p1": "ct photo for a fashion boutique: a model wearing a boho ivor",
+  "p2": "ct photo for a fashion boutique: a model wearing a boho whit",
+  "p3": "ct photo for a fashion boutique: a model wearing an ivory cr",
+  "p4": "ce product photo for a fashion boutique: a model wearing a l",
+  "p5": "ce product photo for a fashion boutique: a model wearing a s",
+  "p6": "ct photo for a fashion boutique: a model wearing an ivory br",
+  "l1": "Lifestyle fashion photo: a model wearing a bride in a boho l",
+  "l2": "Lifestyle fashion photo: a model wearing the hem of a boho i",
+  "b": "Wide interior photo: the inside of a romantic bridal boutiqu"
+ }
+}

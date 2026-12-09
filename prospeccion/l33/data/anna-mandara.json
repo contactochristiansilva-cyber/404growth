@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Anna Mandara",
+ "ig": "anna_mandara_",
+ "f": 275967,
+ "city": "Bilbao",
+ "cityfull": "Bilbao (Bizkaia)",
+ "address": "",
+ "logo": {
+  "text": "Anna Mandara"
+ },
+ "cats": [
+  [
+   "Chaquetas",
+   "p1"
+  ],
+  [
+   "Abrigos",
+   "p2"
+  ],
+  [
+   "Jerseys",
+   "p3"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Chaqueta brocada"
+  },
+  {
+   "id": "p2",
+   "name": "Abrigo con borrego"
+  },
+  {
+   "id": "p3",
+   "name": "Jersey de rombos"
+  },
+  {
+   "id": "p4",
+   "name": "Blazer de cuadros"
+  },
+  {
+   "id": "p5",
+   "name": "Vaquero bordado"
+  },
+  {
+   "id": "p6",
+   "name": "Abrigo patchwork"
+  }
+ ],
+ "theme": {}
+}

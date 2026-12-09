@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Reija Boutiques",
+ "ig": "reija.boutiques",
+ "f": 13866,
+ "city": "Zaragoza",
+ "cityfull": "Zaragoza",
+ "address": "Pº Independencia 18 y Pº Sagasta 3",
+ "logo": {
+  "text": "Reija Boutiques"
+ },
+ "cats": [
+  [
+   "Abrigos",
+   "p1"
+  ],
+  [
+   "Bolsos",
+   "p2"
+  ],
+  [
+   "Calzado",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Plumífero con capucha"
+  },
+  {
+   "id": "p2",
+   "name": "Bolso media luna"
+  },
+  {
+   "id": "p3",
+   "name": "Bolso bandolera"
+  },
+  {
+   "id": "p4",
+   "name": "Jersey de lana"
+  },
+  {
+   "id": "p5",
+   "name": "Botas de borreguito"
+  },
+  {
+   "id": "p6",
+   "name": "Chaleco de punto"
+  }
+ ],
+ "theme": {}
+}
