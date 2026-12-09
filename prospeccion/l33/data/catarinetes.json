@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Catarinetes",
+ "ig": "catarinetes_reus",
+ "f": 10015,
+ "city": "Reus",
+ "cityfull": "Reus (Tarragona)",
+ "address": "C/ Jesús",
+ "logo": {
+  "text": "Catarinetes"
+ },
+ "cats": [
+  [
+   "Punto",
+   "p1"
+  ],
+  [
+   "Chaquetas",
+   "p4"
+  ],
+  [
+   "Faldas",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Jersey cebra"
+  },
+  {
+   "id": "p2",
+   "name": "Jersey de rombos"
+  },
+  {
+   "id": "p3",
+   "name": "Chaqueta de rayas"
+  },
+  {
+   "id": "p4",
+   "name": "Cazadora brillo"
+  },
+  {
+   "id": "p5",
+   "name": "Chaqueta de piel"
+  },
+  {
+   "id": "p6",
+   "name": "Falda de pana"
+  }
+ ],
+ "theme": {}
+}

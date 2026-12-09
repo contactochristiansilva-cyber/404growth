@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Thalaïa Boutique",
+ "ig": "thalaiaboutique",
+ "f": 10753,
+ "city": "Mollet del Vallès",
+ "cityfull": "Mollet del Vallès (Barcelona)",
+ "address": "",
+ "logo": {
+  "text": "Thalaïa Boutique"
+ },
+ "cats": [
+  [
+   "Punto",
+   "p1"
+  ],
+  [
+   "Vestidos",
+   "p5"
+  ],
+  [
+   "Chaquetas",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Jersey de rombos"
+  },
+  {
+   "id": "p2",
+   "name": "Jersey rosa"
+  },
+  {
+   "id": "p3",
+   "name": "Jersey chocolate"
+  },
+  {
+   "id": "p4",
+   "name": "Chaqueta de rayas"
+  },
+  {
+   "id": "p5",
+   "name": "Vestido de punto"
+  },
+  {
+   "id": "p6",
+   "name": "Polo de rayas"
+  }
+ ],
+ "theme": {}
+}

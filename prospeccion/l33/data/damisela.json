@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Damisela en Apuros",
+ "ig": "damiselaenapuros_",
+ "f": 13826,
+ "city": "Pamplona",
+ "cityfull": "Pamplona (Navarra)",
+ "address": "Calle Paulino Caballero 38",
+ "logo": {
+  "text": "Damisela en Apuros"
+ },
+ "cats": [
+  [
+   "Abrigos",
+   "p3"
+  ],
+  [
+   "Punto",
+   "p4"
+  ],
+  [
+   "Chaquetas",
+   "p1"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Cazadora de cuadros"
+  },
+  {
+   "id": "p2",
+   "name": "Jersey de rayas"
+  },
+  {
+   "id": "p3",
+   "name": "Abrigo de cuadros"
+  },
+  {
+   "id": "p4",
+   "name": "Chaqueta de punto"
+  },
+  {
+   "id": "p5",
+   "name": "Chaqueta colores"
+  },
+  {
+   "id": "p6",
+   "name": "Chaqueta de piel"
+  }
+ ],
+ "theme": {}
+}

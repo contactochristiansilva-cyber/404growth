@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Serra Claret",
+ "ig": "serraclaret",
+ "f": 20462,
+ "city": "Barcelona",
+ "cityfull": "Barcelona",
+ "address": "Carrer Provença 278",
+ "logo": {
+  "text": "Serra Claret"
+ },
+ "cats": [
+  [
+   "Chaquetas",
+   "p1"
+  ],
+  [
+   "Abrigos",
+   "p6"
+  ],
+  [
+   "Hombre",
+   "p2"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Chaqueta de campo"
+  },
+  {
+   "id": "p2",
+   "name": "Parka acolchada"
+  },
+  {
+   "id": "p3",
+   "name": "Chaqueta con capucha"
+  },
+  {
+   "id": "p4",
+   "name": "Sobrecamisa blanca"
+  },
+  {
+   "id": "p5",
+   "name": "Bufanda de punto"
+  },
+  {
+   "id": "p6",
+   "name": "Abrigo largo"
+  }
+ ],
+ "theme": {}
+}

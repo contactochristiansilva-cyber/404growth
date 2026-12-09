@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "DyD Moda",
+ "ig": "dyd_moda",
+ "f": 22022,
+ "city": "Elche",
+ "cityfull": "Elche (Alicante)",
+ "address": "José Ramos 1 y José García Ferrández 28 (Elche); Ramón Gallud 54 (Torrevieja)",
+ "logo": {
+  "text": "DyD Moda"
+ },
+ "cats": [
+  [
+   "Calzado",
+   "p1"
+  ],
+  [
+   "Faldas",
+   "p3"
+  ],
+  [
+   "Pantalones",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Botas altas"
+  },
+  {
+   "id": "p2",
+   "name": "Botines de ante"
+  },
+  {
+   "id": "p3",
+   "name": "Falda plisada"
+  },
+  {
+   "id": "p4",
+   "name": "Conjunto floral"
+  },
+  {
+   "id": "p5",
+   "name": "Pantalón de polipiel"
+  },
+  {
+   "id": "p6",
+   "name": "Chaleco de ante"
+  }
+ ],
+ "theme": {}
+}

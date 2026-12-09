@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Modas Mi Lola",
+ "ig": "modas_mi_lola",
+ "f": 10089,
+ "city": "Málaga",
+ "cityfull": "Málaga",
+ "address": "C/ Alfambra 2",
+ "logo": {
+  "text": "Modas Mi Lola"
+ },
+ "cats": [
+  [
+   "Vestidos",
+   "p1"
+  ],
+  [
+   "Abrigos",
+   "p2"
+  ],
+  [
+   "Tops",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Vestido de lentejuelas"
+  },
+  {
+   "id": "p2",
+   "name": "Abrigo de pelo"
+  },
+  {
+   "id": "p3",
+   "name": "Chaqueta de pelo blanca"
+  },
+  {
+   "id": "p4",
+   "name": "Top de flecos"
+  },
+  {
+   "id": "p5",
+   "name": "Abrigo con peplum"
+  },
+  {
+   "id": "p6",
+   "name": "Corsé polipiel"
+  }
+ ],
+ "theme": {}
+}

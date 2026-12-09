@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Brizna",
+ "ig": "brizna.store",
+ "f": 16328,
+ "city": "Gijón",
+ "cityfull": "Gijón (Asturias)",
+ "address": "Calle San Bernardo 28",
+ "logo": {
+  "text": "Brizna"
+ },
+ "cats": [
+  [
+   "Abrigos",
+   "p3"
+  ],
+  [
+   "Punto",
+   "p2"
+  ],
+  [
+   "Calzado",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Chaqueta con capucha"
+  },
+  {
+   "id": "p2",
+   "name": "Jersey de rayas"
+  },
+  {
+   "id": "p3",
+   "name": "Plumífero largo"
+  },
+  {
+   "id": "p4",
+   "name": "Jersey de rayas rosa"
+  },
+  {
+   "id": "p5",
+   "name": "Chaqueta de punto"
+  },
+  {
+   "id": "p6",
+   "name": "Botín de coco"
+  }
+ ],
+ "theme": {}
+}

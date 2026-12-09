@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "La Ganga Modas",
+ "ig": "lagangamodas",
+ "f": 17720,
+ "city": "Estepona",
+ "cityfull": "Estepona (Málaga)",
+ "address": "Av. Juan Carlos I 48",
+ "logo": {
+  "text": "La Ganga Modas"
+ },
+ "cats": [
+  [
+   "Fiesta",
+   "p4"
+  ],
+  [
+   "Hogar",
+   "p2"
+  ],
+  [
+   "Punto",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Calcetines navideños"
+  },
+  {
+   "id": "p2",
+   "name": "Sábanas coralina"
+  },
+  {
+   "id": "p3",
+   "name": "Camiseta térmica"
+  },
+  {
+   "id": "p4",
+   "name": "Vestido de lentejuelas"
+  },
+  {
+   "id": "p5",
+   "name": "Mantón con flor"
+  },
+  {
+   "id": "p6",
+   "name": "Rebeca de punto"
+  }
+ ],
+ "theme": {}
+}

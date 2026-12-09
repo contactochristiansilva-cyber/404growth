@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Diecinueve",
+ "ig": "diecinueve_burgos",
+ "f": 10081,
+ "city": "Burgos",
+ "cityfull": "Burgos",
+ "address": "C/ San Juan 49",
+ "logo": {
+  "text": "Diecinueve"
+ },
+ "cats": [
+  [
+   "Abrigos",
+   "p3"
+  ],
+  [
+   "Trajes",
+   "p1"
+  ],
+  [
+   "Chaquetas",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Traje de pana"
+  },
+  {
+   "id": "p2",
+   "name": "Abrigo verde"
+  },
+  {
+   "id": "p3",
+   "name": "Abrigo cruzado"
+  },
+  {
+   "id": "p4",
+   "name": "Abrigo de pelo"
+  },
+  {
+   "id": "p5",
+   "name": "Conjunto de rayas"
+  },
+  {
+   "id": "p6",
+   "name": "Chaqueta de piel"
+  }
+ ],
+ "theme": {}
+}
