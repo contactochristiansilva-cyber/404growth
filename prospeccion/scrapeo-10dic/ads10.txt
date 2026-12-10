@@ -1,0 +1,23 @@
+# Biblioteca de anuncios (frase exacta, ES, todos los estados) — revisar nombre del anunciante
+tacatucazaragoza: TACATUCA 10 anuncios 2026-02>2026-10  ✔
+tuaregmodas: Tuareg sevilla 10 anuncios 2025-08>2026-12 ACTIVO ✔
+pasarela_flamenca_jerez: Pasarela Flamenca Jerez 3 anuncios 2026-01 ✔
+carmens__boutique: Carmen's boutique 10 anuncios 2026-04>2026-11 (comprobar que es la misma)
+sandrarojascolecciones: Sandra Rojas Colecciones 6 anuncios 2026-03>2026-07 ✔
+argosfran_atelier: ArgosFran peletería rediseño 10 anuncios 2026-01>2026-11 ✔
+orobrizcarmen: Orobriz Carmen 3 anuncios 2024-12>2026-12 ACTIVO ✔
+pilarrojasjoyas: Pilar Rojas Joyas 10 anuncios 2026-03>2026-11 ✔
+calcatsbusquetscastaner: Calçats Busquets - Castañer 1 anuncio 2026-11 ✔
+sin anuncios: operacion_invitada, veronicaromero (el anunciante «Verónica Romero Estética» es otra), mdmortegaflamenca, divasfashion677, eljopodemaria (pakuki25 no es), charroqubero, calabylula, kapricho_moda, noedrian, noraaceibo, pvidamodas, puntto
+moguez_: Moguez 10 anuncios 2026-04>2026-11 ✔
+elarmariodenadiaa: Armario de Nadia 3 anuncios 2026-08>2026-11 ✔
+bels_moda: Bel's Moda 2 anuncios 2025-12>2026-09 ✔
+nurimoda: NuriModa 10 anuncios 2026-01>2026-12 ✔
+viudasanchezpuertollano: Viuda de Sánchez (Puertollano) 10 anuncios 2025-12>2026-12 ✔
+gina.sallent: gina.sallent 2 anuncios 2026-01>2026-11 ✔
+benu_shop__: BenuShop 10 anuncios 2026-09>2026-11 ✔
+mis_enriquetas: Mis Enriquetas Sabateries i Moda 9 anuncios 2025-12>2026-11 ✔
+eltrasterodelasflamencas: «El Trastero» 10 anuncios 2026-11 (dudoso, nombre genérico)
+tictak_shop: «tic-tak» 7 anuncios 2026-01>2026-09 (dudoso)
+04_parlament: «Minueto» es la marca que venden, no la tienda → sin anuncios propios
+carmens__boutique: FUERA, su móvil ya está en el CRM (mod-carmen-s-boutique-madrid, contactada)

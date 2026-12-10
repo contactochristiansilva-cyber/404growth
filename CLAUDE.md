@@ -801,6 +801,19 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
 - Anuncios: `AdLibrarySearchPaginationQuery` desde facebook.com/ads/library por la página enlazada o por frase exacta del nombre; **revisar el nombre del anunciante a mano** (la coincidencia por nombre da falsos: «Embutidos Pedro y Ana», «Cuinem per tu»).
 - Admin del Mac con la huella 3f2900f6164b7a37 (copia de antes en `anterior/worker-c110d297-9dic-antes-seed12.js`, fuentes en `fuentes-seed12/`). Falta `subir.command`.
 
+## Scrapeo del 10/12 para el 14 y el 15/12: 56 más con los mismos filtros (`seed_20261214`)
+
+- Chris (9/12/2026): «Pues scrapea 60 más», con los filtros del 9/12. Salieron **56** (no hay más con esos filtros): 16 han anunciado en Meta; 53 de moda, 2 joyerías y 1 zapatería. 28 el lunes 14/12 y 28 el martes 15/12 (sin fines de semana).
+- Todo en `prospeccion/scrapeo-10dic/` (`mkleads.py` + `stats.json` → `leads.json`, `mkrows.py`, `patch_s13.py`, prueba `t_s13.mjs 56 0` con 13 comprobaciones, `revision.md` con lo descartado y por qué).
+- En el CRM como `SEED13` (decimotercera lista de `seedOnce`), **sin propuesta**, `order` 6001–6056. Las de anuncios llevan `flags: ['meta-ads']` y prioridad 95. 18 con `waOk: false`; 10 con prioridad 50 (solo fijo o sin teléfono).
+- Lo aprendido:
+  - con más de 10.000 seguidores casi todas venden ya online; unas 30 de las buenas ya estaban en el CRM;
+  - **WooCommerce con la API cerrada:** mirar `/tienda/` y `/shop/` («Mostrando 1–12 de N resultados»): así se vio que Orobriz (451) y Tuareg (394) venden;
+  - **mirar siempre la web de su ficha de Google Maps:** OKB Store, Fashion Mileniu o Celyan no la ponen en la bio y venden;
+  - el render con `domcontentloaded` no ve los precios de Wix: mirar el HTML;
+  - Carmen's Boutique (Madrid) ya estaba en el CRM con otra cuenta: cruzar siempre por teléfono, no solo por Instagram.
+- Admin del Mac con la huella 275bcebfb5f5f6aa (copia de antes en `anterior/worker-seed12-10dic-antes-seed13.js`, fuentes en `fuentes-seed13/`). Falta `subir.command`.
+
 ## Lote 39 (17/11/2026): 30 propuestas sin moda ni comida, fotos de Google Flow
 
 - Las 30 del scrapeo del 17/11 (arriba), con la tienda «Editorial» del lote 37 (`gen37a.py`) y la propuesta de siempre (`gen33v.py`). Publicadas en el Mac (`web117-404growth`, con sus `p/<slug>/index.html`), a falta de `subir-web.command` y `subir.command`.

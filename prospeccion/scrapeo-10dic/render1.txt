@@ -1,0 +1,81 @@
+puntto_shop: sin tienda (pr0 pl0) · sin teléfono
+gina.sallent: pr9 en portada, /tienda 404 → dudosa
+lapresumida.es: pr6 «tienda online» → probablemente vende
+operacion_invitada: «próximamente» pl5 → CANDIDATA (182k)
+intens_modaconsol: pl27 pr0 → catálogo sin precios? revisar
+mdmortegaflamenca: sin tienda → CANDIDATA
+tradicionesisabela: antigüedades → fuera de nicho
+skuadosmanos: pl10 pr0, sin teléfono
+kapricho_moda: certificado roto → CANDIDATA
+el_sueno_de_lola_: vende (pr44)
+sandrarojascolecciones: sin tienda → CANDIDATA
+pompon_castrourdiales: vende
+ibizatrendy: revista, no tienda → fuera
+lacaseriadelasflores: web mínima, nicho dudoso → fuera
+sketchconcept: vende (pr11)
+orobrizcarmen: pl5 pr0 → CANDIDATA
+pasarela_flamenca_jerez: sin tienda → CANDIDATA
+pilarrojasjoyas: sin tienda → CANDIDATA
+dlinoyseda: vende (pr26)
+tianjoyas: pl9 pr0 → catálogo, revisar
+cloecomplementosronda: pr12 sin enlaces de producto → dudosa
+pvidamodas: sin tienda → CANDIDATA
+modasnuria_es: vende
+alba_conde_oficial: vende
+calabylula: web no carga (timeout x2) → CANDIDATA
+tacatucazaragoza: sin tienda (pl2 pr0) → CANDIDATA (104k)
+graphicsurfwear: pl9 pr0 → catálogo, revisar
+calcatsbusquetscastaner: solo directorio banyoles.shop → CANDIDATA
+climent1890: joieriacliment.com pr6 → dudosa
+berriz.moda: vende (307 productos)
+talante.es: pr9 pl9 → dudosa
+eljopodemaria: sin tienda → CANDIDATA
+vickysmoda: vende
+divasfashion677: myshopify vacío → CANDIDATA (revisar ciudad)
+venueshop__: vende
+eltocadorvintage: vende
+copiapc2: vende
+passecompose.barcelona: pl51 pr0 → catálogo sin precios? revisar
+tuaregmodas: pr1 pl4 → CANDIDATA
+joyeria_chapulin: dominicana → fuera (LatAm)
+argosfran_atelier: taller de peletería sin tienda → CANDIDATA
+--- lote 5
+gova_clothing: S221 vende
+modassochic.shop: pr25 vende
+noedrian_: Shopify S0 (0 productos públicos) → CANDIDATA
+carmens__boutique: sin web → CANDIDATA
+namukaandco: W131 vende
+premiumvintagewholesale_: mayorista → fuera
+noraaceibo: sin web, pedidos por WhatsApp → CANDIDATA
+veronicaromero_moda.jerez: web sin tienda (pr0 pl0) → CANDIDATA (99,7k)
+elbauldebella: W313 vende
+charroqubero_nuevo: web 503 en mantenimiento → CANDIDATA
+santipamies: W517 vende
+barcelona_outlet: carrito → vende
+isainout: pr31 vende
+mivestidorazul: Shopify S0, sin teléfono
+cosmicluxe_/lacuartacloset_sti/styleboutique_vln: Latinoamérica → fuera
+monersevilla: W92 vende
+calzadoscarabaza: pr2 carrito → dudosa
+lulu_martinesbilbao: sin teléfono
+--- lote 6
+complementosfortunyo W523 vende · temporadabymr S250 · elarmariodetuhermana S250 · modamussas W1423 · nous_cordoba S78 · amarrassport S198 · maryna_torres W675 → venden
+hawaiidonostia: pr12 surf shop → dudosa
+marionatallasgrandes.es: web sin tienda → CANDIDATA (18k, Granollers)
+tusvolantes/wallscar (coches), sholka (México), teresaquiroga (influencer) → fuera
+--- comprobación /tienda y /shop (Woo con la API cerrada)
+orobrizcarmen: VENDE (451 productos en /shop) → fuera
+tuaregmodas: VENDE (394 en /tienda) → fuera
+eljopodemaria: 1 producto → web floja, sigue
+sandrarojas, veronicaromero, noedrian, pilarrojas: 0 productos → siguen
+marionatallasgrandes: Wix con 472 precios en el HTML → vende, fuera
+OJO: el render con domcontentloaded no ve las tiendas Wix; comprobar siempre HTML + /tienda + /shop.
+--- lote 7 (51 perfiles)
+venden: lupiquinmoda S140, roberto.garrudo S250, contdetouche W118, irenemorillodesign W528, la_tienda_mn P p27, lorenalamoneria W915, elenacalzados Woo 235, lepeark, lunallunamoda, velvetshowroom, visteypresume, flyprojectmoda, isabelpocinomoda, aire__nuevo, misshonolulu, shicamoda, q_artemoda S77, elarmariodemadrid, madadiaz P, closet.bcn, toqueteria, latiendadeluca, aireandaluz P, faty, trendandsweet
+CANDIDATAS: valenzuelaatelier (Shopify con 1 producto, novias), vestidos.bodas.espanya (web sin tienda, Mataró), amazonasrocioruiz (Woo sin productos), mariabarcianovias (Woo sin productos, Ferrol), moguez_ (sin web, Madrid), lasmorenoshop (sin web, Los Palacios)
+reintentar (socket hang up): 812secrets, fasionrouse, mintlisoficial, lamagora; gallerycarrile WP sin precios (sin teléfono)
+fuera: daromehogar (hogar), miss_consentida (Argentina), lmontes/elenamanukhina/raqjaw (influencers), guarnicionerías, trazzoscoiffure, belcoquet (niños), peixosfrederic, posdatalola, meryforclothes (marca mayorista), luciademigueldesign (novias a medida), maytecuellar.tienda (ya en el CRM, lote 37)
+--- lote 8 (puntuación 2-3, 94 webs): casi todas venden (PrestaShop/Woo/Shopify)
+CANDIDATAS: adncucart (Shopify con contraseña), carrilewoman y gallerycarrile (web sin tienda), cadizforniachic (Wix sin tienda), elarmariodenadiaa, raffaellofiesta, natashashop.es, marengo_moda, tujuru (web estática sin carrito)
+sin web: okb_store_bcn, elarmariodepaolasevilla, fashion_mileniu, bels_moda, celyan.es
+venden: daicmoda, piccoli_capriccii, evamartinezzapatos, 812secrets, mintlis, lamagora, fasionrouse, mbcollezione, eneobrand (tienda Ecwid), lilium (Wix, «física y online»)

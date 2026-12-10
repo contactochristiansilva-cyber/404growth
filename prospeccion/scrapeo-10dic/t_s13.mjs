@@ -1,0 +1,31 @@
+// 10/12: SEED13 (seed_20261214), las tiendas del scrapeo del 10/12 (más de 10.000 seguidores; primero las que han anunciado en Meta).
+// uso: node t_s12.mjs <número de tiendas> [con propuesta] (desde una carpeta con d1shim.mjs y w13mod.mjs = copia del worker con export {…})
+import { makeD1 } from './d1shim.mjs';
+import * as W from './w13mod.mjs';
+const N = +process.argv[2]; const P = +(process.argv[3] || 0);
+const { seedOnce, DDL, SEED13, SEED13_KEY, LEAD_DEL } = W;
+let ok = 0, ko = 0; const t = (c, m) => { if (c) ok++; else { ko++; console.log('FALLO:', m); } };
+const K = ['', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'];
+const keys = K.map(k => W['SEED' + k + '_KEY']);
+const old = K.flatMap(k => W['SEED' + k]);
+const norm = (u) => (u || '').toLowerCase().replace(/\/+$/, '');
+t(SEED13_KEY === 'seed_20261214', 'clave');
+t(SEED13.length === N && new Set(SEED13.map(x => x[0])).size === N, N + ' sin repetir');
+const ids = new Set(old.map(x => x[0])); t(SEED13.every(x => !ids.has(x[0]) && !LEAD_DEL.includes(x[0])), 'ids nuevos');
+const igs = new Set(old.map(x => norm(x[1].instagram))); const d1 = SEED13.filter(x => igs.has(norm(x[1].instagram))).map(x => x[0]); t(!d1.length, 'IG repetido ' + d1);
+const phs = new Set(old.map(x => x[1].phone).filter(Boolean)); const d2 = SEED13.filter(x => x[1].phone && phs.has(x[1].phone)).map(x => x[0]); t(!d2.length, 'tel repetido ' + d2);
+t(SEED13.every(x => x[1].igFollowers >= 10000), 'todas con 10.000 o más');
+const o = SEED13.map(x => x[1]);
+const nAds = o.filter(x => x.flags.includes('meta-ads')).length;
+t(o.slice(0, nAds).every(x => x.flags.includes('meta-ads')) && o.slice(nAds).every(x => !x.flags.includes('meta-ads')), 'primero las de anuncios');
+const desc = (a) => a.every((x, i) => !i || a[i - 1].igFollowers >= x.igFollowers);
+t(desc(o.slice(0, nAds)) && desc(o.slice(nAds)), 'cada grupo de más a menos seguidores');
+t(o.every((x, i) => x.order === 6001 + i), 'order 6001…');
+t(o.filter(x => x.slug).length === P && o.every(x => x.slug ? x.pageUrl === `https://404growth.com/p/${x.slug}/` && x.notes.includes('/p/' + x.slug + '/') : !x.pageUrl), P + ' con propuesta, el resto sin');
+const env = { DB: makeD1(), SEED_LOCAL: 1 }; for (const s of DDL) env.DB._db.exec(s); const db = env.DB._db;
+for (const k of keys) db.prepare("INSERT INTO meta (k, v) VALUES (?, '1')").run(k);
+db.prepare("INSERT INTO meta (k, v) VALUES ('crm_rev', '9')").run();
+await seedOnce(env); const n = db.prepare("SELECT COUNT(*) c FROM docs WHERE coll='leads'").get().c;
+t(n === N, 'entran todas: ' + n); t(db.prepare("SELECT v FROM meta WHERE k='crm_rev'").get().v === '10', 'sube crm_rev');
+await seedOnce(env); t(db.prepare("SELECT COUNT(*) c FROM docs WHERE coll='leads'").get().c === N, 'una sola vez');
+console.log(ok, 'bien,', ko, 'mal');
