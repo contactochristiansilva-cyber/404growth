@@ -814,6 +814,29 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
   - Carmen's Boutique (Madrid) ya estaba en el CRM con otra cuenta: cruzar siempre por teléfono, no solo por Instagram.
 - Admin del Mac con la huella 275bcebfb5f5f6aa (copia de antes en `anterior/worker-seed12-10dic-antes-seed13.js`, fuentes en `fuentes-seed13/`). Falta `subir.command`.
 
+## Reglas de prospección desde el 10/12/2026 (Chris: «me parece brutal… siempre digo que tienen que tener WhatsApp verificado»)
+
+- **WhatsApp comprobado obligatorio.** Cada número se prueba en WhatsApp Web antes de que entre en el CRM, sin escribir nada: `web.whatsapp.com/send?phone=34…`, esperar 10 s y mirar si sale «isn't on WhatsApp» (en la página) o la cabecera del chat (`#main header`). Si no tiene WhatsApp, no entra. Los fijos casi nunca lo tienen (de 9 del lote 52, ninguno).
+- **Mínimo 5.000 seguidores**; en suplementos y cosmética, desde 2.000 (lo eligió Chris). Mejor por debajo de 50.000.
+- **Menos moda**: probar suplementos, cosmética, calzado, deporte, lencería, bolsos, ópticas y regalos. Con 5.000 o más casi todas las de suplementos y cosmética ya venden online (de 40 webs revisadas, 33 vendían).
+- Lo que se vio en los datos (propuestas enviadas desde el 26/10): las enviadas a tiendas sin WhatsApp las abre el 18 % (por Instagram, el 24 %), las de WhatsApp en torno al 50 %. Por seguidores, las de menos de 5.000 se abren igual o más (53 %) que las grandes (más de 50.000, 39 %). Por nicho (muestras pequeñas): cosmética 69 %, suplementos 67 %, joyería 56 %, sneakers 53 %, moda 49 %.
+- El 10/12 se sacaron del lote (sin `lotDay`, prioridad 20 y «AVISO (10/12/2026): sin WhatsApp comprobado») las tiendas sin WhatsApp de los lotes del 10, 11, 14 y 15/12. El lote 52 queda en **44 tiendas** (las 18 que estaban con `waOk: false` sí tienen WhatsApp: ahora `waOk: true`).
+
+## Prueba del mensaje de texto en vez de audio (10/12/2026)
+
+- Chris quiso probar a mandar, tras la propuesta, un **mensaje de texto** en vez del audio de siempre. Se enviaron 27 desde WhatsApp Web (13 desde el 610 en el Chrome «contacto» y 14 desde el 637 en el de christiansilvaaguilar15); el resto lo mandó él con audio.
+- En el CRM llevan `msg: 'texto'` y `waFrom: '610'|'637'` (además de `stage: contacted` y `contactedAt`): así se comparan con las de audio (apertura con `visits.s[slug].h`, interés y respuesta).
+- El texto (de Chris, en párrafos desde la 24.ª): «Muy buenas familia X!! / Soy Christian Silva, me dedico a hacer tiendas online para negocios físicos. / Me aparecieron vuestras redes sociales y sinceramente considero que vuestros productos tienen mucho potencial para vender de manera online, y es por eso que me he tomado el tiempo de crearos un boceto de vuestra propia tienda online. / ¿Que X tenga tienda online es algo que ya habéis considerado?». Los saltos de párrafo se escriben con Mayús+Intro.
+- Cómo se envía desde WhatsApp Web: `send?phone=34…` (sin `text`), clic en la caja (900, 706 en la ventana de 1470×745), escribir el enlace de la propuesta, esperar 5 s, **borrarlo y volver a escribirlo** y esperar 10 s: la primera vez casi nunca carga la miniatura (con `text=` en la dirección, tampoco). Intro, el mensaje y otro Intro. Unos 2–3 minutos entre envíos del mismo número.
+
+## Scrapeo del 10/12 por la tarde para el 16 y el 17/12 (`seed_20261216`)
+
+- Con las reglas de arriba. 26 tiendas, todas con WhatsApp comprobado: 12 de moda (con lencería y complementos), 5 de calzado, 3 de deporte, 3 de joyería, 2 de suplementos y 1 de cosmética. 13 el 16/12 y 13 el 17/12; las de interacción muy baja (0,02 %) y las que tienen aviso van al final con prioridad 70.
+- Unas 2.100 búsquedas (675 en 75 ciudades medianas + 1.420 con nichos nuevos en 95 pueblos y ciudades pequeñas) y unos 10.500 perfiles. Casi todas las buenas de moda ya estaban en el CRM.
+- Todo en `prospeccion/scrapeo-10dic-b/` (`mkleads.py` → `leads.json`, `mkrows.py leads.json 2026-12-16 13 rows14.js`, `patch_s14.py`, prueba `t_s14.mjs 26` con 13 comprobaciones). En el CRM como `SEED14` (`order` 7001–7026), **sin propuesta**.
+- Ojo con el motor de Instagram: `window.__F` es el `fetch` original que usa `gq`; no lo sobrescribas (el 10/12 se pisó con una lista y las búsquedas fallaron en silencio hasta ponerlo otra vez).
+- Admin del Mac con la huella bb8093cea1580f30 (copia de antes en `anterior/worker-seed13-10dic-antes-seed14.js`, fuentes en `fuentes-seed14/`). Falta `subir.command`.
+
 ## Lote 39 (17/11/2026): 30 propuestas sin moda ni comida, fotos de Google Flow
 
 - Las 30 del scrapeo del 17/11 (arriba), con la tienda «Editorial» del lote 37 (`gen37a.py`) y la propuesta de siempre (`gen33v.py`). Publicadas en el Mac (`web117-404growth`, con sus `p/<slug>/index.html`), a falta de `subir-web.command` y `subir.command`.
@@ -1533,6 +1556,12 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
   - Rehechas por parecer árabes: el local de Flamencas Mariló (arcos) y su `hd` (un arco detrás), y el de YOWE (farol calado). Ahora «square doorways, no arches» y «plain flat warm plaster walls».
   - **Treze (Barcelona) fuera, nunca se le manda** (Chris, 10/12/2026: «son mismo dueño»): es de los dueños de Tretze Girona (TRETZEGIRONA SL, cliente desde el 9/12). En el CRM, sin `lotDay`, prioridad 10 y «AVISO (10/12)». Su página `/p/treze/` existe pero no se envía.
 - **Flow, lo nuevo (9/12/2026, ventana de 1470×801):** enviar en (1032, 741); formato: chip (867, 741) → desplegable (810, 523) → 3:4 (905, 351), 16:9 (740, 299) o 9:16 (905, 247) → Escape. Las referencias van en `.json` de base64 (menos de 7 MB cada uno, **un `file_upload` por archivo**: el límite de 10 MB cuenta todo el `browser_batch`) al `input` propio `__up` (quitarle el `onchange`, o mete el `.json` en la cola), y se sueltan de 15 en 15 cada 8 s. `__gj(i)` escribe el texto y elige cada referencia por JS; si falta una, no envía nada y la apunta en `__nores2`. El error de cupo dice «Has alcanzado tu límite de uso» (`__err()` no lo detecta: mirar la rejilla).
+
+## Lote 52 (en curso desde el 10/12/2026): propuestas del SEED13 (14 y 15/12)
+
+- 44 tiendas (de las 56 del scrapeo del 10/12 quedan fuera las 12 sin WhatsApp). Textos de Flow en `prospeccion/l33/specs52.py`, listas `sel52.json` (14/12) y `sel52b.json` (15/12) de `mksel52.py`, colas `flow/q52.json`/`q52b.json` y lo que falta en `flow/q52ra.json` (cuenta christiansilvaaguilar15) y `q52rb.json` (personal). Ayudantes en `flow/flow52.js`, lotes con `mkbat52.py`.
+- El 10/12 salieron 96 de 616 fotos antes de agotar el cupo de las dos cuentas. Al seguir, quitar de las colas los trabajos de las 12 que quedaron fuera.
+- **Nano Banana 3** (nuevo en Flow, 0 puntos) tiene su propio cupo diario, aparte del de 2.1: dio unas 20 fotos por cuenta. En la ventana de 1470×745: chip de formato (866, 685); en el panel, el desplegable de modelo está en (810, 393) y el de formato en (810, 350) más o menos (hacer captura: cambia según el modelo).
 
 ## La Flamenca 12 Palmas: cerrada en 2.100 € (1/12/2026)
 
