@@ -1013,3 +1013,4 @@ exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'specs48.p
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'specs48b.py'), encoding='utf-8').read())
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'specs49.py'), encoding='utf-8').read())
 exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'specs51.py'), encoding='utf-8').read())
+exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'specs52.py'), encoding='utf-8').read())

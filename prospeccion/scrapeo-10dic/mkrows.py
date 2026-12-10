@@ -90,7 +90,7 @@ for i, x in enumerate(order):
     if fijo:
         c.append(f"fijo {tel(fijo)}" + (' (lo publican como WhatsApp)' if wa_pub and not mob else ''))
     notes.append('Contacto: ' + (' · '.join(c) if c else 'ninguno publicado: escribir por Instagram'))
-    notes.append(f"Scrapeo del 10/12 (más de 10.000 seguidores; primero las que han anunciado en Meta). Orden {i + 1} de {len(order)}. " + (f"Propuesta (lote 51, v42b con «Resultados reales en Shopify»): 404growth.com/p/{SEL[x['ig']]}/" if x['ig'] in SEL else "Falta su propuesta."))
+    notes.append(f"Scrapeo del 10/12 (más de 10.000 seguidores; primero las que han anunciado en Meta). Orden {i + 1} de {len(order)}. " + (f"Propuesta (lote 52, v42b con «Resultados reales en Shopify»): 404growth.com/p/{SEL[x['ig']]}/" if x['ig'] in SEL else "Falta su propuesta."))
     if x['aviso']:
         notes.append('AVISO: ' + x['aviso'])
     pr = 95 if x['ads'] else 85
