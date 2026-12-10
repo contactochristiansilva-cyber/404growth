@@ -1,0 +1,57 @@
+{%- comment -%} Regalo de bienvenida (10/12/2026): un Esenciales de 30 ml gratis en el primer pedido. Se elige con la lupa y se pide siempre el correo. Sin códigos. JS: intenso-welcome.js {%- endcomment -%}
+{%- liquid
+  assign wg_p = all_products['perfume-de-bienvenida']
+  assign wg_ok = true
+  if customer and customer.orders_count > 0
+    assign wg_ok = false
+  endif
+  if wg_p == empty or wg_p.available == false
+    assign wg_ok = false
+  endif
+  assign wg_img = images['intenso-mano30-esenciales.jpg']
+  assign wg_priv = settings.privacy_page.url | default: '/pages/politica-de-privacidad'
+-%}
+{{ 'intenso-welcome.css' | asset_url | stylesheet_tag }}
+<script>window.I404W = { ok: {{ wg_ok | json }}, v: {{ wg_p.variants.first.id | default: 0 }}, cust: {% if customer %}{{ customer.email | json }}{% else %}null{% endif %} };</script>
+{%- if wg_ok and template.name != 'password' -%}
+<div class="wg-bg" data-wg-bg hidden></div>
+<div class="wg" role="dialog" aria-modal="true" aria-labelledby="wg-h" data-wg hidden>
+  <div class="wg-ph">
+    {%- if wg_img -%}<img src="{{ wg_img | image_url: width: 760 }}" srcset="{{ wg_img | image_url: width: 500 }} 500w, {{ wg_img | image_url: width: 760 }} 760w, {{ wg_img | image_url: width: 1000 }} 1000w" sizes="(max-width: 720px) 100vw, 380px" alt="Frasco Esenciales de 30 ml en la mano" width="760" height="1013" loading="lazy">{%- endif -%}
+    <span class="wg-tag">Esenciales · 30 ml</span>
+  </div>
+  <button class="wg-x" type="button" aria-label="Cerrar" data-wg-x>{% render 'icon', i: 'x', s: 18 %}</button>
+  <div class="wg-b">
+    <div data-wg-s1>
+      <p class="wg-k">Bienvenido · solo en tu primer pedido</p>
+      <h2 id="wg-h" class="wg-h">Tu primer perfume, <b>de regalo.</b></h2>
+      <p class="wg-t">Elige cualquier Esenciales de 30 ml y te lo llevas gratis con tu primera compra.</p>
+      <label class="wg-l" for="wg-q">¿Cuál es tu perfume favorito?</label>
+      <div class="wg-in">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="wg-q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Escribe su nombre o un número" data-wg-q>
+        <span class="wg-only">Solo Esenciales</span>
+      </div>
+      <div class="wg-res" data-wg-res aria-live="polite"></div>
+      <div class="wg-f">
+        <p>Al elegirlo te pedimos tu correo para guardártelo. Solo en el primer pedido de cada cliente.</p>
+        <button class="lnk" type="button" data-wg-x>Ahora no</button>
+      </div>
+    </div>
+    <form data-wg-s2 hidden novalidate>
+      <p class="wg-k">Paso 2 de 2</p>
+      <h2 class="wg-h">Ya es tuyo. <b>¿Dónde te lo guardamos?</b></h2>
+      <p class="wg-t">Déjanos tu correo y añadimos el regalo a tu cesta.</p>
+      <div class="wg-pick" data-wg-pickbox></div>
+      <label class="wg-l" for="wg-m">Tu correo</label>
+      <div class="wg-mail">
+        <input id="wg-m" type="email" required autocomplete="email" inputmode="email" placeholder="nombre@correo.com" data-wg-m>
+        <button class="wg-btn" type="submit">Guardar mi regalo</button>
+      </div>
+      <p class="wg-err" role="alert" data-wg-err hidden></p>
+      <label class="wg-chk"><input type="checkbox" data-wg-nl> <span>Quiero recibir novedades y lanzamientos de Intenso por correo.</span></label>
+      <p class="wg-fine">Usamos tu correo para guardarte el regalo y comprobar que es tu primer pedido. Más en la <a href="{{ wg_priv }}" target="_blank" rel="noopener">política de privacidad</a>.</p>
+    </form>
+  </div>
+</div>
+{%- endif -%}
