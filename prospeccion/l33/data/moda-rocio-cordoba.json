@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Moda Rocío",
+ "ig": "moda_rocio_",
+ "f": 14869,
+ "city": "Córdoba",
+ "cityfull": "Córdoba",
+ "address": "C.C. Zoco, C/ José María Martorell",
+ "logo": {
+  "text": "Moda Rocío"
+ },
+ "cats": [
+  [
+   "Chaquetas",
+   "p1"
+  ],
+  [
+   "Blusas",
+   "p3"
+  ],
+  [
+   "Regalos",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Chaqueta cruzada"
+  },
+  {
+   "id": "p2",
+   "name": "Americana de cuadros"
+  },
+  {
+   "id": "p3",
+   "name": "Blusa satinada"
+  },
+  {
+   "id": "p4",
+   "name": "Conjunto leopardo"
+  },
+  {
+   "id": "p5",
+   "name": "Caja regalo"
+  },
+  {
+   "id": "p6",
+   "name": "Vaquero ancho"
+  }
+ ],
+ "theme": {}
+}

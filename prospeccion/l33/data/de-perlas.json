@@ -1,0 +1,53 @@
+{
+ "niche": "joya",
+ "name": "De Perlas",
+ "ig": "de_perlas_itziar",
+ "f": 26070,
+ "city": "Sant Cugat del Vallès",
+ "cityfull": "Sant Cugat del Vallès (Barcelona)",
+ "address": "",
+ "logo": {
+  "text": "De Perlas"
+ },
+ "cats": [
+  [
+   "Pulseras",
+   "p1"
+  ],
+  [
+   "Pendientes",
+   "p3"
+  ],
+  [
+   "Anillos",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Pulsera trébol"
+  },
+  {
+   "id": "p2",
+   "name": "Pulsera de piel"
+  },
+  {
+   "id": "p3",
+   "name": "Aros de cristales"
+  },
+  {
+   "id": "p4",
+   "name": "Gargantilla trébol"
+  },
+  {
+   "id": "p5",
+   "name": "Anillo de resina"
+  },
+  {
+   "id": "p6",
+   "name": "Pulseras de piedras"
+  }
+ ],
+ "theme": {}
+}

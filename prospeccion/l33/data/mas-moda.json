@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Mas Moda",
+ "ig": "mas_moda_bk",
+ "f": 10499,
+ "city": "Barakaldo",
+ "cityfull": "Barakaldo (Bizkaia)",
+ "address": "C/ Elkano 6 bis",
+ "logo": {
+  "text": "Mas Moda"
+ },
+ "cats": [
+  [
+   "Blusas",
+   "p1"
+  ],
+  [
+   "Punto",
+   "p4"
+  ],
+  [
+   "Calzado",
+   "p2"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Blusa de encaje"
+  },
+  {
+   "id": "p2",
+   "name": "Zapatilla blanca"
+  },
+  {
+   "id": "p3",
+   "name": "Conjunto de encaje"
+  },
+  {
+   "id": "p4",
+   "name": "Jersey nórdico"
+  },
+  {
+   "id": "p5",
+   "name": "Vestido de punto"
+  },
+  {
+   "id": "p6",
+   "name": "Sandalia de tiras"
+  }
+ ],
+ "theme": {}
+}

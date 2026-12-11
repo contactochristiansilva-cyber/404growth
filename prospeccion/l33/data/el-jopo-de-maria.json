@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "El Jopo de María",
+ "ig": "eljopodemaria",
+ "f": 47384,
+ "city": "Sanlúcar de Barrameda",
+ "cityfull": "Sanlúcar de Barrameda (Cádiz)",
+ "address": "",
+ "logo": {
+  "text": "El Jopo de María"
+ },
+ "cats": [
+  [
+   "Abrigos",
+   "p3"
+  ],
+  [
+   "Conjuntos",
+   "p1"
+  ],
+  [
+   "Blazers",
+   "p2"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Conjunto satén"
+  },
+  {
+   "id": "p2",
+   "name": "Blazer roja"
+  },
+  {
+   "id": "p3",
+   "name": "Abrigo leopardo"
+  },
+  {
+   "id": "p4",
+   "name": "Corsé de piel"
+  },
+  {
+   "id": "p5",
+   "name": "Chaqueta marrón"
+  },
+  {
+   "id": "p6",
+   "name": "Traje de brillo"
+  }
+ ],
+ "theme": {}
+}

@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "NuriModa",
+ "ig": "nurimoda",
+ "f": 17375,
+ "city": "Barcelona",
+ "cityfull": "Barcelona",
+ "address": "Mercat de Sant Antoni, paradas 202-205",
+ "logo": {
+  "text": "NuriModa"
+ },
+ "cats": [
+  [
+   "Jerseys",
+   "p3"
+  ],
+  [
+   "Chaquetas",
+   "p1"
+  ],
+  [
+   "Complementos",
+   "p2"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Chaqueta roja"
+  },
+  {
+   "id": "p2",
+   "name": "Torera de punto"
+  },
+  {
+   "id": "p3",
+   "name": "Jersey azul"
+  },
+  {
+   "id": "p4",
+   "name": "Jersey bordado"
+  },
+  {
+   "id": "p5",
+   "name": "Jersey de bloques"
+  },
+  {
+   "id": "p6",
+   "name": "Chaqueta de pelo"
+  }
+ ],
+ "theme": {}
+}

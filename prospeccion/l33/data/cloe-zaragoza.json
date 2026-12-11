@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Cloê Zaragoza",
+ "ig": "cloezaragoza",
+ "f": 10599,
+ "city": "Zaragoza",
+ "cityfull": "Zaragoza",
+ "address": "San Ignacio de Loyola 6; Fernando el Católico 10; C/ La Vía 4",
+ "logo": {
+  "text": "Cloê Zaragoza"
+ },
+ "cats": [
+  [
+   "Vestidos",
+   "p1"
+  ],
+  [
+   "Chaquetas",
+   "p2"
+  ],
+  [
+   "Complementos",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Vestido blanco"
+  },
+  {
+   "id": "p2",
+   "name": "Chaqueta de lunares"
+  },
+  {
+   "id": "p3",
+   "name": "Conjunto satén"
+  },
+  {
+   "id": "p4",
+   "name": "Vestido bordado"
+  },
+  {
+   "id": "p5",
+   "name": "Falda jacquard"
+  },
+  {
+   "id": "p6",
+   "name": "Gorro de pelo"
+  }
+ ],
+ "theme": {}
+}

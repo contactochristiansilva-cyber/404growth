@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "El Vestidor de Piruleta",
+ "ig": "el_vestidor_de_piruleta",
+ "f": 11724,
+ "city": "Vigo",
+ "cityfull": "Vigo (Pontevedra)",
+ "address": "Avenida Fragoso 15",
+ "logo": {
+  "text": "El Vestidor de Piruleta"
+ },
+ "cats": [
+  [
+   "Jerseys",
+   "p1"
+  ],
+  [
+   "Chaquetas",
+   "p2"
+  ],
+  [
+   "Abrigos",
+   "p3"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Jersey de rayas"
+  },
+  {
+   "id": "p2",
+   "name": "Chaqueta bordada"
+  },
+  {
+   "id": "p3",
+   "name": "Capa de lana"
+  },
+  {
+   "id": "p4",
+   "name": "Chaqueta acolchada"
+  },
+  {
+   "id": "p5",
+   "name": "Jersey nórdico"
+  },
+  {
+   "id": "p6",
+   "name": "Cazadora de piel"
+  }
+ ],
+ "theme": {}
+}

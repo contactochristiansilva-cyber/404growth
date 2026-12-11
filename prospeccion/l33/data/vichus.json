@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Vichús Indumentaria Valenciana",
+ "ig": "vichusindumentariavalenciana",
+ "f": 15746,
+ "city": "Benetússer",
+ "cityfull": "Benetússer (Valencia)",
+ "address": "C/ Palleter 22",
+ "logo": {
+  "text": "Vichús Indumentaria Valenciana"
+ },
+ "cats": [
+  [
+   "Telas",
+   "p1"
+  ],
+  [
+   "Manteletas",
+   "p3"
+  ],
+  [
+   "Corpiños",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Tela espolín"
+  },
+  {
+   "id": "p2",
+   "name": "Tela floreada"
+  },
+  {
+   "id": "p3",
+   "name": "Manteleta bordada"
+  },
+  {
+   "id": "p4",
+   "name": "Corpiño y manteleta"
+  },
+  {
+   "id": "p5",
+   "name": "Chaleco de saragüell"
+  },
+  {
+   "id": "p6",
+   "name": "Pañuelo de seda"
+  }
+ ],
+ "theme": {}
+}

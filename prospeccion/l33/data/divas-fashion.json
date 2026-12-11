@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Divas Fashion",
+ "ig": "divasfashion677",
+ "f": 63674,
+ "city": "Maracena",
+ "cityfull": "Maracena (Granada)",
+ "address": "C/ Encrucijada 14",
+ "logo": {
+  "text": "Divas Fashion"
+ },
+ "cats": [
+  [
+   "Blazers",
+   "p1"
+  ],
+  [
+   "Conjuntos",
+   "p3"
+  ],
+  [
+   "Abrigos",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Blazer roja"
+  },
+  {
+   "id": "p2",
+   "name": "Blusa blanca"
+  },
+  {
+   "id": "p3",
+   "name": "Conjunto de punto"
+  },
+  {
+   "id": "p4",
+   "name": "Mono corto"
+  },
+  {
+   "id": "p5",
+   "name": "Chaqueta de pelo"
+  },
+  {
+   "id": "p6",
+   "name": "Vaquero ancho"
+  }
+ ],
+ "theme": {}
+}

@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Verónica Romero Moda",
+ "ig": "veronicaromero_moda.jerez",
+ "f": 99675,
+ "city": "Jerez de la Frontera",
+ "cityfull": "Jerez de la Frontera (Cádiz)",
+ "address": "Avenida Lola Flores 6",
+ "logo": {
+  "text": "Verónica Romero Moda"
+ },
+ "cats": [
+  [
+   "Fiesta",
+   "p1"
+  ],
+  [
+   "Invitada",
+   "p3"
+  ],
+  [
+   "Largos",
+   "p2"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Vestido verde"
+  },
+  {
+   "id": "p2",
+   "name": "Vestido de flecos"
+  },
+  {
+   "id": "p3",
+   "name": "Vestido fucsia"
+  },
+  {
+   "id": "p4",
+   "name": "Vestido de brillo"
+  },
+  {
+   "id": "p5",
+   "name": "Vestido burdeos"
+  },
+  {
+   "id": "p6",
+   "name": "Vestido de terciopelo"
+  }
+ ],
+ "theme": {}
+}

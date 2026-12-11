@@ -1,0 +1,50 @@
+{
+ "slug": "al-alba",
+ "msgs": [
+  {
+   "ids": [
+    "h",
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "refs": [
+    "al-alba-15.jpg",
+    "al-alba-13.jpg",
+    "al-alba-20.jpg",
+    "al-alba-21.jpg",
+    "al-alba-23.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional female fashion model (a woman). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «h» (formato 16:9, referencia al-alba-15.jpg, aplica la REGLA A): A stylish Spanish woman in her thirties wearing a short burgundy faux fur jacket over a black top and wide black trousers with a black bag from the reference, walking at an elegant street of the centre of Granada, Spain, with old buildings and wrought iron balconies, golden hour. One single continuous photograph, never a split screen, diptych, panel or collage. The subject stands in the right third of the frame and the same scene continues to the left, softly out of focus and calm, with room for a headline. Wide editorial campaign image, cinematic natural light. IMAGEN 2 «p1» (formato 3:4, referencia al-alba-13.jpg, aplica la REGLA B): E-commerce product photo of a grey knit jumper with white hearts (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 3 «p2» (formato 3:4, referencia al-alba-20.jpg, aplica la REGLA A): E-commerce product photo for a fashion boutique: a model wearing a bronze quilted puffer jacket with a faux fur hood from the reference, standing naturally, framed from just above the lips (face cropped at the mouth) down to the shoes so the whole outfit is visible, centred, on a seamless warm light (#ECE7E0) studio background with a soft natural floor shadow, soft diffused daylight from the left. IMAGEN 4 «p3» (formato 3:4, referencia al-alba-21.jpg, aplica la REGLA B): E-commerce product photo of a pastel argyle knit jumper in pink, blue and white (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 5 «p4» (formato 3:4, referencia al-alba-23.jpg, aplica la REGLA B): E-commerce product photo of an olive green knit jumper with a lace hem (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail."
+  },
+  {
+   "ids": [
+    "p5",
+    "p6",
+    "l1",
+    "l2",
+    "b"
+   ],
+   "refs": [
+    "al-alba-02.jpg",
+    "al-alba-19.jpg",
+    "al-alba-14.jpg",
+    "al-alba-24.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional female fashion model (a woman). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA C: Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «p5» (formato 3:4, referencia al-alba-02.jpg, aplica la REGLA A): E-commerce product photo of a white lace blouse with a high neck (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 2 «p6» (formato 3:4, referencia al-alba-19.jpg, aplica la REGLA A): Footwear e-commerce photo of a pair of cream faux shearling slipper shoes from the reference, a pair shown at a three-quarter angle, centred and large in the frame on a seamless light (#ECE7E0) background with a soft floor shadow, crisp leather, suede and sole detail. IMAGEN 3 «l1» (formato 3:4, referencia al-alba-14.jpg, aplica la REGLA B): Lifestyle fashion photo: a model wearing two women in black and brown tops and long sheer lace maxi skirts in an elegant cream boutique from the reference, candid and relaxed in a sunny street of Peligros, Spain, natural light, framed from the knees up, editorial, shallow depth of field. IMAGEN 4 «l2» (formato 3:4, referencia al-alba-24.jpg, aplica la REGLA B): Lifestyle fashion photo: a model wearing a big gold square earring with a black stone, close up from the reference, candid and relaxed in a sunny street of Peligros, Spain, natural light, framed from the knees up, editorial, shallow depth of field. IMAGEN 5 «b» (formato 16:9, sin referencia, aplica la REGLA C): Wide interior photo: the inside of an elegant cream women's boutique with classic wall mouldings, golden star decorations, rails of knitwear and a shelf of shoes and bags, no people, no text, inspired by the reference, photographed like a design magazine, beautiful natural light, inviting and tidy. One single continuous photograph, never a split screen or collage."
+  }
+ ],
+ "K": {
+  "h": "A stylish Spanish woman in her thirties wearing a short burg",
+  "p1": "E-commerce product photo of a grey knit jumper with white he",
+  "p2": "E-commerce product photo for a fashion boutique: a model wea",
+  "p3": "E-commerce product photo of a pastel argyle knit jumper in p",
+  "p4": "E-commerce product photo of an olive green knit jumper with ",
+  "p5": "E-commerce product photo of a white lace blouse with a high ",
+  "p6": "Footwear e-commerce photo of a pair of cream faux shearling ",
+  "l1": "Lifestyle fashion photo: a model wearing two women in black ",
+  "l2": "Lifestyle fashion photo: a model wearing a big gold square e",
+  "b": "Wide interior photo: the inside of an elegant cream women's "
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Vestido y Tacón",
+ "ig": "vestidoytaconbylauraportal",
+ "f": 14661,
+ "city": "Maracena",
+ "cityfull": "Maracena (Granada)",
+ "address": "",
+ "logo": {
+  "text": "Vestido y Tacón"
+ },
+ "cats": [
+  [
+   "Abrigos",
+   "p1"
+  ],
+  [
+   "Faldas",
+   "p6"
+  ],
+  [
+   "Blusas",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Abrigo burdeos"
+  },
+  {
+   "id": "p2",
+   "name": "Conjunto rojo"
+  },
+  {
+   "id": "p3",
+   "name": "Chaqueta de flecos"
+  },
+  {
+   "id": "p4",
+   "name": "Blusa abullonada"
+  },
+  {
+   "id": "p5",
+   "name": "Vaquero ancho"
+  },
+  {
+   "id": "p6",
+   "name": "Falda de cuadros"
+  }
+ ],
+ "theme": {}
+}

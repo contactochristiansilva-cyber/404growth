@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Riccy",
+ "ig": "riccy_maho",
+ "f": 11280,
+ "city": "Mahón",
+ "cityfull": "Mahón (Illes Balears)",
+ "address": "C/ Nou 37",
+ "logo": {
+  "text": "Riccy"
+ },
+ "cats": [
+  [
+   "Punto",
+   "p1"
+  ],
+  [
+   "Vestidos",
+   "p4"
+  ],
+  [
+   "Complementos",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Jersey nórdico"
+  },
+  {
+   "id": "p2",
+   "name": "Jersey marinero"
+  },
+  {
+   "id": "p3",
+   "name": "Polo de punto"
+  },
+  {
+   "id": "p4",
+   "name": "Vestido de flecos"
+  },
+  {
+   "id": "p5",
+   "name": "Capa de lana"
+  },
+  {
+   "id": "p6",
+   "name": "Pañuelo de seda"
+  }
+ ],
+ "theme": {}
+}

@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Pura Vida Modas",
+ "ig": "pvidamodas",
+ "f": 11222,
+ "city": "Sevilla",
+ "cityfull": "Sevilla",
+ "address": "Avenida 28 de Febrero 2",
+ "logo": {
+  "text": "Pura Vida Modas"
+ },
+ "cats": [
+  [
+   "Abrigos",
+   "p1"
+  ],
+  [
+   "Chaquetas",
+   "p2"
+  ],
+  [
+   "Tops",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Chaqueta de pelo"
+  },
+  {
+   "id": "p2",
+   "name": "Chaqueta de cuadros"
+  },
+  {
+   "id": "p3",
+   "name": "Conjunto de cuadros"
+  },
+  {
+   "id": "p4",
+   "name": "Top cebra"
+  },
+  {
+   "id": "p5",
+   "name": "Pantalón serpiente"
+  },
+  {
+   "id": "p6",
+   "name": "Jersey de cuello"
+  }
+ ],
+ "theme": {}
+}

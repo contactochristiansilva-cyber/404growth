@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Kositasmonas",
+ "ig": "kositasmonas",
+ "f": 10639,
+ "city": "Pola de Laviana",
+ "cityfull": "Pola de Laviana (Asturias)",
+ "address": "C/ Libertad 21 (Pola de Laviana) y C/ Gregorio Aurre 29 (La Felguera)",
+ "logo": {
+  "text": "Kositasmonas"
+ },
+ "cats": [
+  [
+   "Jerseys",
+   "p1"
+  ],
+  [
+   "Conjuntos",
+   "p3"
+  ],
+  [
+   "Bolsos",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Jersey de punto"
+  },
+  {
+   "id": "p2",
+   "name": "Rebeca negra"
+  },
+  {
+   "id": "p3",
+   "name": "Conjunto de punto"
+  },
+  {
+   "id": "p4",
+   "name": "Jersey de rombos"
+  },
+  {
+   "id": "p5",
+   "name": "Monedero de boquilla"
+  },
+  {
+   "id": "p6",
+   "name": "Cartera estampada"
+  }
+ ],
+ "theme": {}
+}

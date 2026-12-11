@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Kapricho Moda",
+ "ig": "kapricho_moda",
+ "f": 26268,
+ "city": "Málaga",
+ "cityfull": "Málaga",
+ "address": "C/ Andrómeda 14 (Teatinos); C.C. La Trocha (Coín); Camino de Málaga (Vélez)",
+ "logo": {
+  "text": "Kapricho Moda"
+ },
+ "cats": [
+  [
+   "Fiesta",
+   "p2"
+  ],
+  [
+   "Abrigos",
+   "p1"
+  ],
+  [
+   "Faldas",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Chaqueta de pelo"
+  },
+  {
+   "id": "p2",
+   "name": "Conjunto rosa"
+  },
+  {
+   "id": "p3",
+   "name": "Vestido camisero"
+  },
+  {
+   "id": "p4",
+   "name": "Chaqueta de borrego"
+  },
+  {
+   "id": "p5",
+   "name": "Conjunto de fiesta"
+  },
+  {
+   "id": "p6",
+   "name": "Falda de encaje"
+  }
+ ],
+ "theme": {}
+}

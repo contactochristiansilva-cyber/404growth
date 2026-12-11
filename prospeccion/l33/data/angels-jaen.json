@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Angel's",
+ "ig": "aliceangelsspain",
+ "f": 16947,
+ "city": "Jaén",
+ "cityfull": "Jaén",
+ "address": "",
+ "logo": {
+  "text": "Angel's"
+ },
+ "cats": [
+  [
+   "Vestidos",
+   "p1"
+  ],
+  [
+   "Faldas",
+   "p2"
+  ],
+  [
+   "Complementos",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Vestido negro"
+  },
+  {
+   "id": "p2",
+   "name": "Falda estampada"
+  },
+  {
+   "id": "p3",
+   "name": "Jersey estrella"
+  },
+  {
+   "id": "p4",
+   "name": "Cartera de terciopelo"
+  },
+  {
+   "id": "p5",
+   "name": "Pendientes dorados"
+  },
+  {
+   "id": "p6",
+   "name": "Broche de flor"
+  }
+ ],
+ "theme": {}
+}

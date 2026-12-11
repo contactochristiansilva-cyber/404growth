@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Cadizforniachic",
+ "ig": "cadizforniachic",
+ "f": 10412,
+ "city": "Cádiz",
+ "cityfull": "Cádiz",
+ "address": "",
+ "logo": {
+  "text": "Cadizforniachic"
+ },
+ "cats": [
+  [
+   "Abrigos",
+   "p1"
+  ],
+  [
+   "Blusas",
+   "p4"
+  ],
+  [
+   "Complementos",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Abrigo de pana"
+  },
+  {
+   "id": "p2",
+   "name": "Capa camel"
+  },
+  {
+   "id": "p3",
+   "name": "Conjunto de piel"
+  },
+  {
+   "id": "p4",
+   "name": "Blusa bordada"
+  },
+  {
+   "id": "p5",
+   "name": "Sobrecamisa teja"
+  },
+  {
+   "id": "p6",
+   "name": "Brazalete hoja"
+  }
+ ],
+ "theme": {}
+}

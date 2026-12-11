@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Moda Eurofamilia",
+ "ig": "eurofamiliamoda",
+ "f": 12142,
+ "city": "Riba-roja de Túria",
+ "cityfull": "Riba-roja de Túria (Valencia)",
+ "address": "Ctra. Valencia 85",
+ "logo": {
+  "text": "Moda Eurofamilia"
+ },
+ "cats": [
+  [
+   "Punto",
+   "p5"
+  ],
+  [
+   "Pantalones",
+   "p6"
+  ],
+  [
+   "Calzado",
+   "p1"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Botas camperas"
+  },
+  {
+   "id": "p2",
+   "name": "Chaleco de piel"
+  },
+  {
+   "id": "p3",
+   "name": "Blusa bordada"
+  },
+  {
+   "id": "p4",
+   "name": "Poncho de punto"
+  },
+  {
+   "id": "p5",
+   "name": "Jersey de punto"
+  },
+  {
+   "id": "p6",
+   "name": "Vaquero barrel"
+  }
+ ],
+ "theme": {}
+}

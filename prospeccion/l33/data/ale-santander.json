@@ -1,0 +1,53 @@
+{
+ "niche": "calzado",
+ "name": "Ale Santander",
+ "ig": "defloresyflorerossantander",
+ "f": 104707,
+ "city": "Santander",
+ "cityfull": "Santander (Cantabria)",
+ "address": "",
+ "logo": {
+  "text": "Ale Santander"
+ },
+ "cats": [
+  [
+   "Bailarinas",
+   "p1"
+  ],
+  [
+   "Tacones",
+   "p4"
+  ],
+  [
+   "Botines",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Bailarina de rosas"
+  },
+  {
+   "id": "p2",
+   "name": "Bailarina verde"
+  },
+  {
+   "id": "p3",
+   "name": "Bailarina de lunares"
+  },
+  {
+   "id": "p4",
+   "name": "Merceditas de tacón"
+  },
+  {
+   "id": "p5",
+   "name": "Sandalia leopardo"
+  },
+  {
+   "id": "p6",
+   "name": "Botín leopardo"
+  }
+ ],
+ "theme": {}
+}

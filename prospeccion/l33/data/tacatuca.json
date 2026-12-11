@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Tacatuca",
+ "ig": "tacatucazaragoza",
+ "f": 104199,
+ "city": "Zaragoza",
+ "cityfull": "Zaragoza",
+ "address": "C/ Bretón 3",
+ "logo": {
+  "text": "Tacatuca"
+ },
+ "cats": [
+  [
+   "Punto",
+   "p1"
+  ],
+  [
+   "Abrigos",
+   "p2"
+  ],
+  [
+   "Complementos",
+   "p3"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Jersey de canalé"
+  },
+  {
+   "id": "p2",
+   "name": "Abrigo con cuello"
+  },
+  {
+   "id": "p3",
+   "name": "Chal de flecos"
+  },
+  {
+   "id": "p4",
+   "name": "Blusa de lazada"
+  },
+  {
+   "id": "p5",
+   "name": "Chaqueta de ante"
+  },
+  {
+   "id": "p6",
+   "name": "Jersey de ochos"
+  }
+ ],
+ "theme": {}
+}

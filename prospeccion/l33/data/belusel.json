@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Belusel",
+ "ig": "belusel_boutique",
+ "f": 27937,
+ "city": "Meco",
+ "cityfull": "Meco (Madrid)",
+ "address": "C/ Cristo 8, local 1",
+ "logo": {
+  "text": "Belusel"
+ },
+ "cats": [
+  [
+   "Chaquetas",
+   "p2"
+  ],
+  [
+   "Conjuntos",
+   "p3"
+  ],
+  [
+   "Abrigos",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Corsé de piel"
+  },
+  {
+   "id": "p2",
+   "name": "Chaqueta bordada"
+  },
+  {
+   "id": "p3",
+   "name": "Conjunto camuflaje"
+  },
+  {
+   "id": "p4",
+   "name": "Chaqueta estampada"
+  },
+  {
+   "id": "p5",
+   "name": "Abrigo de cuadros"
+  },
+  {
+   "id": "p6",
+   "name": "Cazadora crema"
+  }
+ ],
+ "theme": {}
+}
