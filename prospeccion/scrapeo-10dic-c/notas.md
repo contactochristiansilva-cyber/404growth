@@ -44,3 +44,10 @@ Posibles:
 - botonesdeplata (joyería, 25.960; WordPress con carrito y sin precios)
 - bolsos.hoz (Madrid, bolsos, 7.051, sin web ni dirección)
 Fuera: Canarias y Ceuta (farmatural, pepita_lama, tqn.ceuta), «moda turca» (la.boutiquedemartina), belenes (artesanía), De Perlas y Mas Moda (ya en el lote 52), y las webs que venden (el gran pescador, askina, castello, angels joyería 43, love you things, reno, perfumefactory, soraya glow, namasté, mauge campo, zarcillo, patronakas, elixirbio, bangoloti, el caballo, selfie, decandela, inocente de mí, palmö).
+
+## Resultado (11/12)
+- El scrapeo terminó (2.234 búsquedas, 4 fallidas, unos 19.500 perfiles). Tercera revisión: 120 candidatos nuevos, casi todos servicios.
+- Ya en el CRM: Bea-Bea, Bonita Ganga, Bybocas, Coccu, Corazón Sevilla, Deluxe, Isabel Mediavilla, Kaótica, La Garza, Larimar, La Vera, Lenceshop, Maeve, Roda y Serrano.
+- Sin WhatsApp: Mimitos Bilbao (640 65 56 50) y Diaor (673 31 45 81).
+- Fuera también: Aires de Sonia y Cris (vende en poderiodesoniaycris.es), Castizo («tienda online»), Jayet (casi no publica), Silvia Complementos (por encargo), Bolsos Hoz y Pradita (sin tienda física), Sachet, Piel Salada y las webs que venden (Chica del Sur, Patadekoala, Paco Rodríguez, Alba, Koss, Set Joies, Díaz Gil, Lollipop, La Gafería, Carolý, Godiam, La Central, Disaster, El Centro de Carmen).
+- Entran 25 (leads.json) como SEED15.

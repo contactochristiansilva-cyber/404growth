@@ -837,6 +837,15 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
 - Ojo con el motor de Instagram: `window.__F` es el `fetch` original que usa `gq`; no lo sobrescribas (el 10/12 se pisó con una lista y las búsquedas fallaron en silencio hasta ponerlo otra vez).
 - Admin del Mac con la huella bb8093cea1580f30 (copia de antes en `anterior/worker-seed13-10dic-antes-seed14.js`, fuentes en `fuentes-seed14/`). Falta `subir.command`.
 
+## Scrapeo del 10-11/12 para el 18, 21 y 22/12 (`seed_20261218`)
+
+- Con las reglas del 10/12 (WhatsApp comprobado, desde 5.000 seguidores o 2.000 en suplementos y cosmética, menos moda) y Chris pidió más nichos y más ciudades: 2.234 búsquedas (ciudades grandes y barrios × 20 nichos, y bisutería, parafarmacia, zapatillas, calzado, complementos, maquillaje, dietética y relojería × 163 ciudades medianas) y unos 19.500 perfiles, sin un error 429.
+- **25 tiendas**, todas con WhatsApp comprobado el 11/12: 18 de moda (con lencería y complementos), 2 de suplementos, 2 de calzado, 2 de joyería y 1 de deporte. 12 el 18/12, 12 el 21/12 y 1 el 22/12 (Dindia, por no repetir Barcelona).
+- Fuera: 15 que ya estaban en el CRM (cruzadas por Instagram y teléfono), las que venden online (Aires de Sonia y Cris vende en poderiodesoniaycris.es, 1.033 productos), Mimitos Bilbao y Diaor (su móvil no tiene WhatsApp), servicios (maquillaje, micropigmentación, estética, peluquería), farmacias, Canarias y Ceuta.
+- Casi todo lo que no es moda con más de 5.000 seguidores son servicios o ya vende online; los nichos nuevos dieron poco.
+- Todo en `prospeccion/scrapeo-10dic-c/` (`mkleads.py` → `leads.json`, `mkrows.py leads.json 2026-12-18 13 rows15.js`, `patch_s15.py`, prueba `t_s15.mjs 25` con 13 comprobaciones, `notas.md`). En el CRM como `SEED15` (`order` 8001–8025), **sin propuesta**.
+- Admin del Mac con la huella cefe0fcaf6894b84 (copia de antes en `anterior/worker-seed14-11dic-antes-seed15.js`, fuentes en `fuentes-seed15/`). Falta `subir.command`.
+
 ## Lote 39 (17/11/2026): 30 propuestas sin moda ni comida, fotos de Google Flow
 
 - Las 30 del scrapeo del 17/11 (arriba), con la tienda «Editorial» del lote 37 (`gen37a.py`) y la propuesta de siempre (`gen33v.py`). Publicadas en el Mac (`web117-404growth`, con sus `p/<slug>/index.html`), a falta de `subir-web.command` y `subir.command`.
