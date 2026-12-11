@@ -166,7 +166,7 @@ def shot_gen(s, D):
     return n, o, lambda i: frame_at(im, *cam(o, kind, i / max(n - 1, 1)))
 
 
-def render_base(D, shots, out):
+def render_base(D, shots, out, band=(880, 1030)):
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS),
                           '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '14', '-pix_fmt', 'yuv420p', out],
                          stdin=subprocess.PIPE)
@@ -179,7 +179,7 @@ def render_base(D, shots, out):
                 pn, pg = prev; m = ease((i + 1) / (fd + 1))
                 f = cv2.addWeighted(pg(pn + i), 1 - m, f, m, 0)
             f = grade(f, o); p.stdin.write(f.tobytes()); total += 1
-            lum.append(float(cv2.cvtColor(f[880:1030:4, 150:930:4], cv2.COLOR_BGR2GRAY).mean()))
+            lum.append(float(cv2.cvtColor(f[band[0]:band[1]:4, 150:930:4], cv2.COLOR_BGR2GRAY).mean()))
         prev = (n, g)
     p.stdin.close(); p.wait()
     return lum
@@ -213,7 +213,7 @@ def auto_sfx(shots):
 def render(D, AD, OUT):
     os.chdir(D); tmp = os.path.join(D, 'ed', 'v2_' + AD['id']); os.makedirs(tmp, exist_ok=True)
     shots, END = AD['shots'], AD['end']
-    base = os.path.join(tmp, 'base.mp4'); lum = render_base(D, shots, base)
+    base = os.path.join(tmp, 'base.mp4'); lum = render_base(D, shots, base, AD.get('sub_band', (880, 1030)))
     br = bright_ranges(lum); en = '+'.join(f'between(t,{a:.3f},{b:.3f})' for a, b in br) or '0'
     et = AD['endcard']
     ins = ['-i', base, '-framerate', '30', '-i', AD['subs'] + '/%05d.png', '-loop', '1', '-framerate', str(FPS), '-i', 'img/END.png',

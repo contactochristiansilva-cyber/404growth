@@ -12,7 +12,7 @@ const f900 = fs.readFileSync(path.join(fontdir, 'inter-latin-900-normal.woff2'))
 const html = `<!doctype html><html><head><style>
 @font-face{font-family:IB;src:url(data:font/woff2;base64,${f900}) format('woff2');font-weight:900}
 html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
-#w{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center}
+#w{position:absolute;left:0;right:0;top:${process.env.SUBY || 960}px;transform:translateY(-50%);text-align:center}
 #t{display:inline-block;font-family:IB;font-weight:900;text-transform:uppercase;letter-spacing:-0.01em;line-height:1;
   white-space:nowrap;transform-origin:50% 55%;padding:0 20px}
 .s,.g{color:#fff;filter:drop-shadow(0 2px 5px rgba(0,0,0,.40))}

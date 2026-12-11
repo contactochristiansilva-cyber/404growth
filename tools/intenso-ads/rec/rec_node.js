@@ -12,6 +12,7 @@ const [Q, S, OUT] = process.argv.slice(2); const SLOW = +(process.env.SLOW || 2.
   fs.mkdirSync(path.join(OUT, 'frames'), { recursive: true });
   const b = await chromium.launch({ args: ['--force-device-scale-factor=2.5'] });
   const ctx = await b.newContext({ viewport: { width: 432, height: 768 }, deviceScaleFactor: 2.5, isMobile: true, hasTouch: true, locale: 'es-ES' });
+  await ctx.addInitScript(() => { try { sessionStorage.setItem('i404w-s', '1'); } catch (e) {} });
   await ctx.addInitScript(() => {
     const css = '.pop,[data-pop],.ovl,[data-ovl]{display:none!important}' +
       '.tap404{position:fixed;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:rgba(40,40,40,.22);' +
