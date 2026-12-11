@@ -11,9 +11,9 @@ END_SHOT = lambda a, b: (a, b, 'real/intenso-xmas-1-suya-movil.jpg', 0, 1, 'in',
 A = lambda a, b, i, punch=False: (a, b, f'vid/A{i}.mp4', 0.15, 1.0, 'punch' if punch else 'in', {'fy': 0.55})
 B = lambda a, b, i: (a, b, f'img/B{i}L.png', 0, 1, 'in', {'fy': 0.42, 'amt': 0.06})
 G = lambda a, b: (a, b, 'img/Gx.png', 0, 1, 'in', {'fy': 0.55, 'amt': 0.05})
-REV = lambda a, b: (a, b, 'rec:pop:rev:revend', 0, 1, 'none', {'grade': False})
-POP = lambda a, b: (a, b, 'rec:pop:pop:end', 0, 1, 'none', {'grade': False})
-WEB = lambda a, b, nm: (a, b, f'rec:{nm}:type-0.25:product+0.6', 0, 1, 'none', {'grade': False})
+REV = lambda a, b: (a, b, 'rec:popP:rev:revend', 0, 1, 'none', {'grade': False})
+POP = lambda a, b: (a, b, 'rec:popP:pop:end', 0, 1, 'none', {'grade': False})
+WEB = lambda a, b, nm: (a, b, f'rec:{nm}P:type-0.25:product+0.6', 0, 1, 'none', {'grade': False})
 
 ADS = {
     'h': dict(id='si_h', end=23.40, endcard=20.45, music_at=4, sub_band=(1480, 1640), rec='tv', q='tobacco vanille', shots=[
@@ -54,10 +54,10 @@ def sfx(ad, D):
     for s in sh:
         if s[2].startswith('img/B'): out.append(('aud/sfx_glass_1.wav', 0.05, 0.6, -25, s[0]))
     g = [s for s in sh if s[2] == 'img/Gx.png'][0]; out.append(('aud/sfx_shimmer_0.wav', 0.0, 1.2, -23, g[0]))
-    pop = [s for s in sh if s[2].startswith('rec:pop:pop')][0]; out.append(('aud/sfx_shimmer_1.wav', 0.0, 1.2, -24, pop[0] + 0.1))
+    pop = [s for s in sh if s[2].startswith('rec:popP:pop')][0]; out.append(('aud/sfx_shimmer_1.wav', 0.0, 1.2, -24, pop[0] + 0.1))
     out.append(('aud/sfx_boom_0.wav', 0.0, 2.4, -17, ad['endcard'] - 0.04))
     # un tic por tecla en la búsqueda, en el momento real de cada letra (ya con la velocidad del plano)
-    w = [s for s in sh if s[2].startswith('rec:' + ad['rec'])][0]; a, b = w[0], w[1]
+    w = [s for s in sh if s[2].startswith('rec:' + ad['rec'] + 'P')][0]; a, b = w[0], w[1]
     M = json.load(open(os.path.join(D, 'rec3', ad['rec'] + '.json'))); t0 = M['type'] - 0.25; t1 = M['product'] + 0.6
     sp = (t1 - t0) / (b - a); n = len(ad['q']); d = (M['typed'] - M['type']) / n
     out += [('aud/sfx_tick_1.wav', 0.0, 0.25, -28, round(a + (M['type'] + d * k + 0.02 - t0) / sp, 3)) for k in range(n)]
