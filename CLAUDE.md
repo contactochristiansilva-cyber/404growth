@@ -1634,6 +1634,13 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
   - Del sandbox al contenedor: `media_upload` (tipo archivo) → `curl -X PUT` desde el sandbox → `media_confirm` → abrir la dirección de CloudFront en Chrome (se baja a Descargas) → `device_stage_files`. Ni el contenedor ni el Mac llegan a CloudFront directamente.
   - Publicado como `v/adN-v3.mp4/.jpg` (unos 20 MB, 5,2 Mbps); los v2 están en `~/Downloads/_to_delete/intenso-anuncios-v2/`. Ojo: `device_commit_files` añade a los .mp4 y .jpg unos 5,8 KB de metadatos C2PA al principio, así que la huella cambia pero el vídeo es el mismo (se comprobó que decodifica entero).
 
+## Intenso · anuncios «Si usas este…» (11/12/2026)
+
+- Dos anuncios más (hombre, 23 s, voz Martin Osborne; mujer, 22 s, voz «Cristina - Premium Spanish Female»), como el reel de Elexirium (DgAr9EFM3Ja): por perfume, una mano coge el original (Kling) y después el original con el frasco de Intenso al lado y su número encima.
+  - Hombre: Tobacco Vanille → Nº 196, Arabians Tonka → Nº 8000, Althaïr → Nº PDM9, Absolu Aventus → Nº 7001. Mujer: Baccarat Rouge 540 → Nº 1035, Delina → Nº 885, Yum Boujee → Nº F338, Erba Pura → Nº 1036 (todos Nicho, 100 ml a 22,95 €).
+- Fuentes en `tools/intenso-ads/si_usas/`: `shots.py` (fotos de Apimart), `vids.py` (Kling), `pega_intenso.py` (sustituye el frasco de Intenso que pinta la IA por el recorte real de `intenso-estudio-nicho.jpg`, solo con un ajuste de color), `label.py` (el «Nº»), `phone.py` (la web en pantalla reducida sobre fondo oscuro desenfocado, para que los subtítulos de abajo no la tapen) y `ads_si.py` (montaje con `montaje2`, subtítulos con `SUBY=1560`).
+- Publicados en la landing de revisión como anuncios 6 y 7 (`v/ad6-v1.mp4`, `v/ad7-v1.mp4`, 6 Mbps, unos 16 MB), arriba del todo. `landing/build.py` admite ya `v` por anuncio.
+
 ## Intenso · perfume de bienvenida (10/12/2026)
 
 - Pop-up (diseño en el lienzo de Claude Design «Intenso · Pop-up primera compra»): un Esenciales de 30 ml gratis en el primer pedido. Se elige con la lupa (nombre de su perfume favorito, número o nota; solo Esenciales con el 30 ml disponible) y al elegirlo se pide siempre el correo (casilla de novedades desmarcada). Sin códigos de descuento.

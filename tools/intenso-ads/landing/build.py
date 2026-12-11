@@ -20,8 +20,14 @@ ADS = [
     dict(n=5, tag='Actualidad · con equivalencias', t='Desde el 19 de noviembre', d='31 s',
          a='Gancho de actualidad: alguien en casa lleva desde el estreno sin soltar el mando. El juego no se nombra ni se enseña.',
          g='Si alguien en tu casa lleva desde el 19 de noviembre sin soltar el mando, ya sabes qué regalarle para cuando vuelva a salir a la calle. Su perfume favorito. Sí, ese de 100, 200 o hasta 300 euros. En Intenso tienes su equivalencia desde 6,95 euros. Y el frasco grande, de 100 mililitros, por 16,95. Entra en intensofragancias.com, toca la lupa y escribe el perfume que usa. En un segundo, ahí está el suyo. Dura de 8 a 12 horas. Casi tanto como su partida. Y en cada pedido, dos decants de regalo. Uno es para ti, por aguantar. Intenso. Fragancias para cada día.'),
+    dict(n=6, v='-v1', tag='Con equivalencias · hombre', t='Si usas este… (hombre)', d='23 s',
+         a='Como el reel de referencia: cuatro perfumes de hombre muy buscados y, al lado de cada uno, el vuestro. Los frascos de Intenso son vuestra foto real, sin tocar.',
+         g='Si usas este, Tobacco Vanille, prueba este. El nuestro: el 196. Si usas Arabians Tonka, el 8000. Si usas Althaïr, el PDM9. Y si usas Absolu Aventus, el 7001. Mismo estilo. 100 mililitros, 22,95 €. Más de 200 reseñas en Google. Y en tu primer pedido, te regalamos un perfume de 30 mililitros. Toca la lupa en intensofragancias.com y escribe el tuyo.'),
+    dict(n=7, v='-v1', tag='Con equivalencias · mujer', t='Si usas este… (mujer)', d='22 s',
+         a='La misma idea para mujer, con otra voz: Baccarat Rouge, Delina, Yum Boujee y Erba Pura, cada uno con su número de Intenso al lado.',
+         g='Si usas este, Baccarat Rouge, prueba este. El nuestro: el 1035. Si usas Delina, el 885. Si usas Yum Boujee, el F338. Y si usas Erba Pura, el 1036. Mismo estilo. 100 mililitros, 22,95 €. Más de 200 reseñas en Google. Y en tu primer pedido, te regalamos un perfume de 30 mililitros. Toca la lupa en intensofragancias.com y escribe el tuyo.'),
 ]
-CSS = """:root{--bg:#F7F5F1;--card:#fff;--ink:#111;--mut:#6f6a62;--line:#E6E1D8;--gold:#7E6234;--gold2:#C9A86A}
+CSS =""":root{--bg:#F7F5F1;--card:#fff;--ink:#111;--mut:#6f6a62;--line:#E6E1D8;--gold:#7E6234;--gold2:#C9A86A}
 *{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Helvetica Neue",Inter,Arial,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1180px;margin:0 auto;padding:0 18px 90px}
@@ -51,11 +57,12 @@ details p{font-size:14px;color:#3b3833;margin-top:8px;line-height:1.55}
 
 def card(a):
     cls = 'act' if a['tag'].startswith('Actualidad') else ('si' if a['tag'].startswith('Con') else '')
-    return f'''<article class="card" id="anuncio-{a['n']}"><div class="vid"><video controls playsinline preload="metadata" poster="v/ad{a['n']}{VER}.jpg" src="v/ad{a['n']}{VER}.mp4"></video></div>
+    f = f"v/ad{a['n']}{a.get('v', VER)}"
+    return f'''<article class="card" id="anuncio-{a['n']}"><div class="vid"><video controls playsinline preload="metadata" poster="{f}.jpg" src="{f}.mp4"></video></div>
 <div class="body"><div class="top"><span class="num">{a['n']}</span><span class="tag {cls}">{E(a['tag'])}</span></div>
 <h2>{E(a['t'])}</h2><div class="d">{E(a['d'])} · vertical 9:16 · con subtítulos</div><p class="a">{E(a['a'])}</p>
 <details><summary>Guion completo</summary><p>{E(a['g'])}</p></details>
-<a class="dl" href="v/ad{a['n']}{VER}.mp4" download="Intenso · Anuncio {a['n']} · {E(a['t'])}.mp4">Descargar el vídeo</a></div></article>'''
+<a class="dl" href="{f}.mp4" download="Intenso · Anuncio {a['n']} · {E(a['t'])}.mp4">Descargar el vídeo</a></div></article>'''
 
 
 def main(out, logo):
@@ -64,13 +71,14 @@ def main(out, logo):
     msg = 'Hola Christian, he visto los anuncios de Intenso. Mis comentarios: '
     page = f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow"><title>Intenso · Anuncios de vídeo</title>
-<meta name="description" content="Los 5 anuncios de vídeo de Intenso para Meta, para revisarlos."><style>{CSS}</style></head><body><div class="wrap">
+<meta name="description" content="Los 7 anuncios de vídeo de Intenso para Meta, para revisarlos."><style>{CSS}</style></head><body><div class="wrap">
 <header>{svg}<span class="x">×</span><span class="g">404 Growth</span></header>
 <h1>Vuestros anuncios, <em>listos para revisar.</em></h1>
-<p class="lead">Cinco vídeos para Instagram y Facebook. Miradlos con sonido y decidnos qué os parece: si algo no os encaja, lo cambiamos antes de lanzarlos.</p>
-<p class="upd"><b>Versión nueva (6 de diciembre, tarde).</b> El frasco que pulveriza es ya vuestro frasco de 100 ml, el de vuestras fotos. La búsqueda en la web se ha grabado de nuevo y ahora va fluida, y hemos revisado cada plano para que todo lo que pasa tenga sentido (por ejemplo, el perfume ya no se guarda en un cajón que no cierra).</p>
-<div class="how"><span>Vertical 9:16 · Stories y Reels</span><span>Unos 30 segundos</span><span>Voz en castellano</span><span>Subtítulos en pantalla</span></div>
-<div class="grid">{''.join(card(a) for a in ADS)}</div>
+<p class="lead">Siete vídeos para Instagram y Facebook. Miradlos con sonido y decidnos qué os parece: si algo no os encaja, lo cambiamos antes de lanzarlos.</p>
+<p class="upd"><b>Nuevos (11 de diciembre): anuncios 6 y 7, «Si usas este…».</b> Uno de hombre y otro de mujer, con cuatro perfumes cada uno y vuestro número al lado. Vuestros frascos salen siempre con su foto real, sin cambiar la forma ni la etiqueta.</p>
+<p class="upd"><b>Versión del 6 de diciembre (anuncios 1 a 5).</b> El frasco que pulveriza es ya vuestro frasco de 100 ml, el de vuestras fotos. La búsqueda en la web se ha grabado de nuevo y ahora va fluida, y hemos revisado cada plano para que todo lo que pasa tenga sentido (por ejemplo, el perfume ya no se guarda en un cajón que no cierra).</p>
+<div class="how"><span>Vertical 9:16 · Stories y Reels</span><span>De 22 a 31 segundos</span><span>Voz en castellano</span><span>Subtítulos en pantalla</span></div>
+<div class="grid">{''.join(card(a) for a in ADS[5:] + ADS[:5])}</div>
 <div class="foot"><p><b>¿Todo bien o cambiamos algo?</b> Decidnos qué anuncio y qué parte (el texto, una imagen, el ritmo…). Con vuestro visto bueno, los montamos en Meta.</p>
 <a class="wa" href="https://wa.me/{WA}?text={html.escape(msg).replace(' ', '%20')}">Escribir a Christian</a></div>
 <p class="note">Los perfumes de marca salen solo para explicar la equivalencia. Intenso no tiene relación con esas marcas.</p>
