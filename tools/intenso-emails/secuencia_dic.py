@@ -1,5 +1,5 @@
 # Secuencia de 3 campañas para suscriptores (diciembre de 2026), en este orden:
-# 1 Novedades · 2 Tu perfume de siempre por menos de 20 € · 3 Los 5 más vendidos.
+# 1 Novedades (3 para él y 3 para ella) · 2 Tu perfume de siempre por menos de 20 € · 3 Los 5 más vendidos.
 # Cada correo acaba con el bloque del buscador («Encuentra tu perfume favorito»).
 # Escribe dos versiones de cada uno: <n>.html (vista previa) y <n>_shopify.html
 # (para «Crear con código» de Shopify Email: enlace de baja y píxel de apertura).
@@ -75,34 +75,36 @@ def finish(name, title, body, pre):
 
 
 # ---------- 1 · Novedades ----------
-NOV = [("8001", "Nº 8001", "Nicho", "Unisex", "Pistacho, pera y nata", "Desde 11,95 €",
-        "9998204977789286-f93b3912-93fb-4446-9972-98144339cc33-image_task_01M7QTJHKZAWHNY1WNW1ZCWF7C_0.png"),
-       ("8002", "Nº 8002", "Nicho", "Unisex", "Cereza, praliné y palo santo", "Desde 11,95 €",
-        "9998204977786700-896345c9-d9ea-4ae4-b5b6-8bfdc5641ff3-image_task_01M7QTJM4C6FQRE06RF274JM7W_0.png"),
-       ("868", "Nº 868", "Nicho", "Unisex", "Lima, albahaca y vetiver", "Desde 11,95 €",
-        "9998204977678545-01be1cc4-4a04-4dc3-ab9f-fe9012d77efc-image_task_01M7QTNXRJTBRDGHNTRSM1FJB4_0.png"),
-       ("f313", "Nº F313", "Extractos", "Unisex", "Maracuyá, jengibre y vainilla", "Desde 14,95 €",
-        "9998204976810739-36669cc4-cd94-445e-a204-5c8f8e14ad13-image_task_01M7QVGD7K2GQEHAHD75ZC8GZW_0.png"),
-       ("1130", "Nº 1130", "Esenciales", "Para ella", "Naranja amarga, jazmín y benjuí", "Desde 6,95 €", "intenso-notas-1130.jpg"),
-       ("2038", "Nº 2038", "Esenciales", "Para él", "Cardamomo, lavanda y cuero", "Desde 6,95 €", "intenso-notas-2038.jpg")]
+# Las 6 novedades de los reels de Intenso (diciembre): 3 de hombre y 3 de mujer.
+# Fuera el Nº H162 y el Nº 1126, que ya salen en «Los 5 más vendidos».
+EL = [("2038", "Nº 2038", "Esenciales", "Para él", "Cardamomo, lavanda y cuero", "Desde 6,95 €", "intenso-notas-2038.jpg"),
+      ("2036", "Nº 2036", "Esenciales", "Para él", "Azafrán, lavanda y tabaco", "Desde 6,95 €",
+       "9998204976821740-dae1778d-c76f-41d5-aaea-427b2dfb6fb4-image_task_01M7QVG2FRQN5H8GH7ATTDW6GW_0.png"),
+      ("2030", "Nº 2030", "Esenciales", "Para él", "Jengibre, cuero y maderas", "Desde 6,95 €",
+       "9998204976843378-57d4762b-738a-4736-b4fa-8745ea63ead5-image_task_01M7QVFDB91GK5SGWKY9E3JH50_0.png")]
+ELLA = [("1124", "Nº 1124", "Esenciales", "Para ella", "Cereza, jazmín y café", "Desde 6,95 €",
+         "9998204977114038-57e5ae0d-ba25-4532-872d-4f689531a4aa-image_task_01M7QV750SDENZ4R5C9MDMWAKE_0.png"),
+        ("1128", "Nº 1128", "Esenciales", "Para ella", "Naranja sanguina, nardo y sándalo", "Desde 6,95 €", "intenso-notas-1128.jpg"),
+        ("1130", "Nº 1130", "Esenciales", "Para ella", "Naranja amarga, jazmín y benjuí", "Desde 6,95 €", "intenso-notas-1130.jpg")]
 
-amb_cells = "".join(
-    f'<td width="33%" valign="top" style="padding:0 5px"><a href="{S}/products/ambientador-{h}" style="text-decoration:none;color:{INK}">'
-    f'<img src="{img("ambientador-" + h + ".jpg", 160)}" width="160" alt="Ambientador {t}" style="display:block;width:100%;max-width:160px;height:auto;border-radius:14px;border:0">'
-    f'<b style="display:block;margin-top:8px;font-size:14px">{t}</b></a></td>'
-    for h, t in (("baccarat", "Baccarat"), ("blancolate", "Blancolate"), ("santal", "Santal")))
 
-b1 = (hero_img("intenso-hero-hd.jpg", "Los frascos de Intenso", "Recién llegados", "10 perfumes nuevos en la tienda.",
+def cell3(hnd, num, line, who, notes, price, im):
+    return prod_cell(hnd, num, line, who, notes, price, im, w=170).replace('<td width="50%" valign="top" style="padding:0 7px 24px">', '<td width="33%" valign="top" style="padding:0 5px 8px">').replace(f"{line} · {who}", line).replace(f'<div style="font-size:12px;line-height:1.45;color:{MUTED};margin-top:2px">', f'<div style="font-size:12px;line-height:1.45;color:{MUTED};margin-top:2px;min-height:35px">')
+
+
+def bloque(t, sub, items, href):
+    return (row(f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
+                f'<td valign="bottom">{h2(t)}<div style="margin-top:4px;font-size:13px;color:{MUTED}">{sub}</div></td>'
+                f'<td align="right" valign="bottom" style="white-space:nowrap"><a href="{href}" style="font-size:13px;font-weight:700;color:{GOLD};text-decoration:none">Ver todos &rarr;</a></td></tr></table>', pad="36px 40px 0")
+            + row(grid([cell3(*x) for x in items], per=3), pad="16px 35px 0"))
+
+
+b1 = (hero_img("intenso-hero-hd.jpg", "Los frascos de Intenso", "Recién llegados", "Perfumes nuevos para estas Navidades.",
                "Ver las novedades", S + "/collections/novedades")
-      + row(p("Han entrado diez números nuevos: de Esenciales, de Nicho y un Extracto. Estos son seis de ellos.", size=16, mt=0))
-      + row(grid([prod_cell(*x) for x in NOV]), pad="26px 34px 0")
-      + row(f'<div style="text-align:center">{btn("Ver los 10 nuevos", S + "/collections/novedades")}</div>', pad="4px 40px 0")
-      + row(f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{CREAM};border-radius:24px">'
-            f'<tr><td style="padding:28px 24px 24px">{eyebrow("Para casa")}'
-            f'<div style="margin-top:8px;font-size:24px;line-height:1.15;font-weight:800;letter-spacing:-.02em;color:{INK}">Y 7 ambientadores, desde 15,95 €.</div>'
-            f'{p("Baccarat, Pure Erba, Nómada, Tonka, Pure Musk, Blancolate y Santal. Para el salón, el armario o la entrada.", size=14, mt=8)}'
-            f'<div style="height:18px"></div><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{amb_cells}</tr></table>'
-            f'<div style="margin-top:18px;text-align:center">{btn("Ver los ambientadores", S + "/collections/ambientadores")}</div></td></tr></table>', pad="36px 24px 0")
+      + row(p("Seis números nuevos de Esenciales: tres para él y tres para ella. Desde 6,95 € el de 30 ml y 16,95 € el de 100 ml.", size=16, mt=0))
+      + bloque("Para él", "Amaderados, especiados y con cuero.", EL, S + "/collections/hombre")
+      + bloque("Para ella", "Florales, frutales y con un fondo cálido.", ELLA, S + "/collections/mujer")
+      + row(f'<div style="text-align:center">{btn("Ver todas las novedades", S + "/collections/novedades")}</div>', pad="22px 40px 0")
       + row(regalo_box("2 decants de 3 ml de regalo", "De nuestros más vendidos, en cada pedido."), pad="24px 40px 0")
       + buscador())
 
@@ -169,6 +171,6 @@ b3 = (row(f'<div style="text-align:center">{eyebrow("Lo que más se llevan")}'
       + buscador())
 
 if __name__ == "__main__":
-    print(finish("dic1_novedades", "10 perfumes nuevos en la tienda", b1, "Diez números nuevos y siete ambientadores para casa."))
+    print(finish("dic1_novedades", "Perfumes nuevos para estas Navidades", b1, "Tres para él y tres para ella, desde 6,95 €."))
     print(finish("dic2_tu_perfume", "Tu perfume de siempre, por menos de 20 €", b2, "Escribe su nombre en la lupa y te decimos cuál es el tuyo."))
     print(finish("dic3_mas_vendidos", "Los 5 más vendidos", b3, "Los perfumes que más se repiten en los pedidos de la web."))
