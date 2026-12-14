@@ -109,7 +109,7 @@ def bloque(t, sub, items, href):
             + row(grid([cell3(*x) for x in items], per=3), pad="16px 35px 0"))
 
 
-b1 = (hero_img("intenso-hero-hd.jpg", "Los frascos de Intenso", "Recién llegados", "Perfumes nuevos para estas Navidades.",
+b1 = (hero_img("intenso-hero-hd.jpg", "Los frascos de Intenso", "Recién llegados", 'Perfumes nuevos para estas Navidades <em style="font-style:italic;font-weight:400">que huelen a kilómetros.</em>',
                "Ver las novedades", S + "/collections/novedades")
       + row(p("Seis números nuevos de Esenciales: tres para él y tres para ella. Desde 6,95 € el de 30 ml y 16,95 € el de 100 ml.", size=16, mt=0))
       + bloque("Para él", "Amaderados, especiados y con cuero.", EL, S + "/collections/hombre")
@@ -182,6 +182,6 @@ b3 = (row(f'<div style="text-align:center">{eyebrow("Lo que más se llevan")}'
       + buscador())
 
 if __name__ == "__main__":
-    print(finish("dic1_novedades", "Perfumes nuevos para estas Navidades", b1, "Tres para él y tres para ella, desde 6,95 €."))
+    print(finish("dic1_novedades", "Perfumes nuevos para estas Navidades que huelen a kilómetros", b1, "Tres para él y tres para ella, desde 6,95 €."))
     print(finish("dic2_tu_perfume", "Tu perfume de siempre, por menos de 20 €", b2, "Escribe su nombre en la lupa y te decimos cuál es el tuyo."))
     print(finish("dic3_mas_vendidos", "Los 5 más vendidos", b3, "Los perfumes que más se repiten en los pedidos de la web."))
