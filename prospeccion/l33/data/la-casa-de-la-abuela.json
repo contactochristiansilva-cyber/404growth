@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "La Casa de la Abuela",
+ "ig": "lacasadelaabuela",
+ "f": 5545,
+ "city": "Murcia",
+ "cityfull": "Murcia",
+ "address": "C/ Mayor 84",
+ "logo": {
+  "text": "La Casa de la Abuela"
+ },
+ "cats": [
+  [
+   "Punto",
+   "p1"
+  ],
+  [
+   "Abrigos",
+   "p5"
+  ],
+  [
+   "Ponchos",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Jersey leopardo"
+  },
+  {
+   "id": "p2",
+   "name": "Jersey de rayas"
+  },
+  {
+   "id": "p3",
+   "name": "Jersey de lunares"
+  },
+  {
+   "id": "p4",
+   "name": "Poncho de punto"
+  },
+  {
+   "id": "p5",
+   "name": "Chaqueta floral"
+  },
+  {
+   "id": "p6",
+   "name": "Plumífero de lunares"
+  }
+ ],
+ "theme": {}
+}

@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Lula Moda y Complementos",
+ "ig": "lula_moda_complementos",
+ "f": 16792,
+ "city": "Castilleja de la Cuesta",
+ "cityfull": "Castilleja de la Cuesta (Sevilla)",
+ "address": "C/ Real 94",
+ "logo": {
+  "text": "Lula Moda y Complementos"
+ },
+ "cats": [
+  [
+   "Chaquetas",
+   "p1"
+  ],
+  [
+   "Fiesta",
+   "p3"
+  ],
+  [
+   "Vestidos",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Chaqueta cuello"
+  },
+  {
+   "id": "p2",
+   "name": "Chaqueta de terciopelo"
+  },
+  {
+   "id": "p3",
+   "name": "Conjunto lentejuelas"
+  },
+  {
+   "id": "p4",
+   "name": "Chaqueta lazo"
+  },
+  {
+   "id": "p5",
+   "name": "Blusa jacquard"
+  },
+  {
+   "id": "p6",
+   "name": "Vestido de cuadros"
+  }
+ ],
+ "theme": {}
+}

@@ -1,0 +1,53 @@
+{
+ "niche": "joya",
+ "name": "La Vitrina",
+ "ig": "lavitrinamurcia",
+ "f": 8400,
+ "city": "Murcia",
+ "cityfull": "Murcia",
+ "address": "C/ Trapería 7",
+ "logo": {
+  "text": "La Vitrina"
+ },
+ "cats": [
+  [
+   "Pendientes",
+   "p1"
+  ],
+  [
+   "Collares",
+   "p2"
+  ],
+  [
+   "Regalos",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Pendientes árbol"
+  },
+  {
+   "id": "p2",
+   "name": "Medalla con perlas"
+  },
+  {
+   "id": "p3",
+   "name": "Pendientes corazón"
+  },
+  {
+   "id": "p4",
+   "name": "Pulsera fina"
+  },
+  {
+   "id": "p5",
+   "name": "Calcetines de limones"
+  },
+  {
+   "id": "p6",
+   "name": "Monedero de corcho"
+  }
+ ],
+ "theme": {}
+}

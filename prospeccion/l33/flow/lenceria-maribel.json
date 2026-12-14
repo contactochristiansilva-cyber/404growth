@@ -1,0 +1,43 @@
+{
+ "slug": "lenceria-maribel",
+ "msgs": [
+  {
+   "ids": [
+    "h",
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "refs": [
+    "lenceria-maribel-03.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional female fashion model (a woman). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «h» (formato 16:9, referencia lenceria-maribel-03.jpg, aplica la REGLA A): A stylish Spanish woman in her thirties wearing a cream and black leopard print fleece pyjama set and a matching robe, standing by a bright window from the reference, walking at a white street of the old town of Estepona, Málaga, Spain, with flower pots on the walls, golden hour. One single continuous photograph, never a split screen, diptych, panel or collage. The subject stands in the right third of the frame and the same scene continues to the left, softly out of focus and calm, with room for a headline. Wide editorial campaign image, cinematic natural light. IMAGEN 2 «p1» (formato 3:4, sin referencia, aplica la REGLA B): E-commerce product photo of a navy satin button-up pyjama set with white piping (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 3 «p2» (formato 3:4, sin referencia, aplica la REGLA B): E-commerce product photo of a soft pink fleece dressing gown with a belt (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 4 «p3» (formato 3:4, sin referencia, aplica la REGLA B): E-commerce product photo of a nude lace bra with matching briefs (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 5 «p4» (formato 3:4, sin referencia, aplica la REGLA B): E-commerce product photo of a red and white Christmas patterned cotton pyjama set (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail."
+  },
+  {
+   "ids": [
+    "p5",
+    "p6",
+    "l1",
+    "l2",
+    "b"
+   ],
+   "refs": [
+    "lenceria-maribel-16.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional female fashion model (a woman). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA C: Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «p5» (formato 3:4, sin referencia, aplica la REGLA A): E-commerce product photo of a navy and white striped one-piece swimsuit (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 2 «p6» (formato 3:4, referencia lenceria-maribel-16.jpg, aplica la REGLA A): E-commerce product photo of a cream padded vest (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 3 «l1» (formato 3:4, sin referencia, aplica la REGLA B): Lifestyle fashion photo: a model wearing a woman in a grey knitted loungewear set with a cup of coffee on a cosy sofa at home, soft morning light from the reference, candid and relaxed in a sunny street of Estepona, Spain, natural light, framed from the knees up, editorial, shallow depth of field. IMAGEN 4 «l2» (formato 3:4, sin referencia, aplica la REGLA B): Lifestyle fashion photo: a model wearing folded pyjamas in soft colours in white shelves of a lingerie shop, close up from the reference, candid and relaxed in a sunny street of Estepona, Spain, natural light, framed from the knees up, editorial, shallow depth of field. IMAGEN 5 «b» (formato 16:9, sin referencia, aplica la REGLA C): Wide interior photo: the inside of a lingerie and swimwear shop with white shelves of boxes, rails of pyjamas and robes and a long wooden counter, no people, no text, inspired by the reference, photographed like a design magazine, beautiful natural light, inviting and tidy. One single continuous photograph, never a split screen or collage."
+  }
+ ],
+ "K": {
+  "h": "A stylish Spanish woman in her thirties wearing a cream and ",
+  "p1": "E-commerce product photo of a navy satin button-up pyjama se",
+  "p2": "E-commerce product photo of a soft pink fleece dressing gown",
+  "p3": "E-commerce product photo of a nude lace bra with matching br",
+  "p4": "E-commerce product photo of a red and white Christmas patter",
+  "p5": "E-commerce product photo of a navy and white striped one-pie",
+  "p6": "E-commerce product photo of a cream padded vest (flat lay) f",
+  "l1": "Lifestyle fashion photo: a model wearing a woman in a grey k",
+  "l2": "Lifestyle fashion photo: a model wearing folded pyjamas in s",
+  "b": "Wide interior photo: the inside of a lingerie and swimwear s"
+ }
+}

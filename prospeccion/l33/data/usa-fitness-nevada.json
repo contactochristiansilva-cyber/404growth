@@ -1,0 +1,53 @@
+{
+ "niche": "suplementos",
+ "name": "USA Fitness Nevada",
+ "ig": "usafitness_c.c.nevadashopping",
+ "f": 14994,
+ "city": "Armilla",
+ "cityfull": "Armilla (Granada)",
+ "address": "C.C. Nevada Shopping",
+ "logo": {
+  "text": "USA Fitness Nevada"
+ },
+ "cats": [
+  [
+   "Proteínas",
+   "p1"
+  ],
+  [
+   "Creatina",
+   "p2"
+  ],
+  [
+   "Salud",
+   "p3"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Proteína whey"
+  },
+  {
+   "id": "p2",
+   "name": "Creatina"
+  },
+  {
+   "id": "p3",
+   "name": "Omega 3"
+  },
+  {
+   "id": "p4",
+   "name": "Vitamina E"
+  },
+  {
+   "id": "p5",
+   "name": "Shaker"
+  },
+  {
+   "id": "p6",
+   "name": "Crema de arroz"
+  }
+ ],
+ "theme": {}
+}

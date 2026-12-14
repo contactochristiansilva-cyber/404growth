@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Mariquilla La Moderna",
+ "ig": "mariquillalamoderna",
+ "f": 7979,
+ "city": "Balerma",
+ "cityfull": "Balerma (Almería)",
+ "address": "",
+ "logo": {
+  "text": "Mariquilla La Moderna"
+ },
+ "cats": [
+  [
+   "Abrigos",
+   "p1"
+  ],
+  [
+   "Vestidos",
+   "p2"
+  ],
+  [
+   "Chaquetas",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Parka bordada"
+  },
+  {
+   "id": "p2",
+   "name": "Vestido de terciopelo"
+  },
+  {
+   "id": "p3",
+   "name": "Vestido de punto"
+  },
+  {
+   "id": "p4",
+   "name": "Chaqueta militar"
+  },
+  {
+   "id": "p5",
+   "name": "Chaqueta bordada"
+  },
+  {
+   "id": "p6",
+   "name": "Jersey lima"
+  }
+ ],
+ "theme": {}
+}

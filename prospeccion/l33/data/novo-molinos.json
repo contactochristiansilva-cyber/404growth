@@ -1,0 +1,53 @@
+{
+ "niche": "calzado",
+ "name": "Novo Molinos",
+ "ig": "novomolinos",
+ "f": 6104,
+ "city": "Zaragoza",
+ "cityfull": "Zaragoza",
+ "address": "",
+ "logo": {
+  "text": "Novo Molinos"
+ },
+ "cats": [
+  [
+   "Botines",
+   "p1"
+  ],
+  [
+   "Zapatos",
+   "p4"
+  ],
+  [
+   "Bolsos",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Botín de tachas"
+  },
+  {
+   "id": "p2",
+   "name": "Botín verde"
+  },
+  {
+   "id": "p3",
+   "name": "Botín naranja"
+  },
+  {
+   "id": "p4",
+   "name": "Zapato de cordones"
+  },
+  {
+   "id": "p5",
+   "name": "Zueco de borreguito"
+  },
+  {
+   "id": "p6",
+   "name": "Bolso de piel"
+  }
+ ],
+ "theme": {}
+}

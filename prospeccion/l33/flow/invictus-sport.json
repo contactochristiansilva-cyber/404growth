@@ -1,0 +1,39 @@
+{
+ "slug": "invictus-sport",
+ "msgs": [
+  {
+   "ids": [
+    "h",
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "refs": [],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «h» (formato 16:9, sin referencia, aplica la REGLA A): Sports nutrition campaign still life of a plain black tub of protein powder with a blank label, a black shaker and dumbbells from the reference, on a clean concrete plinth in a bright modern gym. The product stands in the right third of the frame and the scene continues to the left, softly out of focus and calm, with room for a headline. Crisp daylight, energetic and premium. One single continuous photograph, never a split screen or collage. IMAGEN 2 «p1» (formato 3:4, sin referencia, aplica la REGLA A): Sports nutrition e-commerce product photo of a plain black jar of omega 3 capsules with a blank label from the reference, centred on a seamless light grey (#ECEDE8) background with a soft shadow, the whole product visible and large in the frame, crisp label-free packaging detail. IMAGEN 3 «p2» (formato 3:4, sin referencia, aplica la REGLA A): Sports nutrition e-commerce product photo of a plain white tub of creatine with a blank label from the reference, centred on a seamless light grey (#ECEDE8) background with a soft shadow, the whole product visible and large in the frame, crisp label-free packaging detail. IMAGEN 4 «p3» (formato 3:4, sin referencia, aplica la REGLA A): Sports nutrition e-commerce product photo of a plain bag of cream of rice with a blank label next to a bowl of porridge with chocolate and strawberries from the reference, centred on a seamless light grey (#ECEDE8) background with a soft shadow, the whole product visible and large in the frame, crisp label-free packaging detail. IMAGEN 5 «p4» (formato 3:4, sin referencia, aplica la REGLA A): Sports nutrition e-commerce product photo of a plain silver tub of whey isolate with a blank label from the reference, centred on a seamless light grey (#ECEDE8) background with a soft shadow, the whole product visible and large in the frame, crisp label-free packaging detail."
+  },
+  {
+   "ids": [
+    "p5",
+    "p6",
+    "l1",
+    "l2",
+    "b"
+   ],
+   "refs": [],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional male fashion model (a man). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA C: Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «p5» (formato 3:4, sin referencia, aplica la REGLA A): Sports nutrition e-commerce product photo of a plain black and red shaker bottle from the reference, centred on a seamless light grey (#ECEDE8) background with a soft shadow, the whole product visible and large in the frame, crisp label-free packaging detail. IMAGEN 2 «p6» (formato 3:4, sin referencia, aplica la REGLA A): Sports nutrition e-commerce product photo of a plain black bottle of magnesium tablets with a blank label next to a towel from the reference, centred on a seamless light grey (#ECEDE8) background with a soft shadow, the whole product visible and large in the frame, crisp label-free packaging detail. IMAGEN 3 «l1» (formato 3:4, sin referencia, aplica la REGLA B): Lifestyle photo: a man lifting a barbell in a gym with red lights, side view, like in the reference, soft natural light, editorial, warm and inviting, shallow depth of field. IMAGEN 4 «l2» (formato 3:4, sin referencia, aplica la REGLA A): Lifestyle photo: a healthy meal of grilled chicken, rice and vegetables on a dark table, close up, like in the reference, soft natural light, editorial, warm and inviting, shallow depth of field. IMAGEN 5 «b» (formato 16:9, sin referencia, aplica la REGLA C): Wide interior photo: the inside of a sports nutrition shop with white shelves full of supplement tubs, a counter and a red wall, no people, no text, no brands, inspired by the reference, photographed like a design magazine, beautiful natural light, inviting and tidy. One single continuous photograph, never a split screen or collage."
+  }
+ ],
+ "K": {
+  "h": "Sports nutrition campaign still life of a plain black tub of",
+  "p1": "Sports nutrition e-commerce product photo of a plain black j",
+  "p2": "Sports nutrition e-commerce product photo of a plain white t",
+  "p3": "Sports nutrition e-commerce product photo of a plain bag of ",
+  "p4": "Sports nutrition e-commerce product photo of a plain silver ",
+  "p5": "Sports nutrition e-commerce product photo of a plain black a",
+  "p6": "Sports nutrition e-commerce product photo of a plain black b",
+  "l1": "Lifestyle photo: a man lifting a barbell in a gym with red l",
+  "l2": "Lifestyle photo: a healthy meal of grilled chicken, rice and",
+  "b": "Wide interior photo: the inside of a sports nutrition shop w"
+ }
+}

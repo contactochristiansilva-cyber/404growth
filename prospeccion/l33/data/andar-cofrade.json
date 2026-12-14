@@ -1,0 +1,53 @@
+{
+ "niche": "regalo",
+ "name": "Andar Cofrade",
+ "ig": "andarcofrade.shop",
+ "f": 10583,
+ "city": "Sanlúcar de Barrameda",
+ "cityfull": "Sanlúcar de Barrameda (Cádiz)",
+ "address": "",
+ "logo": {
+  "text": "Andar Cofrade"
+ },
+ "cats": [
+  [
+   "Mantas",
+   "p1"
+  ],
+  [
+   "Miniaturas",
+   "p2"
+  ],
+  [
+   "Regalos",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Manta cofrade"
+  },
+  {
+   "id": "p2",
+   "name": "Paso en miniatura"
+  },
+  {
+   "id": "p3",
+   "name": "Sudadera cofrade"
+  },
+  {
+   "id": "p4",
+   "name": "Incienso"
+  },
+  {
+   "id": "p5",
+   "name": "Cojín bordado"
+  },
+  {
+   "id": "p6",
+   "name": "Busto de escayola"
+  }
+ ],
+ "theme": {}
+}

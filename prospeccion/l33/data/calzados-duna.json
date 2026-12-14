@@ -1,0 +1,53 @@
+{
+ "niche": "calzado",
+ "name": "Calzados Duna",
+ "ig": "calzadosduna",
+ "f": 7731,
+ "city": "Tolosa",
+ "cityfull": "Tolosa (Guipúzcoa)",
+ "address": "C/ Erniobea 6 (Villabona)",
+ "logo": {
+  "text": "Calzados Duna"
+ },
+ "cats": [
+  [
+   "Botines",
+   "p1"
+  ],
+  [
+   "Botas",
+   "p4"
+  ],
+  [
+   "Bolsos",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Botín de ante"
+  },
+  {
+   "id": "p2",
+   "name": "Botín de borreguito"
+  },
+  {
+   "id": "p3",
+   "name": "Botín de cordones"
+  },
+  {
+   "id": "p4",
+   "name": "Bota cowboy"
+  },
+  {
+   "id": "p5",
+   "name": "Zueco leopardo"
+  },
+  {
+   "id": "p6",
+   "name": "Bolso de piel"
+  }
+ ],
+ "theme": {}
+}

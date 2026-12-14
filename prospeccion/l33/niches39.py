@@ -187,3 +187,33 @@ SCENE = {
     'toys': 'a light wooden play table in a bright room with soft daylight',
     'deporte': 'a rustic wooden bench in the tack room of an Andalusian horse stable with warm light',
 }
+
+# lote 53 (14/12/2026): «sport» = tienda de deportes (running, trail, fútbol, moda deportiva). «deporte» sigue siendo equitación (lote 39).
+NICHE['sport'] = dict(NICHE['deporte'], bg='#F1F2EF', ink='#14171A', mute='#5F6670', acc='#1F4E79', line='rgba(20,23,26,.12)',
+    eyebrow='Deporte', h1='Todo para entrenar,<br>a un clic.', marquee=_MQ('Te asesoramos con la talla'),
+    ban_e='Para entrenar', ban_h='Sal a correr<br>con lo mejor.', ad_h=['Tu próximo entreno,<br>en casa.', 'De {city}<br>a toda España.', 'Lo que viste,<br>ya online.'])
+FLOW_TODAY['sport'] = FLOW_TODAY['deporte']
+NA['sport'] = dict(NA['deporte'], look_e='Para entrenar')
+REV['sport'] = [(n, c, k, t.replace('mirar monturas', 'probarme las zapatillas')) for n, c, k, t in REV['deporte']]
+NV['sport'] = dict(NV['deporte'], shop_of='tienda de deportes',
+    tienda_p='Diseñada a partir de las mejores tiendas de deporte online: cada producto con su ficha, tallas a la vista, pago en un toque y vuestro consejo siempre a mano.')
+CITY_BG['sport'] = '#ECEEEC'
+SCENE['sport'] = 'a light wooden bench in a bright modern sports shop with soft daylight'
+
+# lote 53: «regalo» = tienda de regalos y decoración (La Inquieta, Gijón).
+NICHE['regalo'] = dict(NICHE['toys'], bg='#F6F1EA', ink='#1A1512', mute='#6F655B', acc='#B5452B',
+    eyebrow='Regalos y decoración', h1='Regalos con gracia,<br>a un clic.', sub='Lo que tenemos en nuestra tienda de {city}, ahora con envío a casa.',
+    marquee=_MQ('Envolvemos para regalo'), opts_l='Modelo', opts=['Único'], a3='Completa<br>el regalo.',
+    ad_h=['El regalo perfecto,<br>en casa.', 'De {city}<br>a toda España.', 'Lo que viste,<br>ya online.'])
+FLOW_TODAY['regalo'] = [('Ve el producto', 'en Instagram'), ('Escribe por DM', 'o WhatsApp'), ('Pregunta precio y stock', 'y espera respuesta'), ('Bizum o transferencia', 'a mano'), ('Envío', 'coordinado a mano')]
+NA['regalo'] = dict(NA['toys'], cat_h='¿Para quién es el regalo?', look_e='Para regalar', look_h='Un regalo completo, en un solo pedido')
+REV['regalo'] = [('Lucía', 'Oviedo', 0, 'Lo pedí el domingo y llegó envuelto para regalo. Un acierto.'), ('Laura', 'Madrid', 1, 'Por fin puedo comprar sin escribir por privado.'),
+                 ('Sergio', 'Valencia', 2, 'Me aconsejaron por WhatsApp qué regalar y acertaron.'), ('Carmen', '*', 3, 'Lo recogí en la tienda y me llevé dos cosas más.'),
+                 ('Dani', 'Málaga', 4, 'Pagué con Bizum en un minuto. Repetiré seguro.'), ('Marta', 'Bilbao', 5, 'Llegó perfecto y muy bien embalado.')]
+NV['regalo'] = dict(NV['toys'], shop_of='tienda de regalos',
+    tienda_p='Diseñada a partir de las mejores tiendas de regalos online: cada producto con su ficha, envoltorio de regalo, pago en un toque y vuestro consejo siempre a mano.',
+    complete='Completa el regalo', pdp_points=[('Fotos que venden', 'Cada pieza, como en la tienda.'), ('Precio y stock', 'En la ficha, sin preguntar por DM.'),
+                             ('Completa el regalo', 'Más productos por pedido, más ticket medio.'), ('Asesoramiento', 'La duda se resuelve por WhatsApp sin salir de la ficha.')],
+    flow_new=[('Ve el producto', 'Instagram o anuncio'), ('Mira la ficha', 'Precio y stock'), ('Paga', 'Tarjeta, Bizum, Apple Pay')])
+CITY_BG['regalo'] = '#F2ECE4'
+SCENE['regalo'] = 'a light wooden table in a bright colourful gift shop with soft daylight'

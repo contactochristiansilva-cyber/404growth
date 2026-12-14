@@ -1,0 +1,53 @@
+{
+ "niche": "suplementos",
+ "name": "Nutrición Activa Mallorca",
+ "ig": "nutricionactivamallorca",
+ "f": 3391,
+ "city": "Palma",
+ "cityfull": "Palma (Baleares)",
+ "address": "C/ Velázquez 7",
+ "logo": {
+  "text": "Nutrición Activa Mallorca"
+ },
+ "cats": [
+  [
+   "Colágeno",
+   "p1"
+  ],
+  [
+   "Proteínas",
+   "p2"
+  ],
+  [
+   "Plantas",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Colágeno"
+  },
+  {
+   "id": "p2",
+   "name": "Proteína vegana"
+  },
+  {
+   "id": "p3",
+   "name": "Magnesio"
+  },
+  {
+   "id": "p4",
+   "name": "Extracto de plantas"
+  },
+  {
+   "id": "p5",
+   "name": "Creatina en gominolas"
+  },
+  {
+   "id": "p6",
+   "name": "Galletas saludables"
+  }
+ ],
+ "theme": {}
+}

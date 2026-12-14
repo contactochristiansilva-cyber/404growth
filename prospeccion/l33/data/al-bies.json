@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Al Biés by Patricia Montero",
+ "ig": "albiesbypatriciamtero",
+ "f": 26700,
+ "city": "Puente Genil",
+ "cityfull": "Puente Genil (Córdoba)",
+ "address": "Av. Manuel Reina 26",
+ "logo": {
+  "text": "Al Biés by Patricia Montero"
+ },
+ "cats": [
+  [
+   "Camisas",
+   "p1"
+  ],
+  [
+   "Vestidos",
+   "p3"
+  ],
+  [
+   "Complementos",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Camisa de cuadros"
+  },
+  {
+   "id": "p2",
+   "name": "Chaqueta ribeteada"
+  },
+  {
+   "id": "p3",
+   "name": "Vestido largo"
+  },
+  {
+   "id": "p4",
+   "name": "Camisa oversize"
+  },
+  {
+   "id": "p5",
+   "name": "Fajines de colores"
+  },
+  {
+   "id": "p6",
+   "name": "Vestido estampado"
+  }
+ ],
+ "theme": {}
+}

@@ -1,0 +1,53 @@
+{
+ "niche": "joya",
+ "name": "Maldita Rita",
+ "ig": "maldita_rita",
+ "f": 5148,
+ "city": "Almería",
+ "cityfull": "Almería",
+ "address": "Circunvalación Ulpiano Díaz 1",
+ "logo": {
+  "text": "Maldita Rita"
+ },
+ "cats": [
+  [
+   "Collares",
+   "p1"
+  ],
+  [
+   "Pulseras",
+   "p2"
+  ],
+  [
+   "Pendientes",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Collar corazón"
+  },
+  {
+   "id": "p2",
+   "name": "Pulsera de charms"
+  },
+  {
+   "id": "p3",
+   "name": "Collar de flecos"
+  },
+  {
+   "id": "p4",
+   "name": "Collar Grafiti"
+  },
+  {
+   "id": "p5",
+   "name": "Pendientes corazón"
+  },
+  {
+   "id": "p6",
+   "name": "Pulsera de eslabones"
+  }
+ ],
+ "theme": {}
+}

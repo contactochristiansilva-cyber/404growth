@@ -1,0 +1,39 @@
+{
+ "slug": "ortu-kirolak",
+ "msgs": [
+  {
+   "ids": [
+    "h",
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "refs": [],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional male fashion model (a man). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «h» (formato 16:9, sin referencia, aplica la REGLA A): A stylish Spanish man in his thirties wearing a man trail running on a mountain path in the green hills of the Basque Country with plain grey trail running shoes, no logo from the reference, walking at a street of Amurrio, Álava, Spain, with green mountains in the background, golden hour. One single continuous photograph, never a split screen, diptych, panel or collage. The subject stands in the right third of the frame and the same scene continues to the left, softly out of focus and calm, with room for a headline. Wide editorial campaign image, cinematic natural light. IMAGEN 2 «p1» (formato 3:4, sin referencia, aplica la REGLA B): Footwear e-commerce photo of a plain sand and orange trail running shoe with an aggressive sole, no logo, no text from the reference, a pair shown at a three-quarter angle, centred and large in the frame on a seamless light (#ECEEEC) background with a soft floor shadow, crisp leather, suede and sole detail. IMAGEN 3 «p2» (formato 3:4, sin referencia, aplica la REGLA B): Footwear e-commerce photo of a plain dark grey waterproof trail shoe with a thick sole, no logo, no text from the reference, a pair shown at a three-quarter angle, centred and large in the frame on a seamless light (#ECEEEC) background with a soft floor shadow, crisp leather, suede and sole detail. IMAGEN 4 «p3» (formato 3:4, sin referencia, aplica la REGLA B): Footwear e-commerce photo of a plain blue and orange trail running shoe, no logo, no text from the reference, a pair shown at a three-quarter angle, centred and large in the frame on a seamless light (#ECEEEC) background with a soft floor shadow, crisp leather, suede and sole detail. IMAGEN 5 «p4» (formato 3:4, sin referencia, aplica la REGLA B): E-commerce product photo of a black running vest with soft water flasks (flat lay), no logo from the reference, centred and large in the frame on a seamless light (#ECEEEC) background with a soft shadow, crisp detail."
+  },
+  {
+   "ids": [
+    "p5",
+    "p6",
+    "l1",
+    "l2",
+    "b"
+   ],
+   "refs": [],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional male fashion model (a man). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA C: Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «p5» (formato 3:4, sin referencia, aplica la REGLA A): E-commerce product photo of a plain black rechargeable headlamp from the reference, centred and large in the frame on a seamless light (#ECEEEC) background with a soft shadow, crisp detail. IMAGEN 2 «p6» (formato 3:4, sin referencia, aplica la REGLA A): E-commerce product photo of a plain red lightweight running windbreaker jacket (flat lay), no logo from the reference, centred and large in the frame on a seamless light (#ECEEEC) background with a soft shadow, crisp detail. IMAGEN 3 «l1» (formato 3:4, sin referencia, aplica la REGLA A): Lifestyle photo: trail runners crossing a finish line on a green carpet in a mountain village, seen from behind, like in the reference, soft natural light, editorial, warm and inviting, shallow depth of field. IMAGEN 4 «l2» (formato 3:4, sin referencia, aplica la REGLA B): Lifestyle photo: a hand holding a plain grey and white trail running shoe in a mountain shop, close up, no logo, like in the reference, soft natural light, editorial, warm and inviting, shallow depth of field. IMAGEN 5 «b» (formato 16:9, sin referencia, aplica la REGLA C): Wide interior photo: the inside of a trail running and mountain shop with walls full of trail shoes, running vests, headlamps and colourful technical jackets, no people, no text, no logos, inspired by the reference, photographed like a design magazine, beautiful natural light, inviting and tidy. One single continuous photograph, never a split screen or collage."
+  }
+ ],
+ "K": {
+  "h": "A stylish Spanish man in his thirties wearing a man trail ru",
+  "p1": "Footwear e-commerce photo of a plain sand and orange trail r",
+  "p2": "Footwear e-commerce photo of a plain dark grey waterproof tr",
+  "p3": "Footwear e-commerce photo of a plain blue and orange trail r",
+  "p4": "E-commerce product photo of a black running vest with soft w",
+  "p5": "E-commerce product photo of a plain black rechargeable headl",
+  "p6": "E-commerce product photo of a plain red lightweight running ",
+  "l1": "Lifestyle photo: trail runners crossing a finish line on a g",
+  "l2": "Lifestyle photo: a hand holding a plain grey and white trail",
+  "b": "Wide interior photo: the inside of a trail running and mount"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Moda y Zapatos Juani",
+ "ig": "moda_zapatos_juani",
+ "f": 5010,
+ "city": "Roquetas de Mar",
+ "cityfull": "Roquetas de Mar (Almería)",
+ "address": "C/ Aguamarina 4 (La Rocalla)",
+ "logo": {
+  "text": "Moda y Zapatos Juani"
+ },
+ "cats": [
+  [
+   "Vestidos",
+   "p1"
+  ],
+  [
+   "Blusas",
+   "p2"
+  ],
+  [
+   "Zapatos",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Vestido estampado"
+  },
+  {
+   "id": "p2",
+   "name": "Blusa de cuadros"
+  },
+  {
+   "id": "p3",
+   "name": "Jersey de rayas"
+  },
+  {
+   "id": "p4",
+   "name": "Botín de ante"
+  },
+  {
+   "id": "p5",
+   "name": "Vestido geométrico"
+  },
+  {
+   "id": "p6",
+   "name": "Chaqueta de pelo"
+  }
+ ],
+ "theme": {}
+}

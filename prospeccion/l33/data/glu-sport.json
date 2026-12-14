@@ -1,0 +1,53 @@
+{
+ "niche": "sport",
+ "name": "Glu Sport",
+ "ig": "glusport",
+ "f": 5297,
+ "city": "Maliaño",
+ "cityfull": "Maliaño (Cantabria)",
+ "address": "C/ Eulogio Fernández Barros 17 (Maliaño) y Av. Luis de la Concha 34 (Renedo)",
+ "logo": {
+  "text": "Glu Sport"
+ },
+ "cats": [
+  [
+   "Zapatillas",
+   "p1"
+  ],
+  [
+   "Ropa",
+   "p4"
+  ],
+  [
+   "Complementos",
+   "p6"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Zapatilla gris"
+  },
+  {
+   "id": "p2",
+   "name": "Zueco de ante"
+  },
+  {
+   "id": "p3",
+   "name": "Zapatilla retro"
+  },
+  {
+   "id": "p4",
+   "name": "Chaqueta acolchada"
+  },
+  {
+   "id": "p5",
+   "name": "Polo negro"
+  },
+  {
+   "id": "p6",
+   "name": "Gorras"
+  }
+ ],
+ "theme": {}
+}

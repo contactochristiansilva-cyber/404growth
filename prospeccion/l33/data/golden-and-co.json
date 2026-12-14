@@ -1,0 +1,53 @@
+{
+ "niche": "joya",
+ "name": "Golden & Co.",
+ "ig": "golden_and_company",
+ "f": 13479,
+ "city": "Madrid",
+ "cityfull": "Madrid",
+ "address": "C/ López de Hoyos 295",
+ "logo": {
+  "text": "Golden & Co."
+ },
+ "cats": [
+  [
+   "Diademas",
+   "p1"
+  ],
+  [
+   "Bolsos",
+   "p4"
+  ],
+  [
+   "Collares",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Diadema leopardo"
+  },
+  {
+   "id": "p2",
+   "name": "Coleteros"
+  },
+  {
+   "id": "p3",
+   "name": "Cuellos de pelo"
+  },
+  {
+   "id": "p4",
+   "name": "Bolso de flecos"
+  },
+  {
+   "id": "p5",
+   "name": "Collar de acero"
+  },
+  {
+   "id": "p6",
+   "name": "Bolso estampado"
+  }
+ ],
+ "theme": {}
+}

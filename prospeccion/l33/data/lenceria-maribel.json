@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "Lencería Maribel y Ana Belén",
+ "ig": "lenceriamaribel_ana_belen",
+ "f": 12854,
+ "city": "Estepona",
+ "cityfull": "Estepona (Málaga)",
+ "address": "C/ Terraza 26",
+ "logo": {
+  "text": "Lencería Maribel y Ana Belén"
+ },
+ "cats": [
+  [
+   "Pijamas",
+   "p1"
+  ],
+  [
+   "Lencería",
+   "p3"
+  ],
+  [
+   "Baño",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Pijama de raso"
+  },
+  {
+   "id": "p2",
+   "name": "Bata polar"
+  },
+  {
+   "id": "p3",
+   "name": "Conjunto de encaje"
+  },
+  {
+   "id": "p4",
+   "name": "Pijama navideño"
+  },
+  {
+   "id": "p5",
+   "name": "Bañador de rayas"
+  },
+  {
+   "id": "p6",
+   "name": "Chaleco acolchado"
+  }
+ ],
+ "theme": {}
+}

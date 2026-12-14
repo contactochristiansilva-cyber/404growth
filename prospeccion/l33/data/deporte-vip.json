@@ -1,0 +1,53 @@
+{
+ "niche": "sport",
+ "name": "Deporte VIP",
+ "ig": "deportevip",
+ "f": 8696,
+ "city": "Alcázar de San Juan",
+ "cityfull": "Alcázar de San Juan (Ciudad Real)",
+ "address": "dos tiendas (Alcázar de San Juan y Tomelloso)",
+ "logo": {
+  "text": "Deporte VIP"
+ },
+ "cats": [
+  [
+   "Running",
+   "p1"
+  ],
+  [
+   "Fútbol",
+   "p2"
+  ],
+  [
+   "Ropa",
+   "p4"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Zapatilla de running"
+  },
+  {
+   "id": "p2",
+   "name": "Bota de fútbol"
+  },
+  {
+   "id": "p3",
+   "name": "Zapatilla de trail"
+  },
+  {
+   "id": "p4",
+   "name": "Chándal"
+  },
+  {
+   "id": "p5",
+   "name": "Chaqueta impermeable"
+  },
+  {
+   "id": "p6",
+   "name": "Zapatilla flúor"
+  }
+ ],
+ "theme": {}
+}

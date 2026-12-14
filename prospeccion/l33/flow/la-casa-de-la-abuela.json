@@ -1,0 +1,50 @@
+{
+ "slug": "la-casa-de-la-abuela",
+ "msgs": [
+  {
+   "ids": [
+    "h",
+    "p1",
+    "p2",
+    "p3",
+    "p4"
+   ],
+   "refs": [
+    "la-casa-de-la-abuela-16.jpg",
+    "la-casa-de-la-abuela-01.jpg",
+    "la-casa-de-la-abuela-03.jpg",
+    "la-casa-de-la-abuela-07.jpg",
+    "la-casa-de-la-abuela-18.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Use the EXACT garment(s) and accessories from the reference image: identical cut, length, fabric, colour, print, buttons, trims and details. Do not redesign, recolour or add garments. Show the clothes on a professional female fashion model (a woman). If the reference is a mirror selfie, the new photo has no phone, no mirror and no selfie pose. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «h» (formato 16:9, referencia la-casa-de-la-abuela-16.jpg, aplica la REGLA A): A stylish Spanish woman in her thirties wearing a short dark brown faux fur jacket with brown corduroy trousers and a brown leather bag from the reference, walking at a quiet street of Puente Tocinos, Murcia, Spain, with low houses and orange trees, golden hour. One single continuous photograph, never a split screen, diptych, panel or collage. The subject stands in the right third of the frame and the same scene continues to the left, softly out of focus and calm, with room for a headline. Wide editorial campaign image, cinematic natural light. IMAGEN 2 «p1» (formato 3:4, referencia la-casa-de-la-abuela-01.jpg, aplica la REGLA B): E-commerce product photo of a leopard print knitted jumper (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 3 «p2» (formato 3:4, referencia la-casa-de-la-abuela-03.jpg, aplica la REGLA B): E-commerce product photo of a navy and cream striped knitted polo jumper (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 4 «p3» (formato 3:4, referencia la-casa-de-la-abuela-07.jpg, aplica la REGLA B): E-commerce product photo of a grey knitted jumper with big burgundy polka dots (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 5 «p4» (formato 3:4, referencia la-casa-de-la-abuela-18.jpg, aplica la REGLA A): E-commerce product photo for a fashion boutique: a model wearing knitted ponchos in navy, burgundy, cream and brown on hangers from the reference, standing naturally, framed from just above the lips (face cropped at the mouth) down to the shoes so the whole outfit is visible, centred, on a seamless warm light (#ECE7E0) studio background with a soft natural floor shadow, soft diffused daylight from the left."
+  },
+  {
+   "ids": [
+    "p5",
+    "p6",
+    "l1",
+    "l2",
+    "b"
+   ],
+   "refs": [
+    "la-casa-de-la-abuela-15.jpg",
+    "la-casa-de-la-abuela-22.jpg",
+    "la-casa-de-la-abuela-19.jpg",
+    "la-casa-de-la-abuela-08.jpg"
+   ],
+   "text": "Genera 5 imágenes separadas con Nano Banana 2.1, cada una en su formato y con su referencia (las referencias están adjuntas). Usa los textos tal cual, sin reescribirlos ni añadir nada. REGLA A: Reproduce the EXACT product from the reference image: identical shape, proportions, materials, colours, stones and details; do not redesign it. Leave out any hands, price tags, stickers, shop text and the original background. Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. REGLA B: Photorealistic, high-end commercial photography, natural skin texture, crisp material detail, no text, no letters, no watermark, no logos, no brand names, no frames, no collage, no words or labels anywhere in the image. IMAGEN 1 «p5» (formato 3:4, referencia la-casa-de-la-abuela-15.jpg, aplica la REGLA A): E-commerce product photo of a quilted jacket with a red flower print (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 2 «p6» (formato 3:4, referencia la-casa-de-la-abuela-22.jpg, aplica la REGLA A): E-commerce product photo of a navy puffer jacket with white polka dots (flat lay) from the reference, centred and large in the frame on a seamless light (#ECE7E0) background with a soft shadow, crisp detail. IMAGEN 3 «l1» (formato 3:4, referencia la-casa-de-la-abuela-19.jpg, aplica la REGLA A): Lifestyle photo: a brown checked wide trousers and a brown suede jacket on a gold rail with a brown bag, like in the reference, soft natural light, editorial, warm and inviting, shallow depth of field. IMAGEN 4 «l2» (formato 3:4, referencia la-casa-de-la-abuela-08.jpg, aplica la REGLA A): Lifestyle photo: a burgundy faux fur collar, a tartan scarf and a beige handbag on a wooden table, close up, like in the reference, soft natural light, editorial, warm and inviting, shallow depth of field. IMAGEN 5 «b» (formato 16:9, sin referencia, aplica la REGLA B): Wide interior photo: the inside of a cosy neighbourhood boutique with a gold clothes rail, a woven palm fan decoration, plants and shelves of jumpers and handbags, no people, no text, inspired by the reference, photographed like a design magazine, beautiful natural light, inviting and tidy. One single continuous photograph, never a split screen or collage."
+  }
+ ],
+ "K": {
+  "h": "A stylish Spanish woman in her thirties wearing a short dark",
+  "p1": "E-commerce product photo of a leopard print knitted jumper (",
+  "p2": "E-commerce product photo of a navy and cream striped knitted",
+  "p3": "E-commerce product photo of a grey knitted jumper with big b",
+  "p4": "E-commerce product photo for a fashion boutique: a model wea",
+  "p5": "E-commerce product photo of a quilted jacket with a red flow",
+  "p6": "E-commerce product photo of a navy puffer jacket with white ",
+  "l1": "Lifestyle photo: a brown checked wide trousers and a brown s",
+  "l2": "Lifestyle photo: a burgundy faux fur collar, a tartan scarf ",
+  "b": "Wide interior photo: the inside of a cosy neighbourhood bout"
+ }
+}

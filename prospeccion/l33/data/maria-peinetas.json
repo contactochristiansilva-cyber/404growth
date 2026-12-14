@@ -1,0 +1,53 @@
+{
+ "niche": "moda",
+ "name": "María Peinetas",
+ "ig": "maria_peinetas",
+ "f": 8264,
+ "city": "Linares",
+ "cityfull": "Linares (Jaén)",
+ "address": "C/ Tetuán 53",
+ "logo": {
+  "text": "María Peinetas"
+ },
+ "cats": [
+  [
+   "Vestidos",
+   "p1"
+  ],
+  [
+   "Abrigos",
+   "p4"
+  ],
+  [
+   "Flamenca",
+   "p5"
+  ]
+ ],
+ "prods": [
+  {
+   "id": "p1",
+   "name": "Vestido de fiesta"
+  },
+  {
+   "id": "p2",
+   "name": "Vestido lentejuelas"
+  },
+  {
+   "id": "p3",
+   "name": "Vestido Ainara"
+  },
+  {
+   "id": "p4",
+   "name": "Capa"
+  },
+  {
+   "id": "p5",
+   "name": "Traje de flamenca"
+  },
+  {
+   "id": "p6",
+   "name": "Abrigo de rayas"
+  }
+ ],
+ "theme": {}
+}

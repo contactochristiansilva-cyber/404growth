@@ -23,11 +23,12 @@ SCENE = {
 }
 import niches39 as _n39   # lote 39
 SCENE.update(_n39.SCENE)
-HERB = {'herbolari-de-lina', 'herbolario-tienda-verde'}
+HERB = {'herbolari-de-lina', 'herbolario-tienda-verde', 'la-tienda-amarilla', 'nutricion-activa'}
 
 
 def herb(t):
     return (t.replace('Sports nutrition campaign still life', 'Natural health campaign still life')
+             .replace('in a bright modern gym with crisp daylight and a gentle blur behind', 'in a bright herbalist shop with wooden shelves and green plants')
              .replace('in a bright modern gym', 'in a bright herbalist shop with wooden shelves and green plants')
              .replace('Crisp daylight, energetic and premium', 'Soft daylight, calm and natural')
              .replace('Sports nutrition e-commerce product photo', 'Natural health e-commerce product photo'))
