@@ -51,6 +51,30 @@ export default function main(input) {
       const s = ml(v.title);
       return { id: v.inventoryItem.id, qty: s > 0 ? Math.floor(queda / s) : 0 };
     });
+    const pct = Math.round((queda * 100) / TOTAL);
+    const agotado = antes > 0 && queda === 0;
+    const bajo = antes >= AVISO && queda < AVISO;
+    const pedido = (input.order && input.order.name) || 'un pedido';
+    const nom = pr.title + ' (' + pr.productType + ')';
+    let asunto = '';
+    let texto = '';
+    if (agotado) {
+      asunto = 'Agotado: ' + nom + ' · 0 ml';
+      texto =
+        'Hola:\n\nEl ' + nom + ' se ha quedado sin stock: 0 ml de ' + TOTAL + '.\n\n' +
+        'Pedido ' + pedido + ': se han vendido ' + vendido + ' ml de este perfume (antes quedaban ' + antes + ' ml).\n\n' +
+        'En la tienda ya sale como agotado en todos los tamaños y no se puede comprar.\n\n' +
+        'Cuando lo repongáis, avisad a Christian para volver a ponerlo en ' + TOTAL + ' ml en la tienda.\n\n' +
+        'Intenso Fragancias · aviso automático de stock';
+    } else if (bajo) {
+      asunto = 'Queda poco: ' + nom + ' · ' + queda + ' ml';
+      texto =
+        'Hola:\n\nDel ' + nom + ' quedan ' + queda + ' ml de ' + TOTAL + ' (' + pct + ' %). Ya está por debajo del 30 %, así que toca reponerlo.\n\n' +
+        'Pedido ' + pedido + ': se han vendido ' + vendido + ' ml de este perfume (antes quedaban ' + antes + ' ml).\n\n' +
+        'En la tienda, los tamaños que ya no caben en lo que queda salen como agotados.\n\n' +
+        'Cuando lo repongáis, avisad a Christian para volver a ponerlo en ' + TOTAL + ' ml en la tienda.\n\n' +
+        'Intenso Fragancias · aviso automático de stock';
+    }
     updates.push({
       productId: pr.id,
       titulo: pr.title,
@@ -58,8 +82,11 @@ export default function main(input) {
       ml: queda,
       antes,
       vendido,
-      aviso: antes >= AVISO && queda < AVISO,
-      pct: Math.round((queda * 100) / TOTAL),
+      aviso: agotado || bajo,
+      agotado,
+      asunto,
+      texto,
+      pct,
       items,
     });
   }

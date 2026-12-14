@@ -1,5 +1,6 @@
 query {
   order {
+    name
     lineItems {
       quantity
       variantTitle

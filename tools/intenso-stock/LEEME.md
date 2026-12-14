@@ -9,7 +9,17 @@ Flujo «Stock en ml: descontar con cada pedido y avisar al 30 %» (Order created
 2. Run code: entrada `entrada_run_code.graphql`, código `run_code.js`, salida `salida_run_code.graphql`.
    Prueba local: `node test.mjs`.
 3. For each `runCode.updates` → inventorySetQuantities (absoluto, `available`) + metafieldsSet,
-   y si `aviso` (antes ≥ 150 y queda < 150) → Send internal email a holaintenso@gmail.com y contactochristiansilva@gmail.com.
+   y si `aviso` → Send internal email a holaintenso@gmail.com y contactochristiansilva@gmail.com
+   con asunto `{{ updatesForeachitem.asunto }}` y mensaje `{{ updatesForeachitem.texto }}` (los escribe el código).
+   Desde el 14/12/2026 `aviso` salta en dos casos: «Queda poco» (antes ≥ 150 y queda < 150) y
+   «Agotado» (antes > 0 y queda = 0). La entrada lleva también `order.name` para el texto.
+   Remitente: store+102602408263@shopifyemail.com (el correo de la tienda en Shopify).
+
+Flujo «Stock: resumen semanal de perfumes por debajo del 30 % (lunes 11:00)» (Hora programada, cada lunes
+a las 11:00 de Madrid, desde el 14/12/2026): Get product data con `metafields.custom.ml_stock:<150 AND status:active`
+(máx. 100, variable `mlEnStock` creada desde «Agregar variable») → Send internal email a las mismas dos direcciones,
+con la lista en Liquid (`{% for p in getProductData %}… {% else %}Ninguno…{% endfor %}`). Sale aunque no haya ninguno,
+así también sirve para comprobar que los avisos llegan. En Flow `getProductData.size` no es válido.
 
 Cuenta: tamaño normal = ml × cantidad; decant 5 ml (`Perfume: Nº X`, variante = línea) = 5 ml;
 packs Dúo/Trío (`Perfume 1..3`, variante = tamaño) = tamaño por perfume. Los decants de regalo (3 ml) no cuentan.
