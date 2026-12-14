@@ -87,8 +87,32 @@ ELLA = [("1124", "Nº 1124", "Esenciales", "Para ella", "Cereza, jazmín y café
         ("1128", "Nº 1128", "Esenciales", "Para ella", "Naranja sanguina, nardo y sándalo", "Desde 6,95 €", "intenso-notas-1128.jpg"),
         ("1130", "Nº 1130", "Esenciales", "Para ella", "Naranja amarga, jazmín y benjuí", "Desde 6,95 €", "intenso-notas-1130.jpg")]
 
+# «Recuerda a» (de la lupa de la web, assets/intenso-eqn.json)
+RECUERDA = {"2038": ("I Will", "Armani"), "2036": ("Phantom in Red", "Paco Rabanne"), "2030": ("Boss Bottled Beyond", "Hugo Boss"),
+            "1124": ("Black Opium Over Red", "Yves Saint Laurent"), "1128": ("Vendetta Donna", "Valentino"),
+            "1130": ("La Favorite", "Jean Paul Gaultier"), "f338": ("Yum Boujee Marshmallow 81", "Kayali"),
+            "1126": ("My Devotion Intense", "Dolce &amp; Gabbana"), "8004": ("Vanilla 28", "Kayali"),
+            "590": ("Bianco Latte", "Giardini di Toscana"), "h162": ("1 Million Black", "Paco Rabanne")}
+WA_CAT = WA + "?text=" + "Hola%2C%20%C2%BFme%20envi%C3%A1is%20el%20cat%C3%A1logo%20completo%3F"
+
+
+def recuerda(hnd):
+    n, b = RECUERDA[hnd]
+    return (f'<div style="margin-top:8px;padding-top:8px;border-top:1px solid {LINE};font-size:12px;line-height:1.4;color:{INK};min-height:50px">'
+            f'<span style="color:{MUTED}">Recuerda a</span><br><b>{n}</b><br><span style="color:{MUTED}">{b}</span></div>')
+
+
+def wa_cat():
+    return (f'<table role="presentation" cellpadding="0" cellspacing="0" align="center" style="margin:0 auto"><tr>'
+            f'<td style="background:#25D366;border-radius:999px"><a href="{WA_CAT}" style="display:inline-block;padding:14px 26px;'
+            f'font-size:15px;font-weight:700;color:#FFFFFF;text-decoration:none;border-radius:999px">¿Quieres recibir el catálogo completo?</a></td></tr></table>')
+
 
 def cell3(hnd, num, line, who, notes, price, im):
+    return _cell3(hnd, num, line, who, notes, price, im).replace(f'{notes}</div>', f'{notes}</div>{recuerda(hnd)}', 1)
+
+
+def _cell3(hnd, num, line, who, notes, price, im):
     return prod_cell(hnd, num, line, who, notes, price, im, w=170).replace('<td width="50%" valign="top" style="padding:0 7px 24px">', '<td width="33%" valign="top" style="padding:0 5px 8px">').replace(f"{line} · {who}", line).replace(f'<div style="font-size:12px;line-height:1.45;color:{MUTED};margin-top:2px">', f'<div style="font-size:12px;line-height:1.45;color:{MUTED};margin-top:2px;min-height:35px">')
 
 
@@ -116,6 +140,7 @@ b1 = (hero_img("intenso-hero-hd.jpg", "Los frascos de Intenso", "Recién llegado
       + row(wa_btn(), pad="26px 40px 0")
       + bloque("Para ella", "Florales, frutales y con un fondo cálido.", ELLA, S + "/collections/mujer")
       + row(f'<div style="text-align:center">{btn("Ver todas las novedades", S + "/collections/novedades")}</div>', pad="22px 40px 0")
+      + row(wa_cat(), pad="6px 40px 0")
       + row(regalo_box("2 decants de 3 ml de regalo", "De nuestros más vendidos, en cada pedido."), pad="24px 40px 0")
       + buscador())
 
@@ -167,6 +192,7 @@ def top_row(i, hnd, num, line, who, notes, when, price, im):
             f'<div style="margin-top:8px;font-size:11px;font-weight:600;letter-spacing:.06em;color:{GOLD};text-transform:uppercase">{line} · {who}</div>'
             f'<div style="font-size:20px;font-weight:800;letter-spacing:-.02em;color:{INK}">{num}</div>'
             f'<div style="font-size:13px;line-height:1.45;color:{BODY};margin-top:4px">{notes}</div>'
+            f'<div style="font-size:13px;line-height:1.4;color:{INK};margin-top:6px"><span style="color:{MUTED}">Recuerda a</span> <b>{RECUERDA[hnd][0]}</b> <span style="color:{MUTED}">· {RECUERDA[hnd][1]}</span></div>'
             f'<div style="font-size:12px;color:{MUTED};margin-top:4px">{when} · <span style="white-space:nowrap">{price}</span></div>'
             f'<table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:14px"><tr><td style="background:{INK};border-radius:999px">'
             f'<a href="{u}" style="display:inline-block;padding:11px 20px;font-size:13px;font-weight:600;color:#FFFFFF;text-decoration:none">Ver perfume</a></td></tr></table>'
