@@ -26,13 +26,13 @@ def buscador():
 
 
 def lupa_mock():
-    """La barra de búsqueda de la web, dibujada (es un enlace)."""
-    return (f'<a href="{SEARCH}" style="text-decoration:none;display:block">'
-            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FFFFFF;border-radius:999px">'
-            f'<tr><td width="40" style="padding:6px 0 6px 18px;font-size:17px;color:{INK}">&#9906;</td>'
-            f'<td style="padding:6px 8px;font-size:14px;color:#8C8378;white-space:nowrap">Tu perfume favorito…</td>'
-            f'<td width="96" align="right" style="padding:6px 6px 6px 0"><span style="display:inline-block;background:{INK};color:#FFFFFF;font-size:13px;font-weight:700;padding:11px 18px;border-radius:999px">Buscar</span></td>'
-            f'</tr></table></a>')
+    """La barra de búsqueda de la web, dibujada (cada parte es un enlace; sin <a> alrededor de la tabla, que Shopify Email no acepta)."""
+    l = f'href="{SEARCH}" style="text-decoration:none;'
+    return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FFFFFF;border-radius:999px">'
+            f'<tr><td width="40" style="padding:6px 0 6px 18px;font-size:17px"><a {l}color:{INK}">&#9906;</a></td>'
+            f'<td style="padding:6px 8px;font-size:14px;white-space:nowrap"><a {l}color:#8C8378">Tu perfume favorito…</a></td>'
+            f'<td width="96" align="right" style="padding:6px 6px 6px 0"><a {l}display:inline-block;background:{INK};color:#FFFFFF;font-size:13px;font-weight:700;padding:11px 18px;border-radius:999px">Buscar</a></td>'
+            f'</tr></table>')
 
 
 def prod_cell(hnd, num, line, who, notes, price, im, w=250):
