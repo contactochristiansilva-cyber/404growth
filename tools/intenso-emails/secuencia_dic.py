@@ -92,6 +92,16 @@ def cell3(hnd, num, line, who, notes, price, im):
     return prod_cell(hnd, num, line, who, notes, price, im, w=170).replace('<td width="50%" valign="top" style="padding:0 7px 24px">', '<td width="33%" valign="top" style="padding:0 5px 8px">').replace(f"{line} · {who}", line).replace(f'<div style="font-size:12px;line-height:1.45;color:{MUTED};margin-top:2px">', f'<div style="font-size:12px;line-height:1.45;color:{MUTED};margin-top:2px;min-height:35px">')
 
 
+WA_EQ = WA + "?text=" + "Hola%2C%20%C2%BFme%20dec%C3%ADs%20la%20equivalencia%20de%20mi%20perfume%3F"
+
+
+def wa_btn():
+    """Botón de WhatsApp para pedir la equivalencia (entre «Para él» y «Para ella»)."""
+    return (f'<table role="presentation" cellpadding="0" cellspacing="0" align="center" style="margin:0 auto"><tr>'
+            f'<td style="background:#25D366;border-radius:999px"><a href="{WA_EQ}" style="display:inline-block;padding:14px 26px;'
+            f'font-size:15px;font-weight:700;color:#FFFFFF;text-decoration:none;border-radius:999px">Te decimos la equivalencia aquí</a></td></tr></table>')
+
+
 def bloque(t, sub, items, href):
     return (row(f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
                 f'<td valign="bottom">{h2(t)}<div style="margin-top:4px;font-size:13px;color:{MUTED}">{sub}</div></td>'
@@ -103,6 +113,7 @@ b1 = (hero_img("intenso-hero-hd.jpg", "Los frascos de Intenso", "Recién llegado
                "Ver las novedades", S + "/collections/novedades")
       + row(p("Seis números nuevos de Esenciales: tres para él y tres para ella. Desde 6,95 € el de 30 ml y 16,95 € el de 100 ml.", size=16, mt=0))
       + bloque("Para él", "Amaderados, especiados y con cuero.", EL, S + "/collections/hombre")
+      + row(wa_btn(), pad="26px 40px 0")
       + bloque("Para ella", "Florales, frutales y con un fondo cálido.", ELLA, S + "/collections/mujer")
       + row(f'<div style="text-align:center">{btn("Ver todas las novedades", S + "/collections/novedades")}</div>', pad="22px 40px 0")
       + row(regalo_box("2 decants de 3 ml de regalo", "De nuestros más vendidos, en cada pedido."), pad="24px 40px 0")
