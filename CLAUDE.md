@@ -846,6 +846,15 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
 - Todo en `prospeccion/scrapeo-10dic-c/` (`mkleads.py` → `leads.json`, `mkrows.py leads.json 2026-12-18 13 rows15.js`, `patch_s15.py`, prueba `t_s15.mjs 25` con 13 comprobaciones, `notas.md`). En el CRM como `SEED15` (`order` 8001–8025), **sin propuesta**.
 - Admin del Mac con la huella cefe0fcaf6894b84 (copia de antes en `anterior/worker-seed14-11dic-antes-seed15.js`, fuentes en `fuentes-seed15/`). Falta `subir.command`.
 
+## Lote 53 (14–15/12/2026): propuestas del SEED14 y el SEED15
+
+- 51 tiendas sin propuesta (16 al 22/12). Fuera 8 tras revisarlas (en el CRM sin `lotDay`, prioridad 20 y «AVISO (14/12/2026): fuera del lote 53…»): Sutil, Manuela León y Laka Moda venden online; Duli vende online y piel de visón; Complementos Nora no tiene tienda física; Catir no publica tienda; Ella Misma liquida; Dindia es mayorista. Quedan **43** (`l33/sel53.json` 16–17/12 y `sel53b.json` 18–22/12, de `mksel53.py`; textos en `specs53.py`).
+- Nichos nuevos en `niches39.py`: `sport` (deporte en general; `deporte` sigue siendo hípica) y `regalo` (tienda de regalos). Herbolarios y nutrición sin escena de gimnasio (`HERB` de `jobs37.py`).
+- Flow (cuenta personal, proyecto `b5e0fb94-…`): 479 trabajos en `flow/q53all.json` (3:4, luego 16:9 y 9:16; 473–478 son fotos rehechas). **«Actividad inusual» cada vez antes:** tras unas 140 seguidas el 14/12, después solo dejaba de 10 a 60 entre pausas de 25–50 min. `__gj2` no envía nada en cuanto sale el aviso en la página. Lotes de `browser_batch` de 7 trabajos como mucho (a 13–16 s): con 10 la herramienta pierde la conexión y el lote sigue corriendo en la página, y si se lanza otro se mezclan.
+- Rehechas: un pijama de familia con niños (nunca menores), una persona tapada de toallas y una cuadrícula de 4 modelos con ponchos; también la cazadora de Calzados Lola, el patio de Charlotte y la caja de Mulier.
+- **15/12: 19 publicadas** (las 11 del 16/12 y 8 del 17/12) con todo menos la foto vertical del móvil (`hm`): de momento `hm` es copia de `hd` en `out/` (el móvil recorta la apaisada). Cuando salgan las `hm`, volver a pasar `gen37a.py` → `gen33v.py` → `gen42.py` (borrando antes los `.webp` de `hm`). En el CRM con `slug`, `pageUrl` y la línea de la propuesta.
+- Miniaturas de WhatsApp con **Inter** (la extensión de Playwright del Mac no arrancaba): `wa_og45.py src` y la captura con el Playwright del contenedor (`--wa.jpg`), y `wa_og45.py meta`.
+
 ## Lote 39 (17/11/2026): 30 propuestas sin moda ni comida, fotos de Google Flow
 
 - Las 30 del scrapeo del 17/11 (arriba), con la tienda «Editorial» del lote 37 (`gen37a.py`) y la propuesta de siempre (`gen33v.py`). Publicadas en el Mac (`web117-404growth`, con sus `p/<slug>/index.html`), a falta de `subir-web.command` y `subir.command`.
