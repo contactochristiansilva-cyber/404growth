@@ -501,7 +501,7 @@ S['la-casa-de-la-abuela'] = dict(
     prods=[('01', 'a leopard print knitted jumper (flat lay)', 'Jersey leopardo'),
            ('03', 'a navy and cream striped knitted polo jumper (flat lay)', 'Jersey de rayas'),
            ('07', 'a grey knitted jumper with big burgundy polka dots (flat lay)', 'Jersey de lunares'),
-           ('18', 'knitted ponchos in navy, burgundy, cream and brown on hangers', 'Poncho de punto'),
+           ('18', 'a single navy knitted poncho (flat lay)', 'Poncho de punto'),
            ('15', 'a quilted jacket with a red flower print (flat lay)', 'Chaqueta floral'),
            ('22', 'a navy puffer jacket with white polka dots (flat lay)', 'Plumífero de lunares')],
     l1=('19', 'a brown checked wide trousers and a brown suede jacket on a gold rail with a brown bag'),
@@ -517,8 +517,8 @@ S['mi-lenceria'] = dict(
            (None, 'a navy and red tartan men pyjama set (flat lay)', 'Pijama de hombre'),
            (None, 'a pair of black sheer tights with a small flower pattern (flat lay)', 'Medias de flores'),
            (None, 'a nude seamless bra (flat lay)', 'Sujetador sin costuras'),
-           (None, 'a pile of soft folded towels in white and grey', 'Toallas')],
-    l1=(None, 'a family in matching red Christmas pyjamas sitting by a Christmas tree, seen from behind, no faces'),
+           (None, 'a stack of soft folded bath towels in white and grey (flat lay)', 'Toallas')],
+    l1=(None, 'a cosy cream knitted loungewear set with a long matching cardigan and white trainers'),
     l2=(None, 'folded pyjamas on a white table in a lingerie shop, close up'),
     cats=[('Batas', 'p1'), ('Pijamas', 'p2'), ('Hogar', 'p6')])
 
