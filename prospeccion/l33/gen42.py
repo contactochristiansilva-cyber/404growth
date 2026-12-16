@@ -8,6 +8,7 @@
 #   5. la garantía del vídeo: vendéis online el triple de lo que os cuesta la tienda o trabajamos gratis hasta conseguirlo.
 #   6. las ideas de anuncios y el plan de 15 días. Y ya: sin diagnóstico ni cierre.
 #   (25/11) Entre 2 y 3, «Los números»: los casos de Kiss of Life e Intenso (numeros42.py).
+#   (16/12) Justo después del vídeo, «El precio» (precio42.py): 1.440 € / 1.740 € / a consultar.
 #   Todo centrado y con los márgenes de la página.
 # La simulación de pedido y la comparación con su web de la primera versión están en el commit afa90b1.
 # Parte de la propuesta hecha con gen33v.py (out/p-<slug>.html):
@@ -15,6 +16,7 @@
 #                  [--poster-file poster.jpg (lo mete dentro, para verla sin publicar)] [--hls /v/hls.light.min.js]
 import os, re, json, html, base64, argparse
 import numeros42 as N42
+import precio42 as P42
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ap = argparse.ArgumentParser()
@@ -183,7 +185,7 @@ def build(slug):
     h = re.sub(r'<title>[^<]*</title>', f'<title>{E(name)} · vuestra tienda online</title>', h, count=1)
     h = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{E(name)}, vuestra tienda online ya puede cobrar">', h, count=1)
     h = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="No es una web: aquí eligen, pagan y os llega el pedido. Os la he preparado con vuestras {items}.">', h, count=1)
-    h = h.replace('</head>', CSS + N42.CSS + '</head>', 1)
+    h = h.replace('</head>', CSS + N42.CSS + P42.CSS + '</head>', 1)
 
     # menú
     h, k = re.subn(r'<div class="lk2">.*?</div>', '<div class="lk2"><a href="#tienda">Tienda</a><a href="#video">Vídeo</a><a href="#agenda">Agenda</a><a href="#garantia">Garantía</a></div>', h, count=1, flags=re.S); assert k == 1
@@ -202,7 +204,7 @@ def build(slug):
     a = h.index('<!--ag-->'); b = h.index('<!--/ag-->') + len('<!--/ag-->')
     ag = h[a:b]; h = h[:a] + VID.replace('{poster}', POSTER).replace('{numeros}', N42.HTML) + h[b:]
     ag, k = re.subn(r'<span class="ag-eb">[^<]*</span><h2>.*?</h2><p class="ag-sub">.*?</p>', '<span class="ag-eb">Videollamada · 30 minutos</span><h2>Elige día y hora.</h2>', ag, count=1, flags=re.S); assert k == 1, ag[:400]
-    h = h.replace('{agenda}', ag, 1)
+    h = h.replace('{agenda}', P42.HTML + ag, 1)  # «El precio» (16/12/2026), justo después del vídeo
 
     # fuera el diagnóstico y el cierre; la garantía, antes de los anuncios
     h = cut(h, '<section class="sec" id="diagnostico">', '</section>')
