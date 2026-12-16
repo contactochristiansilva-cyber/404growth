@@ -40,9 +40,37 @@ def sin_precio(h):
     return h
 
 
+TOP_CSS = ('<style id="z4t">section#tienda.z4top{padding-top:120px!important}'
+           'section#tienda.z4top .head{margin-bottom:36px}'
+           '@media (max-width:760px){section#tienda.z4top{padding-top:88px!important}'
+           'section#tienda.z4top .head{margin-bottom:22px}}</style>')
+
+
+def sin_portada(h):
+    # (16/12/2026, 18:13) Chris: «elimina la portada, quiero que se vea directamente la web completa la cual hay que
+    # scrollear para ir descubriéndola». Fuera <header class="hero" id="inicio"> (portátil y móvil con el recorrido);
+    # la página empieza en #tienda, con el chip de Christian en lugar de «01 La tienda».
+    i = h.find('<header class="hero" id="inicio">')
+    if i < 0:
+        return h
+    j = h.index('</header>', i) + len('</header>')
+    m = re.search(r'<div class="hi">.*?</div>', h[i:j], re.S)
+    chip = m.group(0) if m else ''
+    if h[j:j + 1] == '\n': j += 1
+    h = h[:i] + h[j:]
+    h, k = re.subn(r'<section class="sec shopsec" id="tienda"><div class="wrap"><div class="chap">.*?</div>',
+                   lambda _m: '<section class="sec shopsec z4top" id="tienda"><div class="wrap">' + chip, h, count=1, flags=re.S)
+    assert k == 1, 'tienda'
+    h = h.replace('</head>', TOP_CSS + '</head>', 1)
+    h = h.replace('PARTS=[["inicio", 0], ', 'PARTS=[')
+    assert 'id="inicio"' not in h
+    return h
+
+
 def apply(h):
     h = sin_numeros(h)
     h = sin_precio(h)
+    h = sin_portada(h)
     if SRC in h and 'id="garantia"' not in h:
         return h  # ya está
     h, k = OLD_HEAD.subn(NEW_HEAD, h, count=1); assert k == 1, 'cabecera del vídeo'
