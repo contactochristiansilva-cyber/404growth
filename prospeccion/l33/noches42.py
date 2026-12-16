@@ -28,8 +28,21 @@ def sin_numeros(h):
     return h
 
 
+def sin_precio(h):
+    # (16/12/2026, 13:10) Chris: «quita la sección precios de todas las propuestas» (#precio, precio42.py)
+    i = h.find('<div id="precio">')
+    if i >= 0:
+        j = h.index('<!--ag-->', i)
+        h = h[:i] + h[j:]
+    h = re.sub(r'<style id="z4p">.*?</style>', '', h, count=1, flags=re.S)
+    h = h.replace('<a href="#precio">Precio</a>', '')
+    assert 'id="precio"' not in h
+    return h
+
+
 def apply(h):
     h = sin_numeros(h)
+    h = sin_precio(h)
     if SRC in h and 'id="garantia"' not in h:
         return h  # ya está
     h, k = OLD_HEAD.subn(NEW_HEAD, h, count=1); assert k == 1, 'cabecera del vídeo'
@@ -44,7 +57,7 @@ def apply(h):
         j = h.index('</section>', i) + len('</section>')
         if h[j:j + 1] == '\n': j += 1
         h = h[:i] + h[j:]
-    h = h.replace('<a href="#garantia">Garantía</a>', '<a href="#precio">Precio</a>')
+    h = h.replace('<a href="#garantia">Garantía</a>', '')
     h = h.replace(', ["garantia", 7]', '')
     h = h.replace('<span class="num">04</span><span class="lb">Ideas de campaña</span>', '<span class="num">03</span><span class="lb">Ideas de campaña</span>')
     h = h.replace('<span class="num">05</span><span class="lb">Plan</span>', '<span class="num">04</span><span class="lb">Plan</span>')
