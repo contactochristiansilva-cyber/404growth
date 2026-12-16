@@ -9,6 +9,7 @@
 #   6. las ideas de anuncios y el plan de 15 días. Y ya: sin diagnóstico ni cierre.
 #   (25/11) Entre 2 y 3, «Los números»: los casos de Kiss of Life e Intenso (numeros42.py).
 #   (16/12) Justo después del vídeo, «El precio» (precio42.py): 1.440 € / 1.740 € / a consultar.
+#   (16/12) El vídeo pasa a ser «Lo que facturan nuestros clientes por las noches» y fuera la garantía (noches42.py).
 #   Todo centrado y con los márgenes de la página.
 # La simulación de pedido y la comparación con su web de la primera versión están en el commit afa90b1.
 # Parte de la propuesta hecha con gen33v.py (out/p-<slug>.html):
@@ -17,6 +18,7 @@
 import os, re, json, html, base64, argparse
 import numeros42 as N42
 import precio42 as P42
+import noches42 as N9
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ap = argparse.ArgumentParser()
@@ -220,6 +222,7 @@ def build(slug):
     # contador: partes de la página
     h = re.sub(r'PARTS=\[\[.*?\]\]', 'PARTS=[["tienda", 2], ["numeros", 3], ["video", 4], ["agenda", 5], ["ficha", 6], ["garantia", 7], ["captacion", 8], ["plan", 9]]', h, count=1)
     h = h.replace('</body>', VID_JS.replace('{src}', A.vsl).replace('{hls}', A.hls) + N42.JS + '</body>', 1)
+    h = N9.apply(h)  # (16/12) el vídeo de las noches y sin la garantía
 
     # el brillo de color detrás de los marcos del inicio: antes era su foto con filter:blur(48px), que el móvil
     # repintaba al bajar; ahora es la misma foto ya difuminada, pequeña y dentro de la página (unos KB)
