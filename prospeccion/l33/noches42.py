@@ -1,6 +1,7 @@
 # (16/12/2026) Chris: «elimina la sección garantías» y, en la sección del vídeo VSL, este vídeo:
 # «Lo que facturan nuestros clientes por las noches» (~/Contenidos/video blurreado.mov, 1:02, con el nombre de las
 # tiendas difuminado). Publicado en HLS en /v/noches/ como el de /v/propuesta/.
+# También fuera «Resultados reales en Shopify» (#numeros), el mismo día.
 # apply(h) cambia una propuesta v42 ya hecha (la usan gen42.py y noches_patch.py). Se puede pasar dos veces.
 import re
 
@@ -14,7 +15,21 @@ NEW_HEAD = ('<div class="chap"><span class="num">02</span><span class="lb">Mient
             '<p>1 minuto. <b>Ponedlo con sonido.</b></p></div>')
 
 
+def sin_numeros(h):
+    # (16/12/2026) Chris: «elimina la sección» de «Resultados reales en Shopify» (#numeros, numeros42.py)
+    i = h.find('<section id="numeros">')
+    if i >= 0:
+        j = h.index('</section>', i) + len('</section>')
+        if h[j:j + 1] == '\n': j += 1
+        h = h[:i] + h[j:]
+    h = re.sub(r'<style id="z4n">.*?</style>', '', h, count=1, flags=re.S)
+    h = h.replace(', ["numeros", 3]', '').replace('["numeros", 3], ', '')
+    assert 'id="numeros"' not in h
+    return h
+
+
 def apply(h):
+    h = sin_numeros(h)
     if SRC in h and 'id="garantia"' not in h:
         return h  # ya está
     h, k = OLD_HEAD.subn(NEW_HEAD, h, count=1); assert k == 1, 'cabecera del vídeo'
