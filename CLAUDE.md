@@ -1724,13 +1724,15 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
   - **Cambio de las 22:20:** fuera el hombre del gorro naranja (0:53–0:57). Ahora sale la dueña de la tienda guardando una prenda: es el mismo vídeo de Pexels (7680430, desde 5,32 s), recortado a `1504:846:0:60` para que él no se vea (`duena.mp4`). Se rehace solo el trozo 1 (fotogramas 1091–2215) y se une en el Mac con `-f segment -segment_frames` y `concat` con `duration` en cada trozo; sin esa línea, el vídeo se retrasa 0,08 s respecto a la voz.
   - **Cambio de las 22:30:** fuera el surf del final (10:08–10:13). En la despedida sale él hasta el final, con un corte de zoom en 608,64 s (`monta.py`). Solo cambia el trozo 13 (fotogramas 14317–15425).
 
-## Reels animados de Instagram · 404 Growth (22/12/2026)
+## Reels animados de Instagram · 404 Growth (22–23/12/2026)
 
-- Cuenta nueva de empresa: vídeos verticales de 30–60 s hechos solo con código, sin IA de imagen ni de vídeo. Embudo: comentar la palabra del final o ir a la bio (VSL y reserva). Chris quiere hasta 4 al día.
-- Su referencia es un vídeo de @robles.ia (3D en tiempo real: objeto reconocible por plano, la cifra dentro de la escena y reflejada en el charco, una frase corta arriba). La primera prueba (muñeco delante de una fachada) le pareció poco: «mucho más cinematográfico».
-- Motor en `instagram/cine/`: three.js en Chromium sin tarjeta gráfica. `tex.py` hace las texturas, `src.js` la calle, el interior, la clienta y la cámara, `cap.js` saca los fotogramas, `run.sh` los tres planos y `snd.py` el sonido (sintetizado).
-  - Cada fotograma suma 4 tomas con la luz, el tiempo y el encuadre algo movidos (sombras suaves, desenfoque de movimiento); después, desenfoque de objetivo, brillo, color y grano.
-  - Se dibuja a 810×1440 y se amplía a 1080×1920 con el texto nítido encima, a 24 fps: unos 3,8 s por fotograma (20 min para 13 s; 45 s serían unos 70 min).
-  - Instalar antes: `npm i three@0.170.0 esbuild playwright-core`, `npx esbuild src.js --bundle --outfile=b.js` y servir la carpeta en el puerto 8123.
-- Seña de la marca: el paraguas lima. El personaje parecido a Chris está por hacer.
-
+- Cuenta nueva de empresa: vídeos verticales de 25–60 s hechos solo con código. Nada de Higgsfield, Apimart ni IA de imagen o vídeo; solo la voz es de IA (ElevenLabs). Embudo: comentar **«TIENDA»** o ir a la bio (VSL y reserva). Chris quiere hasta 4 al día.
+- **Lo que pidió (22/12):** voz de hombre y vídeos **enérgicos, alegres, con mucho color y luz**; el estilo oscuro de cine (`instagram/cine/`) le pareció «tétrico, oscuro, penoso»: no se usa. Cada uno es una historia que aporta valor, le habla directamente al dueño de una tienda física y tiene que hablar **seguido y rápido**.
+- **Estructura del guion:** gancho con una historia real que atrape a cualquiera (en 2 s) → qué demuestra → «si tienes una tienda…» → un paso concreto que puede hacer hoy → «Comenta TIENDA y te enseño cómo sería la tuya». Los datos se comprueban antes. Los 4 primeros están en `instagram/reels/guiones.json`: el puntero roto (eBay), los zapatos que no tenía (Zappos, sin nombrarla), la abuela de 72 (Jane Snowball, 1984) y la campana (Amazon).
+- **Voz:** ElevenLabs «Dani - Energetic Spanish» (`xH6DmlUWSqhSmFog5gxa`), Eleven v4, con `[excited]` delante. `voz_rapida.py` quita los silencios (umbral 0,0035; deja 0,09–0,12 s) y la acelera 1,22×. Se transcribe para comprobar que no se come palabras.
+- **Motor en `instagram/reels/toy/`** (estilo «juguete»: un color vivo por plano, muñecos cabezones, letras en 3D, todo rebota):
+  - `lib.js`: personajes (`CHRIS()`, `ANA()`, `GRAN()`, `person({...})`) y objetos; `shots.js`: los planos, uno por frase, anclados a la palabra (`W(v,'palabra',n)`); `main.js`: luz, sombras, desenfoque de movimiento, barridos entre planos, subtítulos y codificador; `mkdata.py`: tiempos de las palabras y subtítulos → `data.json`; `audio.py`: música y efectos hechos con código y mezcla a −14 LUFS; `mux.sh`: los une.
+  - Los rótulos marcados con `userData.fit` se ajustan solos para no salirse por los lados ni por arriba.
+  - Los nombres de empresa van en letra normal, nunca con su logo; los dueños reales, nunca retratados.
+- **Render en el Mac con su gráfica (5 min los 4, a 1080×1920 y 30 fps; en el contenedor serían horas):** `build.sh` (antes, `npm i three@0.170.0 esbuild playwright-core` y las fuentes Inter reducidas con `pyftsubset`) → en Chrome, una pestaña de example.com con un `<input type=file>` propio → `file_upload` de `b.js` (menos de 3,8 MB) → `K=await TOY.init({W:1080,NS:22,FPS:30})` y `TOY.enc(K,v,{br:15e6})` (WebCodecs, H.264) → un solo archivo a Descargas → `device_stage_files` → `mux.sh`. Antes, `still.js <vídeo> all` saca dos fotogramas de cada plano aquí para revisarlos.
+- La música es provisional: la elige él. Sin disparos de cámara ni «whoosh».
