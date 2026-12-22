@@ -1,0 +1,78 @@
+# (inicio, fin, frase, qué se ve, modo F=pantalla completa L=al lado de él, quién C=Claude A=Apimart I=internet, fuente/nota)
+P='https://www.pexels.com/video/'
+B=[
+("0:01.0","0:05.8","un gestor de fondos… no querían vender por internet","Despacho de 2006 en miniatura: un inversor pregunta y el directivo dice que no con la cabeza, con un ordenador antiguo en la mesa.","F","A",""),
+("0:06.6","0:10.2","la gente quiere probarse la ropa","Mujer probándose una chaqueta en un probador.","F","I",P+"a-woman-fitting-the-jacket-7680441/"),
+("0:13.0","0:20.4","10.656 millones… 29 millones diarios","La cifra gira hasta 10.656 M€ y se convierte en 29 M€ al día.","L","C",""),
+("0:20.9","0:24.3","uno de cada 4 euros","Cuatro monedas de 1 €: se enciende una.","L","C",""),
+("0:29.4","0:33.6","tener tiendas físicas era su mayor ventaja","De una tienda física en miniatura sale un móvil gigante con la misma tienda dentro.","F","A",""),
+("0:38.6","0:44.8","los números de Inditex aplicados a tu negocio","Fila de miles de tiendas que se reduce hasta quedar 1, 2, 3, 4 y 5.","L","C",""),
+("0:45.6","0:49.6","soy Christian","Tu nombre y «Convierto tiendas físicas en tiendas online».","L","C",""),
+("0:53.0","0:57.4","muchos dueños me dicen que sus productos no se pueden vender online","Dueño de una boutique detrás del mostrador con el portátil.","F","I",P+"a-man-using-laptop-while-in-the-boutique-7680430/"),
+("1:03.6","1:10.5","en el primer enlace tienes una reunión gratuita","Grabación real de tu agenda eligiendo día y hora, y 404growth.com/hablamos.","L","C",""),
+("1:17.0","1:21.0","Zara no sale en televisión ni en prensa","Tele, periódico y valla publicitaria que se van tachando.","L","C",""),
+("1:24.2","1:29.6","las mejores calles de las mejores ciudades","Fachadas reales de Zara en Milán y Chicago con zoom lento.","F","I","Wikimedia Commons: «Milano, Zara store» (CC BY 2.0) y «North Michigan Zara Store» (CC BY 3.0). Hay que citar al autor en la descripción."),
+("1:35.0","1:39.6","los mejores locales en las mejores calles…","Galería de Milán llena de gente, con la frase encima palabra a palabra.","F","I",P+"galleria-vittorio-emanuele-ii-shopping-scene-40450948/"),
+("1:44.0","1:48.0","el marketing, el escaparate y la experiencia","Una tienda en miniatura; se iluminan por turnos el rótulo, el escaparate y el interior.","F","A",""),
+("1:55.0","1:58.8","cambian constantemente de colecciones","Percheros que se vacían y se llenan a cámara rápida.","F","A",""),
+("1:59.8","2:04.6","el stock online con el físico","Dos contadores que no cuadran: «Tienda 3» y «Web 5».","L","C",""),
+("2:09.0","2:12.2","verla, probársela y tocarla","Mujer probándose ropa delante del espejo del probador.","F","I",P+"a-female-client-trying-a-dress-in-a-fitting-room-8388366/"),
+("2:14.6","2:20.0","en 2007, Zara Home","Línea de tiempo: 2007 Zara Home, 2010 Zara.","L","C",""),
+("2:20.4","2:26.0","2 de septiembre de 2010, 6 países","Mapa de Europa: se encienden España, Francia, Alemania, Italia, Portugal y Reino Unido.","F","C",""),
+("2:27.6","2:33.6","ASOS llevaba ya 10 años y sin tiendas","Tabla ASOS / Zara: año en que empieza a vender online y si tenía tiendas físicas.","F","C",""),
+("2:38.6","2:42.0","comprobó cómo compraba la gente","Hombre comprando con el móvil y la tarjeta.","F","I",P+"man-purchasing-online-6956678/"),
+("2:46.4","2:51.4","querían recoger su pedido en tienda","Una clienta entra en la tienda con el móvil y le dan su caja en el mostrador.","F","A",""),
+("2:57.2","3:01.0","dos terceras partes de las devoluciones","Tres cajas: dos entran por la puerta de la tienda y una se va en furgoneta.","L","C",""),
+("3:09.6","3:14.2","gracias a Pablo Isla","Rótulo «Pablo Isla · presidente de Inditex». Si quieres su foto, la pones tú.","L","C",""),
+("3:16.2","3:20.6","unos chips en cada prenda","Primer plano de la etiqueta con chip de una camisa, que emite ondas.","F","A",""),
+("3:20.6","3:25.0","en qué tienda estaba cada prenda","Mapa con puntos: la misma prenda localizada en cada tienda, con sus unidades.","F","C",""),
+("3:25.6","3:31.0","todo repartido por sus tiendas","Un almacén enorme se abre y sus cajas se reparten entre muchas tiendas pequeñas.","F","A",""),
+("3:38.6","3:43.6","tuvieron que abrir almacenes","Pasillo de un almacén con estanterías llenas.","F","I",P+"industrial-warehouse-storage-aisle-with-packed-shelves-37208833/"),
+("3:47.4","3:55.6","17-18 %… directamente al cliente","100 paquetes online; 17 salen de una tienda y van a casa del cliente.","F","C",""),
+("3:59.6","4:04.0","la pandemia, todas las tiendas cerradas","Calle comercial española vacía en 2020.","F","I","https://coverr.co/videos/tiendas-en-espana-oxfwqyht8y"),
+("4:06.0","4:14.4","crecieron un 77 %… 6.600 millones","Dos barras: 2019 (3.900 M€) y 2020 (6.600 M€), con +77 %.","F","C",""),
+("4:16.4","4:21.0","sin tienda online… una catástrofe","La tienda en miniatura se apaga y baja la persiana; no entra nadie.","F","A",""),
+("4:26.6","4:35.4","las horas que pasa un negocio cerrado","Reloj: 14 h cerrado × 365 días = 5.110 horas al año.","F","C",""),
+("4:38.0","4:42.8","vende 24 horas, 365 días","De noche, la tienda cerrada y un móvil encendido del que siguen saliendo pedidos.","F","A",""),
+("4:45.0","4:50.0","1.700 millones para sincronizar el stock","La cifra gira hasta 1.700 M€.","L","C",""),
+("4:52.6","5:01.0","hoy… menos de 100 euros al mes","Tabla: Inditex entonces, 1.700 M€. Tú hoy, menos de 100 € al mes.","F","C",""),
+("5:04.6","5:10.2","una cuarta parte de la facturación","Barra que va del 14 % (2019) al objetivo del 25 %.","L","C",""),
+("5:12.4","5:19.0","39.000 millones… 26,7 %","Anillo de 39.864 M€ con el 26,7 % encendido.","F","C",""),
+("5:28.4","5:37.4","ventas +22 %, tiendas −6 %","Dos líneas que se separan: ventas hacia arriba y tiendas hacia abajo.","F","C",""),
+("5:42.6","5:48.4","tú no eres Inditex… de 1 a 10 tiendas","De una gran tienda de avenida, la cámara baja hasta una tienda de barrio.","F","A",""),
+("5:52.4","5:55.6","abrir un nuevo local","Local en bruto, en obras.","F","I",P+"construction-inside-a-building-1538132/"),
+("6:00.8","6:14.0","25.000-70.000 €… 80 m²… 1.600 €","Cuenta que se va sumando: inversión inicial y 80 m² × 20 € = 1.600 €/mes.","F","C",""),
+("6:18.6","6:23.0","la reforma del local","Un pintor trabajando en la pared.","F","I",P+"a-man-is-painting-a-wall-in-a-room-18107224/"),
+("6:29.6","6:32.2","tener una tienda online","«Opción 2 · Tu tienda online», con una de vuestras tiendas en un móvil.","L","C",""),
+("6:35.4","6:42.4","una calle… España, Europa o el mundo","La cámara sube desde una calle hasta España, Europa y el planeta, con líneas de pedidos.","F","A",""),
+("6:48.8","6:52.4","cuando despiertes ha podido vender","Hombre en la cama mira el móvil; encima aparecen pedidos de muestra.","F","I",P+"man-in-bed-looking-at-phone-and-alarm-clock-6943542/"),
+("6:52.6","6:59.0","ni empleado, ni alquiler, ni luz, ni agua","Tabla local nuevo / tienda online: empleado, alquiler, luz y agua se van tachando.","F","C",""),
+("6:59.4","7:03.2","comprándote por la noche","Mujer en el sofá comprando de noche con el móvil.","F","I",P+"woman-on-sofa-using-smartphone-13983396/"),
+("7:05.0","7:13.8","5 consejos","Los números del 1 al 5 a tu lado, que se irán encendiendo en cada consejo.","L","C",""),
+("7:18.0","7:26.6","si se vende en tienda, ya no está en la web","Se vende una prenda en caja y la web pasa de 1 a «Agotado». Al final, «Shopify POS».","F","C",""),
+("7:28.2","7:33.0","recogida en tienda gratis","Una vecina recoge su pedido y se lleva otra prenda.","F","A",""),
+("7:40.6","7:45.6","si no va nadie, es imposible que venda","Una tienda preciosa en medio del desierto, sin nadie alrededor.","F","A",""),
+("7:46.2","7:50.4","de cada 100 personas compran 1 o 2","100 puntos; se encienden 2.","F","C",""),
+("8:04.6","8:09.8","con contenido gratuito en Instagram o TikTok","Grabando con el móvil a un vendedor que enseña unas zapatillas.","F","I",P+"taking-video-of-man-showcasing-a-pair-of-shoes-7680109/"),
+("8:18.6","8:21.2","somos vagas, somos perezosas","Hombre tumbado en el sofá.","F","I",P+"a-man-sitting-on-the-couch-6968278/"),
+("8:23.6","8:30.6","que lo entiendan viendo las imágenes","Ficha de producto: mucho texto frente a cinco fotos que lo explican solas.","F","C",""),
+("8:34.4","8:38.0","por deseo o por dolor","Dos palabras a pantalla partida: Deseo y Dolor.","L","C",""),
+("8:42.0","8:52.0","una de 5 € y otra de 1.000 €","Las dos bufandas frente a frente con su precio y el motivo de compra.","F","C","Las fotos de las bufandas, en Apimart y sin logos."),
+("8:57.4","9:03.4","cómo se va a sentir y cómo la van a ver","Mujer elegante con la bufanda por la calle; la gente se gira a mirarla.","F","A",""),
+("9:13.0","9:18.8","tiene frío… ha dejado de tener frío","Hombre tiritando en la nieve; se pone la bufanda y se relaja.","F","A",""),
+("9:24.4","9:31.4","cambias el escaparate, cambia la web","Un escaparate pasa de verano a otoño y a invierno, y el móvil de al lado cambia a la vez.","F","A",""),
+("9:34.4","9:38.6","el canal más rentable de tu negocio","Dos barras, tienda y online: la online crece hasta pasar a la otra.","L","C",""),
+("9:47.2","9:54.0","agenda una reunión gratuita","Tu agenda otra vez, más corta, con el enlace fijo.","L","C",""),
+("10:00.0","10:04.2","análisis y diagnóstico, sin compromiso","Dos líneas de texto: «Diagnóstico gratuito» y «Sin compromiso».","L","C",""),
+("10:08.8","10:13.0","una buena ola","Olas con surfistas al atardecer, a vista de dron.","F","I",P+"drone-footage-of-a-surfer-barrelling-a-wave-12715991/"),
+]
+def s(t): m,x=t.split(':'); return int(m)*60+float(x)
+if __name__=='__main__':
+    from collections import Counter
+    p=0; tot=0; full=0
+    for b in B:
+        a,z=s(b[0]),s(b[1]); g=a-p
+        if g>9.0 or g<0: print('hueco',round(g,1),'antes de',b[0],b[2])
+        assert z>a; tot+=z-a; full+=(z-a) if b[4]=='F' else 0; p=z
+    print('final',617-p,len(B),Counter(b[5] for b in B),round(tot),round(tot/617*100),round(full/617*100))
+    print('max', max(s(B[i+1][0])-s(B[i][1]) for i in range(len(B)-1)))
