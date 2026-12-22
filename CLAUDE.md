@@ -1705,3 +1705,9 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
   - los trozos del original se sacan en el Mac (`404growth-subir/amancio/seg/`). La agenda sale de `book.html` en local (`bk.js`), sin enviar ninguna reserva.
 - Letra Inter: el Playwright del Mac no estaba disponible. Al pasar de RGB a vídeo, `flags=accurate_rnd+full_chroma_int`; sin eso, el blanco sale verdoso.
 - **Escenas de monigotes con Apimart (22/12/2026):** 16 imágenes en `youtube/amancio/escenas/` (`esc16.py`: textos y movimiento de cada una), en blanco y negro para que casen con los gráficos, con fotogramas de `~/Contenidos/VSL 404 Def.mov` en gris como referencia. Nano Banana Pro a 2K costó 0,02 $ por imagen (0,48 $ con las repetidas). El vídeo (Hailuo 2.3 Fast) se hace solo cuando Chris apruebe las imágenes.
+- **Montaje completo (22/12/2026)**, en `youtube/amancio/montaje/`: 10:17, 1920×1080, 25 fps, sin cortes, con su voz tal cual y sin música (la elige él). Lleva 35 gráficos, las 16 escenas de monigotes (Hailuo a 1080p, 4,07 $ en total), 14 clips de Pexels/Coverr y 4 fotos de Zara de Wikimedia. Nunca más de 10 s seguidos solo con él.
+  - `subs.txt`: los subtítulos escritos a mano (una línea, 5 palabras como máximo, nunca mezclan dos frases y cada frase acaba en punto). `subs.py` los alinea con los tiempos por palabra. Letra Inter Display 500 a 56 px, abajo y centrada; en pantalla dividida va centrada en su tarjeta; negra sobre fondo claro.
+  - `linea.py`: cada b-roll a pantalla completa, con su entrada y su salida. `monta.py still <segundos…>` saca fotogramas para revisar; `monta.py <a> <b> <salida>` hace un trozo.
+  - Dice «200 personas» en el 7:51 (la primera transcripción ponía 20 por error). La frase del INE (5:56) no tiene fuente encontrada.
+  - Las 4 fotos de Zara son Creative Commons: hay que nombrar a sus autores en la descripción (`montaje/creditos.txt`).
+
