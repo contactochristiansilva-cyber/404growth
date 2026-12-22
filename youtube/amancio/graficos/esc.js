@@ -94,8 +94,10 @@ const SC={
 31:[()=>{T(1006,330,120,200,'Análisis y<br>diagnóstico',{a:600.95,lh:1.06});T(1012,630,58,400,'totalmente gratuito',{a:602.35});T(1012,704,58,400,'y sin compromiso',{g:1,a:603.7})}],
 32:[()=>{T(1012,190,54,400,'En un mes entran',{g:1,a:472.9});D(1006,260,250,200,[['200',473.05]]);T(1012,530,54,400,'personas en tu web',{a:473.5});T(1002,640,190,600,'2 a 4',{a:477.85});T(1012,860,54,400,'compran, y es lo normal',{a:478.4})}],
 33:[()=>{const c={color:'#fff'};Object.assign(T(1010,560,54,400,'Mientras dormías',{a:409.6}).style,c);Object.assign(T(1004,630,130,200,'3 pedidos',{a:410.0}).style,c);Object.assign(T(1010,790,44,400,'Ejemplo',{a:410.3}).style,{color:'rgba(255,255,255,.6)'})}],
-34:[()=>{T(1012,150,54,400,'Inditex, venta online',{g:1,a:319.6});D(1006,225,190,200,[['10.656',319.75]]);T(1012,430,50,400,'millones de euros al año',{a:320.2});D(1006,520,190,200,[['29',321.9]]);T(1012,725,50,400,'millones de euros al día',{a:322.3});T(1006,815,120,600,'1 de cada 4 €',{a:323.95})}]};
+34:[()=>{T(1012,150,54,400,'Inditex, venta online',{g:1,a:320.05});D(1006,225,190,200,[['10.656',320.15]]);T(1012,430,50,400,'millones de euros al año',{a:320.7});D(1006,520,190,200,[['29',321.9]]);T(1012,725,50,400,'millones de euros al día',{a:322.3});T(1006,815,120,600,'1 de cada 4 €',{a:323.95})}],
+35:[()=>{T(1012,370,54,400,'Consejo 4',{g:1,a:494.35,b:497.95});T(1006,440,130,200,'Imágenes<br>de producto',{a:495.3,b:497.95,lh:1.06});
+ T(1012,330,54,400,'Las personas, por naturaleza,',{g:1,a:498.15});T(1006,410,130,200,'somos vagas',{a:499.35});T(1006,570,130,200,'y perezosas',{a:500.4})}]};
 const PT=window.PARTS=(SEGS=>SEGS)(JSON.parse(new URLSearchParams(location.search).get('p')));
-SC[n].forEach((f,k)=>{const [m,a,b]=PT[k];const r=document.createElement('div');r.className='P'+(m=='B'?' b':'');document.body.append(r);R0=r;f();const cut=PT[k+1]||n==5;
+SC[n].forEach((f,k)=>{const [m,a,b]=PT[k];const r=document.createElement('div');r.className='P'+(m=='B'?' b':'');document.body.append(r);R0=r;f();const cut=PT[k+1]||n==5||n==2||n==17||n==35;
  U.push(t=>{r.style.display=t>=a&&t<b?'':'none';if(m=='B')r.style.transform=`translateY(${((1-eo(pr(t,a,.36)))*1080).toFixed(1)}px)`;else r.style.opacity=cut?1:1-pr(t,b-.58,.16)})});
 window.R=t=>U.forEach(f=>f(t));

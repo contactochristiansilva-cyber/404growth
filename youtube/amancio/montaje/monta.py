@@ -3,6 +3,8 @@ import cv2,numpy as np,sys,subprocess,os,json
 G='/home/claude/amancio/g';sys.path.insert(0,G);os.environ['PYTHONDONTWRITEBYTECODE']='1'
 from segs import S as GS,win
 from linea import F
+sys.path.insert(0,'/home/claude/amancio/buf')
+from mano import aplica
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 SRC='/home/claude/amancio/v/bruto.mov';W,H,FPS=1920,1080,25;END=15425
 SUB=json.load(open('subs.json'))
@@ -19,7 +21,7 @@ def dec(path,ss,vf,n=None):
 def rd(p):
     b=p.stdout.read(W*H*3);return np.frombuffer(b,np.uint8).reshape(H,W,3) if len(b)==W*H*3 else None
 # --- clips a pantalla completa, leídos en orden
-SUBE={14:76,19:54,24:62}  # gráficos que suben, en píxeles
+SUBE={20:58,14:76,19:54,24:62}  # gráficos que suben, en píxeles
 UP={'07.mp4':64,'09.mp4':112}  # planos que suben para dejar sitio al subtítulo
 class Clip:
     def __init__(s,it):
@@ -52,8 +54,9 @@ CL=[Clip(i) for i in F]
 GA=[(x,y) for n,ps in GS for m,x,y in ps if m=='A']
 Z=[(0.,1.)];st=[SUB[i+1][0] for i in range(len(SUB)-1) if SUB[i][2][-1]=='.']
 for t in st:
-    if any(x-.3<t<y+.3 for x,y in GA) or t-Z[-1][0]<2.6:continue
+    if 519.2<t<537.7 or any(x-.3<t<y+.3 for x,y in GA) or t-Z[-1][0]<2.6:continue
     Z.append((t,1.09 if Z[-1][1]==1. else 1.))
+Z=[z for z in Z if not 514<z[0]<537.7];Z=sorted(Z+[(513.4,1.)])
 def zoom(t):
     v=1.
     for a,z in Z:
@@ -94,6 +97,7 @@ def frame(b,t):
     if c:
         f=c.get(t);lay='mono' if '/ap/' in c.f else 'stock';key=c.a
     else:
+        if 519<=t<537.7:b=aplica(b,t)
         z=zoom(t);f=b if z==1. else cv2.warpAffine(b,np.float32([[z,0,975*(1-z)],[0,z,400*(1-z)]]),(W,H),flags=cv2.INTER_CUBIC);key=0
     for c2 in CL:
         if c2.p and c2 is not c and c2.b<t-.1:c2.close()
@@ -102,12 +106,14 @@ def frame(b,t):
         if not(ps[0][1]-1e-6<=t<ps[-1][2]):continue
         for k,(m,x,y) in enumerate(ps):
             if m=='A' and x<=t<y:
-                q=1. if (k+1<len(ps) or n==5) else 1-eio((t-(y-.44))/.44);p=min(eio((t-x)/.6),q);f=card(f,p)
-            if m=='B' and x<=t<y:lay='b';key=x
+                q=1. if (k+1<len(ps) or n in(2,5,17,35)) else 1-eio((t-(y-.44))/.44);p=min(1. if n==3 else eio((t-x)/.6),q);f=card(f,p)
+            if m=='B' and x<=t<y:
+                lay='b';key=x
+                if t-x>.05:p=0.
         o=cv2.imread(f'{G}/ov/{n:02d}/{int(round((t-a)*FPS)):04d}.png',-1)
         if o is not None and n in SUBE:  # la última línea se confundía con el subtítulo
             o=cv2.warpAffine(o,np.float32([[1,0,0],[0,1,-SUBE[n]*cl((t-ps[0][1])/.36)]]),(W,H),borderMode=cv2.BORDER_REPLICATE)
-        if o is not None and n==7 and lay=='b' and o.shape[2]==3:  # el mapa se funde bajo el subtítulo
+        if o is not None and n==7 and lay=='b' and t<ps[-1][2] and o.shape[2]==3:  # el mapa se funde bajo el subtítulo
             q=np.clip((np.arange(930,H)-930)/50,0,1)[:,None,None];o=o.copy();o[930:]=(o[930:]*(1-q)+242*q+.5).astype(np.uint8)
         if o is not None:f=o if o.shape[2]==3 else blend(f,o[:,:,:3],o[:,:,3])
     f=f.copy()

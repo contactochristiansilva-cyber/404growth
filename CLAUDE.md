@@ -1710,4 +1710,9 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
   - `linea.py`: cada b-roll a pantalla completa, con su entrada y su salida. `monta.py still <segundos…>` saca fotogramas para revisar; `monta.py <a> <b> <salida>` hace un trozo.
   - Dice «200 personas» en el 7:51 (la primera transcripción ponía 20 por error). La frase del INE (5:56) no tiene fuente encontrada.
   - Las 4 fotos de Zara son Creative Commons: hay que nombrar a sus autores en la descripción (`montaje/creditos.txt`).
-
+- **v2 (22/12/2026, correcciones de Chris):**
+  - los primeros 12 s, solo él hablando: ningún b-roll al principio;
+  - la última frase de cada gráfico se queda al menos 1 s más (tramos nuevos en `segs.py`);
+  - fuera el hombre negro del sofá (8:19) y la mujer sorprendida con el móvil (7:00); en el 8:14 va ahora un gráfico nuevo, el 35;
+  - del 8:39 al 8:57, las dos bufandas en sus manos, sin precios: la de Louis Vuitton (Pexels 4084945) y una roja lisa (Pexels 14363378). `track.py` sigue las manos con mediapipe, `recorta.py` y `sprites.py` sacan las bufandas y `mano.py` las cuelga de los dedos con un balanceo;
+  - música de Mixkit (gratis, sin atribución), a elegir entre 5: Mountains (187), Lo-Fi 04 (766), Fallen (565), Sonor 07 (585) y All Our Life (582). `musica/mezcla.py <id> <salida.wav>` la alarga a 10:17 en el compás, la nivela y la deja 22 LU por debajo de la voz. Su voz no se procesa; toda la mezcla baja 1,7 dB para no saturar.
