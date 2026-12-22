@@ -57,6 +57,8 @@ for t in st:
     if 519.2<t<537.7 or any(x-.3<t<y+.3 for x,y in GA) or t-Z[-1][0]<2.6:continue
     Z.append((t,1.09 if Z[-1][1]==1. else 1.))
 Z=[z for z in Z if not 514<z[0]<537.7];Z=sorted(Z+[(513.4,1.)])
+# despedida: un corte de zoom más, en «y que lo veas» (antes iba el surf)
+Z=[z for z in Z if z[0]<608.6]+[(608.64,1.09 if [z for z in Z if z[0]<608.6][-1][1]==1. else 1.)]+[(t,1.09 if v==1. else 1.) for t,v in Z if t>=608.6]
 def zoom(t):
     v=1.
     for a,z in Z:
