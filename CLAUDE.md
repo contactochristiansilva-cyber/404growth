@@ -1695,3 +1695,12 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
 - **Nº 1133 (18/12/2026, Juan por WhatsApp):** Esenciales de mujer, «Good Girl Jasmine Absolute» de Carolina Herrera. Familia Floral frutal gourmand; salida grosella negra y mandarina, corazón jazmín y almendra amarga, fondo caramelo y haba tonka; intensidad 4, tarde y noche. Creado con `productSet` en **borrador** (como el 1128: 4 tamaños, 500 ml de stock = 16/10/5/1, galería compartida de Esenciales y `intenso-notas-1133.jpg`, hecha con Seedream 5.5 tomando de referencia la de 1128) y publicado en Tienda online y Facebook/Instagram. Los 6 iconos de notas ya existían (`ing-*.jpg`). La equivalencia está en `intenso-eqn.json` y en `manuales.json`. Con el sí de Chris (18/12, 11:59) el producto pasó a activo y se publicó el tema.
 - **Subir fotos a Archivos de Shopify (18/12/2026):** `file_upload` de Chrome ya acepta archivos de `/home/claude/...` (la carpeta donde empieza la sesión): se suben directamente al `input` «Subir archivos» de Contenido › Archivos, sin pasar por el Mac.
 - **Pedido mínimo con envío (11/12/2026):** el mínimo de 19,95 € ya contaba los 5,95 € de envío; ahora la cesta lo dice en verde («✓ Con el envío (5,95 €) ya cumples el pedido mínimo», clase `.pend.pok`) y los textos dicen «con el envío incluido: un perfume de 100 ml ya lo cumple». Publicado.
+
+## Vídeo de YouTube de Amancio: b-rolls (22/12/2026)
+
+- Estilo que eligió Chris entre 4 (`youtube/amancio/ejemplo/`): **A · pantalla dividida** (él en una tarjeta a la izquierda y la letra a la derecha sobre #F2F2F2) y **B · pantalla blanca entera**, mezclados. **Nunca recortarle del fondo en vídeo** (ni silueta sobre blanco ni fondo cambiado detrás de él): el borde no queda bien.
+- Los 33 gráficos (31 clips) están en `youtube/amancio/graficos/`:
+  - `segs.py`: el tramo de cada uno; `esc.js`: el diseño, con los segundos del vídeo original;
+  - `capg.js all` saca los fotogramas, `compg.py <n,n…>` los monta sobre su vídeo;
+  - los trozos del original se sacan en el Mac (`404growth-subir/amancio/seg/`). La agenda sale de `book.html` en local (`bk.js`), sin enviar ninguna reserva.
+- Letra Inter: el Playwright del Mac no estaba disponible. Al pasar de RGB a vídeo, `flags=accurate_rnd+full_chroma_int`; sin eso, el blanco sale verdoso.
