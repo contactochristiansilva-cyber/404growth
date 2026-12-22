@@ -19,6 +19,7 @@ def dec(path,ss,vf,n=None):
 def rd(p):
     b=p.stdout.read(W*H*3);return np.frombuffer(b,np.uint8).reshape(H,W,3) if len(b)==W*H*3 else None
 # --- clips a pantalla completa, leídos en orden
+SUBE={14:76,19:54,24:62}  # gráficos que suben, en píxeles
 UP={'07.mp4':64,'09.mp4':112}  # planos que suben para dejar sitio al subtítulo
 class Clip:
     def __init__(s,it):
@@ -104,6 +105,10 @@ def frame(b,t):
                 q=1. if (k+1<len(ps) or n==5) else 1-eio((t-(y-.44))/.44);p=min(eio((t-x)/.6),q);f=card(f,p)
             if m=='B' and x<=t<y:lay='b';key=x
         o=cv2.imread(f'{G}/ov/{n:02d}/{int(round((t-a)*FPS)):04d}.png',-1)
+        if o is not None and n in SUBE:  # la última línea se confundía con el subtítulo
+            o=cv2.warpAffine(o,np.float32([[1,0,0],[0,1,-SUBE[n]*cl((t-ps[0][1])/.36)]]),(W,H),borderMode=cv2.BORDER_REPLICATE)
+        if o is not None and n==7 and lay=='b' and o.shape[2]==3:  # el mapa se funde bajo el subtítulo
+            q=np.clip((np.arange(930,H)-930)/50,0,1)[:,None,None];o=o.copy();o[930:]=(o[930:]*(1-q)+242*q+.5).astype(np.uint8)
         if o is not None:f=o if o.shape[2]==3 else blend(f,o[:,:,:3],o[:,:,3])
     f=f.copy()
     s=next((s for s in SUB if s[0]-.04<=t<s[1]-.04),None)
