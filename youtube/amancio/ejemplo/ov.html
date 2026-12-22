@@ -1,0 +1,56 @@
+<!doctype html><meta charset=utf-8><style>
+*{box-sizing:border-box;margin:0}html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;font-family:"Inter Display";color:#111;-webkit-font-smoothing:antialiased}
+.a{position:absolute;white-space:nowrap}
+.n{display:flex;font-variant-numeric:tabular-nums;line-height:1}
+.n .c{overflow:hidden;height:1.12em;flex:none;display:flex;justify-content:center;-webkit-mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent)}
+.n .c i{font-style:normal;display:block;height:1.12em;line-height:1.12em;text-align:center}
+.coins{display:flex}.coin{border-radius:50%;border:2.5px solid #C4C4C9;color:#A6A6AB;display:flex;align-items:center;justify-content:center;position:relative;flex:none}
+.coin:before{content:"";position:absolute;inset:4.5%;border-radius:50%;border:1.5px solid currentColor;opacity:.45}
+.coin u{position:absolute;inset:-3px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.coin u:before{content:"";position:absolute;inset:5%;border-radius:50%;border:1.5px solid #fff;opacity:.35}
+.dk .coin{border-color:rgba(255,255,255,.45);color:rgba(255,255,255,.6)}.dk .coin u{background:#fff;color:#111}.dk .coin u:before{border-color:#111}
+.g{color:#86868B}.dk{color:#fff}.dk .g{color:rgba(255,255,255,.72)}
+</style><body><div id=r></div><script>
+const M=new URLSearchParams(location.search).get('m');
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),4),P=(t,a,d)=>cl((t-a)/d);
+// tiempos (s del clip): 10.656 · millones · solamente · es decir · 29 · diarios · uno de cada 4 · ventas online
+const T={in:.62,n:2.3,mil:4.24,sol:5.12,dia:6.95,al:8.35,uno:9.0,fill:11.35,out:12.36};
+const L={
+ A:{x:1010,al:'left',num:236,w:200,ny:408,t1:[1010,322,46,400],l1:[1016,690,54,400],l2:[1016,760,54,400],c:[1010,440,186,24],q:[1010,322,46,400],h1:[1010,322,64,300],h2:[1016,690,54,400]},
+ B:{al:'center',num:340,w:600,ny:372,t1:[960,266,62,400],l1:[960,760,62,400],l2:[960,842,62,400],c:[960,430,250,40],h1:[960,236,116,600],h2:[960,770,62,400]},
+ C:{al:'center',num:490,w:200,ny:20,t1:null,l1:[150,560,58,500],l2:[150,632,58,400],c:[960,78,330,44],h1:[150,560,58,500],h2:[1770,560,58,400,'right']},
+ D:{al:'left',dk:1,num:214,w:200,ny:330,t1:[110,262,42,400],l1:[116,586,50,400],l2:[116,652,50,400],c:[110,372,152,18],h1:[110,262,60,300],h2:[116,574,50,400]}}[M];
+const r=document.getElementById('r');if(L.dk)r.className='dk';
+const mk=(h,css)=>{const e=document.createElement('div');e.className='a';e.innerHTML=h;Object.assign(e.style,css);r.append(e);return e};
+const tx=(h,p,cls)=>{const al=p[4]||(p[0]==960?'center':'left');const e=mk(h,{top:p[1]+'px',fontSize:p[2]+'px',fontWeight:p[3],letterSpacing:p[2]>90?'-.034em':'-.018em',lineHeight:1.15});
+ if(al=='center'){e.style.left='0';e.style.width='1920px';e.style.textAlign='center'}else if(al=='right'){e.style.right=(1920-p[0])+'px';e.style.textAlign='right'}else e.style.left=p[0]+'px';if(cls)e.classList.add(cls);return e};
+// cifra
+const N=mk('',{top:L.ny+'px',fontSize:L.num+'px',fontWeight:L.w,letterSpacing:0});N.classList.add('n');
+if(L.al=='center'){N.style.left=0;N.style.width='1920px';N.style.justifyContent='center'}else N.style.left=(L.x||110)-L.num*.03+'px';
+const D0=['1','0','.','6','5','6'],D1=[null,null,null,null,'2','9'],cols=[];
+const cw=L.w>500?.625:.6;
+D0.forEach((d,i)=>{const c=document.createElement('div');c.className='c';if(d=='.')c.innerHTML='<i>.</i>';else{let s='';for(let k=0;k<40;k++)s+=`<i>${k%10}</i>`;c.innerHTML='<div>'+s+'</div>'}N.append(c);cols.push(c)});
+const word=(arr)=>arr.map(([w,t])=>`<span data-t="${t}">${w}</span>`).join(' ');
+const pre=L.t1&&tx(M=='B'?word([['Inditex',.64],['facturó',1.36],['en',1.84],['2025',2.0]]):'Inditex, en 2025',L.t1,M=='B'?null:'g');
+const a1=tx('millones de euros',L.l1),a2=tx(M=='C'?'Inditex, en 2025':'solo vendiendo online',L.l2,'g');
+let a3;if(M=='C')a3=tx('solo<br>vendiendo online',[1770,560,58,400,'right'],'g');
+const b2=tx('al día',L.l2,'g');
+// monedas
+const cs=L.c[2],C=mk(['','','',''].map((_,i)=>`<div class=coin style="width:${cs}px;height:${cs}px;margin-right:${i<3?L.c[3]:0}px;font-size:${cs*.3}px;font-weight:${M=='B'?500:300};letter-spacing:-.02em">1 €${i==0?'<u>1 €</u>':''}</div>`).join(''),{top:L.c[1]+'px'});C.classList.add('coins');
+if(L.c[0]==960){C.style.left=0;C.style.width='1920px';C.style.justifyContent='center'}else C.style.left=L.c[0]+'px';
+const h1=tx('1<span style="margin-left:.07em"> </span>de cada 4 euros',L.h1),h2=tx(M=='C'?'llega de<br>la venta online':'llega de la venta online',L.h2,'g');
+const vis=(e,t,a,b,dy=26)=>{const p=eo(P(t,a,.45)),q=b?P(t,b,.18):0;e.style.opacity=p*(1-q);e.style.transform=`translateY(${(1-p)*dy-q*18}px)`};
+window.R=t=>{
+ const out=T.uno-.12;
+ if(pre){if(M=='B'){pre.style.opacity=1-P(t,T.dia-.55,.2);pre.querySelectorAll('span').forEach(s=>s.style.color=t>=+s.dataset.t-.03?'#8E8E93':'#D1D1D6')}else vis(pre,t,T.in+.25,out)}
+ vis(a1,t,T.mil-.05,out);vis(a2,t,M=='C'?T.in+.3:T.sol,T.dia-.45);if(a3)vis(a3,t,T.sol,T.dia-.45);vis(b2,t,T.al,out);
+ const no=P(t,out,.18);N.style.opacity=(t<T.n-.05?0:P(t,T.n-.05,.15))*(1-no);N.style.transform=`translateY(${-no*22}px)`;
+ cols.forEach((c,i)=>{const s=eo(P(t,T.dia,.7));
+  if(D0[i]=='.'){c.style.width=.27*(1-s)+'em';c.style.opacity=(1-P(t,T.dia,.25))*eo(P(t,T.n+.3,.3));return}
+  let pos=eo(P(t,T.n+i*.09,1.35))*(20+ +D0[i]);
+  if(D1[i]===null){c.style.width=cw*(1-s)+'em';c.style.opacity=1-P(t,T.dia,.3)}else{c.style.width=cw+'em';pos+=eo(P(t,T.dia+(i-4)*.08,.95))*(10+ +D1[i]- +D0[i])}
+  c.firstChild.style.transform=`translateY(${-pos*1.12}em)`});
+ vis(h1,t,T.uno,0);vis(h2,t,T.fill,0);
+ [...C.children].forEach((e,i)=>{const p=eo(P(t,T.uno+.1+i*.08,.5));e.style.opacity=p;e.style.transform=`translateY(${(1-p)*40}px)`});
+ const f=eo(P(t,T.fill,.45));C.querySelector('u').style.clipPath=`inset(${(1-f)*100}% 0 0 0)`;C.querySelector('u').style.opacity=f>0?1:0;
+};R(0)</script>
