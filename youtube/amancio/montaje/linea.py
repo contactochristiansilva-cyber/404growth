@@ -2,7 +2,7 @@
 modo: 'n' = cada fotograma del clip es un fotograma del vídeo (24 o 30 fps a 25, sin saltos); '25' = se remuestrea a 25; 'img' = foto con zoom lento"""
 A='/home/claude/amancio/ap/vid/';P='/home/claude/amancio/v/px/'
 C='/home/claude/amancio/cine/'
-F=[(3.04,5.92,C+'plano1.mp4',0,'n'),(7.12,10.48,C+'plano2.mp4',0,'n'),(29.44,33.76,A+'02.mp4',0,'n'),(53.0,57.53,P+'7680430.mp4',17.4,'n'),
+F=[(3.04,5.92,C+'plano1.mp4',0,'n'),(7.12,10.48,C+'plano2.mp4',0,'n'),(29.44,33.76,A+'02.mp4',0,'n'),(53.0,57.53,P+'duena.mp4',0,'n'),
 (85.48,86.88,P+'zara2.jpg',0,'img'),(86.88,88.24,P+'zara0.jpg',0,'img'),(88.24,89.76,P+'zara5.jpg',0,'img'),(94.96,99.6,P+'32697825.mp4',.2,'n'),
 (104.72,108.2,A+'03.mp4',.3,'n'),(114.9,119.92,A+'04.mp4',.4,'n'),(128.9,132.3,P+'8388366.mp4',9.2,'n'),(158.5,162.1,P+'7567646.mp4',2.5,'n'),
 (166.4,171.5,A+'05.mp4',.2,'n'),(196.2,201.0,A+'06.mp4',.2,'n'),(205.0,210.6,A+'07.mp4',0,'n'),(218.5,223.6,P+'37208833.mp4',2.0,'25'),
