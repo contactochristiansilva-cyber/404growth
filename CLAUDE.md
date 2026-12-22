@@ -1723,3 +1723,14 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
   - Los tres primeros segundos, siempre él. En el Mac: `~/Contenidos/Amancio YT final (22 dic).mp4`. Lo que no se usaba se borró con su sí.
   - **Cambio de las 22:20:** fuera el hombre del gorro naranja (0:53–0:57). Ahora sale la dueña de la tienda guardando una prenda: es el mismo vídeo de Pexels (7680430, desde 5,32 s), recortado a `1504:846:0:60` para que él no se vea (`duena.mp4`). Se rehace solo el trozo 1 (fotogramas 1091–2215) y se une en el Mac con `-f segment -segment_frames` y `concat` con `duration` en cada trozo; sin esa línea, el vídeo se retrasa 0,08 s respecto a la voz.
   - **Cambio de las 22:30:** fuera el surf del final (10:08–10:13). En la despedida sale él hasta el final, con un corte de zoom en 608,64 s (`monta.py`). Solo cambia el trozo 13 (fotogramas 14317–15425).
+
+## Reels animados de Instagram · 404 Growth (22/12/2026)
+
+- Cuenta nueva de empresa: vídeos verticales de 30–60 s hechos solo con código, sin IA de imagen ni de vídeo. Embudo: comentar la palabra del final o ir a la bio (VSL y reserva). Chris quiere hasta 4 al día.
+- Su referencia es un vídeo de @robles.ia (3D en tiempo real: objeto reconocible por plano, la cifra dentro de la escena y reflejada en el charco, una frase corta arriba). La primera prueba (muñeco delante de una fachada) le pareció poco: «mucho más cinematográfico».
+- Motor en `instagram/cine/`: three.js en Chromium sin tarjeta gráfica. `tex.py` hace las texturas, `src.js` la calle, el interior, la clienta y la cámara, `cap.js` saca los fotogramas, `run.sh` los tres planos y `snd.py` el sonido (sintetizado).
+  - Cada fotograma suma 4 tomas con la luz, el tiempo y el encuadre algo movidos (sombras suaves, desenfoque de movimiento); después, desenfoque de objetivo, brillo, color y grano.
+  - Se dibuja a 810×1440 y se amplía a 1080×1920 con el texto nítido encima, a 24 fps: unos 3,8 s por fotograma (20 min para 13 s; 45 s serían unos 70 min).
+  - Instalar antes: `npm i three@0.170.0 esbuild playwright-core`, `npx esbuild src.js --bundle --outfile=b.js` y servir la carpeta en el puerto 8123.
+- Seña de la marca: el paraguas lima. El personaje parecido a Chris está por hacer.
+
