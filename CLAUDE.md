@@ -1704,3 +1704,4 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
   - `capg.js all` saca los fotogramas, `compg.py <n,n…>` los monta sobre su vídeo;
   - los trozos del original se sacan en el Mac (`404growth-subir/amancio/seg/`). La agenda sale de `book.html` en local (`bk.js`), sin enviar ninguna reserva.
 - Letra Inter: el Playwright del Mac no estaba disponible. Al pasar de RGB a vídeo, `flags=accurate_rnd+full_chroma_int`; sin eso, el blanco sale verdoso.
+- **Escenas de monigotes con Apimart (22/12/2026):** 16 imágenes en `youtube/amancio/escenas/` (`esc16.py`: textos y movimiento de cada una), en blanco y negro para que casen con los gráficos, con fotogramas de `~/Contenidos/VSL 404 Def.mov` en gris como referencia. Nano Banana Pro a 2K costó 0,02 $ por imagen (0,48 $ con las repetidas). El vídeo (Hailuo 2.3 Fast) se hace solo cuando Chris apruebe las imágenes.
