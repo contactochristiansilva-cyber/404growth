@@ -16,15 +16,20 @@ def musica(i):
     ok=np.where(db>-13)[0];s0,s1=ok[0]*h,ok[-1]*h
     y=librosa.resample(x.mean(1),orig_sr=SR,target_sr=22050);_,bt=librosa.beat.beat_track(y=y,sr=22050,units='time')
     C=librosa.feature.chroma_cens(y=y,sr=22050,hop_length=512);O=librosa.onset.onset_strength(y=y,sr=22050,hop_length=512);O=(O-O.mean())/O.std();M=librosa.power_to_db(librosa.feature.melspectrogram(y=y,sr=22050,hop_length=512,n_mels=40));fr=lambda t:int(t*22050/512);W=fr(8)
-    A=[b for b in bt if s0/SR+4<=b<=s0/SR+75];B=[b for b in bt if s1/SR-75<=b<=s1/SR-9];best=None
-    for a in A:
-        ca,oa,ma=C[:,fr(a):fr(a)+W],O[fr(a):fr(a)+W],M[:,fr(a):fr(a)+W]
-        for b in B:
-            if b-a<60:continue
-            cb,ob,mb=C[:,fr(b):fr(b)+W],O[fr(b):fr(b)+W],M[:,fr(b):fr(b)+W]
-            if cb.shape!=ca.shape:continue
-            v=(ca*cb).sum(0).mean()*2+(oa*ob).mean()-np.abs(ma-mb).mean()/12
-            if best is None or v>best[0]:best=(v,a,b)
+    # enlace: lo que suena justo antes de b tiene que parecerse a lo que sigue tras a (timbre, nivel y armonía) y caer en el mismo pulso del compás
+    w=fr(5);bt=np.array([b for b in bt if s0/SR+6<=b<=s1/SR-9]);best=None
+    for ia,a in enumerate(bt):
+        for ib in range(ia+4,len(bt),4):
+            b=bt[ib]
+            if b-a<85:continue
+            fa,fb=fr(a),fr(b)
+            A1,B0,B1=M[:,fa:fa+w],M[:,fb-w:fb],M[:,fb:fb+W]
+            if B1.shape[1]<W:continue
+            tim=np.abs(A1.mean(1)-B0.mean(1)).mean();niv=abs(A1.mean()-B0.mean());cont=np.abs(M[:,fa:fa+W]-B1).mean()
+            arm=(C[:,fa:fa+W]*C[:,fb:fb+W]).sum(0).mean();rit=(O[fa:fa+W]*O[fb:fb+W]).mean()
+            v=2*arm+rit*.6-tim/2.5-niv/3-cont/12+(b-a)/400
+            if best is None or v>best[0]:best=(v,a,b);inf=(tim,niv,arm)
+    print('timbre/nivel/armonía',np.round(inf,2))
     v,a,b=best;a,b=int(a*SR),int(b*SR);X=int(3*SR);t=np.linspace(0,np.pi/2,X)[:,None];o=x[s0:b+X].copy()
     while len(o)<int((DUR+6)*SR):   # cruce de igual potencia de 3 s en el mismo punto del compás
         n=x[a:b+X].copy();o[-X:]=o[-X:]*np.cos(t)+n[:X]*np.sin(t);o=np.concatenate([o,n[X:]])
