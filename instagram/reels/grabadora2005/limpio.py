@@ -51,10 +51,16 @@ def frame(im,i):
     yc[...,0]=Y+RU[j]*ru+LI[(i//2)%12]*li;q=np.clip((cv2.GaussianBlur(yc[...,0],(0,0),2)-150)/80,0,1)[...,None]*(1. if L=='webcam' else .25);cr=yc[...,1:]-128;k=17. if L=='webcam' else 40.;r=np.maximum(cr[...,0],.01);r=k*np.tanh(r/k)/r;cr*=np.stack([r,r**1.15],-1);yc[...,1:]=128+cr*sat*(1-.80*q)+q*f32([0,1])*(L=='webcam')+RC[(i//3*5)%12]*rc
     o=cv2.cvtColor(np.clip(yc,0,255).astype(np.uint8),cv2.COLOR_YCrCb2RGB);o=cv2.resize(o,(OW,OH),interpolation=cv2.INTER_CUBIC).astype(f32)
     o*=(1-(.20 if L=='webcam' else .26)*np.clip(xx**2*.7+yy**2*.5,0,1.2))[...,None]
+  if CARA: o=CARA.st(o,i)
   if OSC: o=255*np.power(np.clip(o,0,255)/255,1+.55*OSC)*(1-.24*OSC)*(1-.22*OSC*np.clip(xx**2*.8+yy**2*.6,0,1.2))[...,None]   # menos luz: antes de la palabra, que se queda igual de blanca
   w=word(i)
   if w: o=o*(1-(.12 if L=='bn' else .42)*SOM[w][...,None]);m=ROT[w][...,None];o=o*(1-m)+250*m
   z=np.zeros((1920,1080,3),np.uint8);z[Y0:Y0+OH]=np.clip(o,0,255);return z
+CARA=None
+if C.get('cara'):                                                                 # cara tapada (cara.py); la voz mueve algunos efectos
+  from cara import Cara
+  v=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',C['audio'],'-ss',str(A),'-t',str(n/FPS),'-ac','1','-ar','48000','-f','f32le','-'],capture_output=True).stdout,f32);v=np.pad(v,(0,max(0,n*1920-len(v))))[:n*1920].reshape(n,1920)
+  e=np.sqrt((v**2).mean(1));e=np.clip(e/np.percentile(e,92),0,1);e=np.convolve(np.pad(e,1,'edge'),[.25,.5,.25],'valid').astype(f32);CARA=Cara(C['cara'],C['pista'],round(A*FPS),n,C['recorte'],e,OW,OH)
 def rd(a,d): return subprocess.Popen(['ffmpeg','-v','error','-ss',str(a),'-i',C['video'],'-t',str(d),'-vf','format=rgb24','-f','rawvideo','-'],stdout=subprocess.PIPE)
 NB=SW*SH*3;leer=lambda p:np.frombuffer(p.stdout.read(NB),np.uint8).reshape(SH,SW,3);b=C['salida']
 if stills:
