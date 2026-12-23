@@ -1,0 +1,19 @@
+import {ready,engine,ss,io,eo,cl,mix,T,bag,plaster,G,box,me} from './film.js';import {SH,DATA,S0,W as WT,FOTO} from './campana.js';
+const DUR=46.0;
+/* subtítulos: una línea, palabras justas, entran con un fundido */
+const SUB=[[0,'En esta oficina'],[0,'sonaba una campana'],[0,'cada vez que'],[0,'vendían un libro.'],[1,'Y todos se levantaban,'],[1,'a ver si conocían'],[1,'al comprador.'],[2,'A las pocas semanas'],[2,'sonaba tanto,'],[2,'que tuvieron'],[2,'que apagarla.'],[3,'Aquella oficina'],[3,'era Amazon.'],[4,'Tu tienda también'],[4,'tiene una campana:'],[4,'la de la puerta.'],[5,'Pero solo suena'],[5,'si alguien pasa'],[5,'por tu calle.'],[6,'Y a las ocho,'],[6,'se calla.'],[7,'Una tienda online'],[7,'es otra campana.'],[8,'Suena un domingo.'],[9,'Suena de noche.'],[10,'Suena mientras cenas.'],[11,'Empieza por'],[11,'un solo producto:'],[11,'el que mejor se vende.'],[12,'Enséñalo cada día'],[12,'en tus historias,'],[12,'con el enlace'],[12,'para comprarlo.'],[13,'Comenta TIENDA,'],[13,'y te enseño'],[13,'cómo sería la tuya.']];
+const L=[];{let s=-1,k=0;for(const[i,x]of SUB){if(i!=s){s=i;k=0}L.push({s:i,t:DATA.s[i].w[k][1],x});k+=x.split(' ').length}L.forEach((a,i)=>a.e=Math.min(L[i+1]?L[i+1].t:99,L[i+1]&&L[i+1].s==a.s?99:DATA.s[a.s].t1+.22))}
+export const LINES=L;
+async function init({W=1080,FPS=24,parent}={}){await ready();const E=engine({W,FPS,parent});
+ // foto del bolso para la historia, hecha con el mismo motor
+ const k=SH.find(s=>s.id=='K');const at=(id,t,f,ns)=>{const s=SH.find(z=>z.id==id);return E.draw(id,s.b,t,f,ns)};
+ E.draw('K',k.b,2.2,1,W>700?64:6);const c=document.createElement('canvas');c.width=900;c.height=1880;const sw=E.H*900/1880;c.getContext('2d').drawImage(E.cn,(E.W-sw)/2,0,sw,E.H,0,0,900,1880);FOTO.c=c;
+ const q=(t)=>{let i=0;while(i<SH.length-1&&t>=SH[i+1].t0-1e-4)i++;return i};
+ function draw(t,ns,sub=1){const i=q(t),s=SH[i],f=Math.round(t*FPS);for(const id in E.live)if(id!=s.id)E.drop(id);E.draw(s.id,s.b,t-s.t0,f,ns);const x=E.cx,z=E.W/1080;x.save();
+  // aperturas y cierres en negro (muy cortos)
+  const bk=ss(DUR-.5,DUR-.05,t);if(bk>0){x.globalAlpha=bk;x.fillStyle='#050706';x.fillRect(0,0,E.W,E.H);x.globalAlpha=1}
+  if(s.id=='M'){const k0=WT(13,'tienda'),a=ss(k0-.1,k0+.35,t)*(1-bk);x.globalAlpha=a;x.textAlign='center';x.fillStyle='#fff';x.shadowColor='rgba(10,16,12,.35)';x.shadowBlur=30*z;x.font=`500 ${50*z}px DM`;x.fillText('Comenta',E.W/2,300*z);x.font=`600 ${190*z}px DS`;x.letterSpacing=`${-5*z}px`;x.fillText('TIENDA',E.W/2-2*z,472*z+(1-eo(k0-.1,k0+.6,t))*26*z);x.letterSpacing='0px';x.shadowBlur=0;x.globalAlpha=1}
+  if(sub){const c=L.find(c=>c.x!='Comenta TIENDA,'&&t>=c.t-.06&&t<c.e-.02);if(c){const a=Math.min(cl((t-c.t+.06)/.12),cl((c.e-t)/.1))*(1-bk);x.globalAlpha=a;x.font=`500 ${60*z}px DM`;x.letterSpacing=`${-.6*z}px`;x.textAlign='center';x.fillStyle='#fff';x.shadowColor='rgba(0,0,0,.42)';x.shadowBlur=34*z;x.shadowOffsetY=2*z;x.fillText(c.x,E.W/2,1500*z);x.shadowBlur=9*z;x.fillText(c.x,E.W/2,1500*z)}}x.restore()}
+ return{draw,at,DUR,SH,FPS,cn:E.cn,W:E.W,H:E.H,E}}
+const enc=async(K,{a=0,b=K.DUR,ns=64,br=22e6,onP}={})=>{const N0=Math.round(a*K.FPS),N=Math.round(b*K.FPS),out=[];let err=null;const E=new VideoEncoder({output:c=>{const u=new Uint8Array(c.byteLength);c.copyTo(u);out.push(u)},error:e=>err=e});E.configure({codec:'avc1.640033',width:K.W,height:K.H,bitrate:br,framerate:K.FPS,avc:{format:'annexb'},latencyMode:'quality',bitrateMode:'variable'});const mc=new MessageChannel(),tick=()=>new Promise(r=>{mc.port1.onmessage=r;mc.port2.postMessage(0)});for(let i=N0;i<N;i++){K.draw(i/K.FPS,ns);const f=new VideoFrame(K.cn,{timestamp:Math.round((i-N0)*1e6/K.FPS),duration:Math.round(1e6/K.FPS)});E.encode(f,{keyFrame:(i-N0)%K.FPS==0});f.close();while(E.encodeQueueSize>3)await tick();await tick();if(err)throw err;onP&&onP(i+1,N)}await E.flush();E.close();return new Blob(out)};
+window.FILM={init,enc,LINES:L};

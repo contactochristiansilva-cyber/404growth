@@ -1,0 +1,527 @@
+{
+"dur": 46.641,
+"s": [
+{
+"t0": 0.25,
+"t1": 4.499,
+"txt": "En esta oficina sonaba una campana cada vez que vendían un libro.",
+"w": [
+[
+"en",
+0.25
+],
+[
+"esta",
+0.32
+],
+[
+"oficina",
+0.64
+],
+[
+"sonaba",
+1.36
+],
+[
+"una",
+1.92
+],
+[
+"campana",
+2.24
+],
+[
+"cada",
+2.8
+],
+[
+"vez",
+3.04
+],
+[
+"que",
+3.2
+],
+[
+"vendían",
+3.44
+],
+[
+"un",
+4.0
+],
+[
+"libro",
+4.16
+]
+]
+},
+{
+"t0": 4.879,
+"t1": 8.559,
+"txt": "Y todos se levantaban, a ver si conocían al comprador.",
+"w": [
+[
+"y",
+4.88
+],
+[
+"todos",
+5.11
+],
+[
+"se",
+5.35
+],
+[
+"levantaban",
+5.59
+],
+[
+"a",
+6.55
+],
+[
+"ver",
+6.71
+],
+[
+"si",
+6.95
+],
+[
+"conocían",
+7.19
+],
+[
+"al",
+7.75
+],
+[
+"comprador",
+7.99
+]
+]
+},
+{
+"t0": 9.059,
+"t1": 13.018,
+"txt": "A las pocas semanas sonaba tanto, que tuvieron que apagarla.",
+"w": [
+[
+"a",
+9.06
+],
+[
+"las",
+9.21
+],
+[
+"pocas",
+9.45
+],
+[
+"semanas",
+9.77
+],
+[
+"sonaba",
+10.25
+],
+[
+"tanto",
+10.89
+],
+[
+"que",
+11.37
+],
+[
+"tuvieron",
+11.53
+],
+[
+"que",
+12.01
+],
+[
+"apagarla",
+12.25
+]
+]
+},
+{
+"t0": 13.768,
+"t1": 15.347,
+"txt": "Aquella oficina era Amazon.",
+"w": [
+[
+"aquella",
+13.77
+],
+[
+"oficina",
+14.08
+],
+[
+"era",
+14.64
+],
+[
+"amazon",
+14.8
+]
+]
+},
+{
+"t0": 16.197,
+"t1": 19.677,
+"txt": "Tu tienda también tiene una campana: la de la puerta.",
+"w": [
+[
+"tu",
+16.2
+],
+[
+"tienda",
+16.35
+],
+[
+"también",
+16.83
+],
+[
+"tiene",
+17.15
+],
+[
+"una",
+17.47
+],
+[
+"campana",
+17.71
+],
+[
+"la",
+18.59
+],
+[
+"de",
+18.83
+],
+[
+"la",
+18.99
+],
+[
+"puerta",
+19.15
+]
+]
+},
+{
+"t0": 20.077,
+"t1": 22.876,
+"txt": "Pero solo suena si alguien pasa por tu calle.",
+"w": [
+[
+"pero",
+20.08
+],
+[
+"solo",
+20.39
+],
+[
+"suena",
+20.63
+],
+[
+"si",
+21.19
+],
+[
+"alguien",
+21.35
+],
+[
+"pasa",
+21.75
+],
+[
+"por",
+22.07
+],
+[
+"tu",
+22.31
+],
+[
+"calle",
+22.55
+]
+]
+},
+{
+"t0": 23.276,
+"t1": 24.486,
+"txt": "Y a las ocho, se calla.",
+"w": [
+[
+"y",
+23.28
+],
+[
+"a",
+23.35
+],
+[
+"las",
+23.43
+],
+[
+"ocho",
+23.67
+],
+[
+"se",
+23.99
+],
+[
+"calla",
+24.23
+]
+]
+},
+{
+"t0": 25.336,
+"t1": 27.355,
+"txt": "Una tienda online es otra campana.",
+"w": [
+[
+"una",
+25.34
+],
+[
+"tienda",
+25.57
+],
+[
+"online",
+25.89
+],
+[
+"es",
+26.29
+],
+[
+"otra",
+26.53
+],
+[
+"campana",
+26.85
+]
+]
+},
+{
+"t0": 27.805,
+"t1": 28.744,
+"txt": "Suena un domingo.",
+"w": [
+[
+"suena",
+27.8
+],
+[
+"un",
+28.11
+],
+[
+"domingo",
+28.35
+]
+]
+},
+{
+"t0": 29.094,
+"t1": 30.044,
+"txt": "Suena de noche.",
+"w": [
+[
+"suena",
+29.09
+],
+[
+"de",
+29.48
+],
+[
+"noche",
+29.8
+]
+]
+},
+{
+"t0": 30.394,
+"t1": 31.663,
+"txt": "Suena mientras cenas.",
+"w": [
+[
+"suena",
+30.39
+],
+[
+"mientras",
+30.78
+],
+[
+"cenas",
+31.18
+]
+]
+},
+{
+"t0": 32.363,
+"t1": 35.682,
+"txt": "Empieza por un solo producto: el que mejor se vende.",
+"w": [
+[
+"empieza",
+32.36
+],
+[
+"por",
+32.91
+],
+[
+"un",
+33.07
+],
+[
+"solo",
+33.31
+],
+[
+"producto",
+33.63
+],
+[
+"el",
+34.35
+],
+[
+"que",
+34.51
+],
+[
+"mejor",
+34.75
+],
+[
+"se",
+35.07
+],
+[
+"vende",
+35.31
+]
+]
+},
+{
+"t0": 36.082,
+"t1": 40.682,
+"txt": "Enséñalo cada día en tus historias, con el enlace para comprarlo.",
+"w": [
+[
+"enséñalo",
+36.08
+],
+[
+"cada",
+36.87
+],
+[
+"día",
+37.11
+],
+[
+"en",
+37.43
+],
+[
+"tus",
+37.67
+],
+[
+"historias",
+37.91
+],
+[
+"con",
+38.63
+],
+[
+"el",
+38.87
+],
+[
+"enlace",
+39.11
+],
+[
+"para",
+39.75
+],
+[
+"comprarlo",
+39.99
+]
+]
+},
+{
+"t0": 41.332,
+"t1": 44.441,
+"txt": "Comenta tienda, y te enseño cómo sería la tuya.",
+"w": [
+[
+"comenta",
+41.33
+],
+[
+"tienda",
+41.96
+],
+[
+"y",
+42.44
+],
+[
+"te",
+42.6
+],
+[
+"enseño",
+42.76
+],
+[
+"cómo",
+43.24
+],
+[
+"sería",
+43.56
+],
+[
+"la",
+43.88
+],
+[
+"tuya",
+44.12
+]
+]
+}
+]
+}
