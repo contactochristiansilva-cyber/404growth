@@ -1,11 +1,11 @@
 # Reel 4:3 limpio: python3 limpio.py <config.py> [segundos para fotos fijas…]
 # Plano fijo, sin cortes, zoom, fecha ni título. Solo el acabado de imagen (webcam | apagado | bn), la voz de avion.py
-# (con oscuro=0…2 se baja la luz) y los subtítulos: una palabra cada vez, pequeña, siempre en el mismo sitio a la izquierda. Tiempos del clip original.
+# (oscuro=0…2 baja la luz; con apagado, .9 si no se dice otra cosa) y los subtítulos: una palabra cada vez, pequeña, siempre en el mismo sitio a la izquierda. Tiempos del clip original.
 import sys,os,json,subprocess,numpy as np,cv2,runpy
 from PIL import Image,ImageDraw,ImageFont
 C=runpy.run_path(sys.argv[1]);stills=[float(x) for x in sys.argv[2:]];AQ=os.path.dirname(os.path.abspath(__file__))
 L=C['acabado'];SW,SH=C['medida'];A,B=C['tramo'];FPS=25;OW,OH,Y0=1080,810,555;x0,y0,cw,ch=C['recorte'];n=round((B-A)*FPS)
-f32=np.float32;rng=np.random.default_rng(5);PX,PY=144,C.get('py',.545);OSC=C.get('oscuro',0.)
+f32=np.float32;rng=np.random.default_rng(5);PX,PY=144,C.get('py',.545);OSC=C.get('oscuro',.9 if L=='apagado' else 0.)
 F=ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf',40)
 W=json.load(open(os.path.join(os.path.dirname(sys.argv[1]),C['palabras'])))
 fr=[]
