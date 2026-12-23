@@ -1,4 +1,5 @@
 # Voz por la megafonía del avión, con su tono natural: python3 avion.py entrada.wav salida.wav
+# PREDETERMINADA (Chris, 23/12/2026): no cambiar los valores.
 import sys,numpy as np,soundfile as sf
 from scipy import signal
 a,sr=sf.read(sys.argv[1]);a=a if a.ndim==1 else a.mean(1);n=len(a);rng=np.random.default_rng(4)
