@@ -24,3 +24,7 @@ así también sirve para comprobar que los avisos llegan. En Flow `getProductDat
 Cuenta: tamaño normal = ml × cantidad; decant 5 ml (`Perfume: Nº X`, variante = línea) = 5 ml;
 packs Dúo/Trío (`Perfume 1..3`, variante = tamaño) = tamaño por perfume. Los decants de regalo (3 ml) no cuentan.
 Las cancelaciones y devoluciones no devuelven ml.
+
+Ojo al editar «Run code»: el código pegado solo se guarda al sacar el cursor del editor; después, «Aplicar cambios» y comprobar
+la siguiente ejecución. El 14/12/2026 se guardaron las salidas pero no el código y el flujo falló hasta el 23/12.
+`asunto` y `texto` nunca van vacíos («Sin aviso»).

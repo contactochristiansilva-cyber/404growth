@@ -56,8 +56,8 @@ export default function main(input) {
     const bajo = antes >= AVISO && queda < AVISO;
     const pedido = (input.order && input.order.name) || 'un pedido';
     const nom = pr.title + ' (' + pr.productType + ')';
-    let asunto = '';
-    let texto = '';
+    let asunto = 'Sin aviso';
+    let texto = 'Sin aviso';
     if (agotado) {
       asunto = 'Agotado: ' + nom + ' · 0 ml';
       texto =
