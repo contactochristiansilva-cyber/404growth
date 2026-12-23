@@ -1,11 +1,11 @@
 # Reel 4:3 limpio: python3 limpio.py <config.py> [segundos para fotos fijas…]
 # Plano fijo, sin cortes, zoom, fecha ni título. Solo el acabado de imagen (webcam | apagado | bn), la voz de avion.py
-# y los subtítulos: una palabra cada vez, pequeña, siempre en el mismo sitio a la izquierda. Tiempos del clip original.
+# (con oscuro=0…2 se baja la luz) y los subtítulos: una palabra cada vez, pequeña, siempre en el mismo sitio a la izquierda. Tiempos del clip original.
 import sys,os,json,subprocess,numpy as np,cv2,runpy
 from PIL import Image,ImageDraw,ImageFont
 C=runpy.run_path(sys.argv[1]);stills=[float(x) for x in sys.argv[2:]];AQ=os.path.dirname(os.path.abspath(__file__))
 L=C['acabado'];SW,SH=C['medida'];A,B=C['tramo'];FPS=25;OW,OH,Y0=1080,810,555;x0,y0,cw,ch=C['recorte'];n=round((B-A)*FPS)
-f32=np.float32;rng=np.random.default_rng(5);PX,PY=144,C.get('py',.545)
+f32=np.float32;rng=np.random.default_rng(5);PX,PY=144,C.get('py',.545);OSC=C.get('oscuro',0.)
 F=ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf',40)
 W=json.load(open(os.path.join(os.path.dirname(sys.argv[1]),C['palabras'])))
 fr=[]
@@ -51,6 +51,7 @@ def frame(im,i):
     yc[...,0]=Y+RU[j]*ru+LI[(i//2)%12]*li;q=np.clip((cv2.GaussianBlur(yc[...,0],(0,0),2)-150)/80,0,1)[...,None]*(1. if L=='webcam' else .25);cr=yc[...,1:]-128;k=17. if L=='webcam' else 40.;r=np.maximum(cr[...,0],.01);r=k*np.tanh(r/k)/r;cr*=np.stack([r,r**1.15],-1);yc[...,1:]=128+cr*sat*(1-.80*q)+q*f32([0,1])*(L=='webcam')+RC[(i//3*5)%12]*rc
     o=cv2.cvtColor(np.clip(yc,0,255).astype(np.uint8),cv2.COLOR_YCrCb2RGB);o=cv2.resize(o,(OW,OH),interpolation=cv2.INTER_CUBIC).astype(f32)
     o*=(1-(.20 if L=='webcam' else .26)*np.clip(xx**2*.7+yy**2*.5,0,1.2))[...,None]
+  if OSC: o=255*np.power(np.clip(o,0,255)/255,1+.55*OSC)*(1-.24*OSC)*(1-.22*OSC*np.clip(xx**2*.8+yy**2*.6,0,1.2))[...,None]   # menos luz: antes de la palabra, que se queda igual de blanca
   w=word(i)
   if w: o=o*(1-(.12 if L=='bn' else .42)*SOM[w][...,None]);m=ROT[w][...,None];o=o*(1-m)+250*m
   z=np.zeros((1920,1080,3),np.uint8);z[Y0:Y0+OH]=np.clip(o,0,255);return z
