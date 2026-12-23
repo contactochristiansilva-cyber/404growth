@@ -1736,3 +1736,10 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
 - **Motor** (`film.js`): three.js con acumulación (cada fotograma es la media de 56 muestras: profundidad de campo, desenfoque de movimiento a 180°, sombras suaves y luz de cielo), reflejos en mesas y suelos, y gradación con halo y grano. `campana.js` son los planos, anclados a las palabras de `voz.json`; `main.js`, los subtítulos (Inter, una línea) y el codificador. 24 fps.
 - **Render en la gráfica del Mac** (5 min a 1080×1920): `build.sh` (necesita `node_modules` con three@0.170.0, esbuild, opentype.js y playwright-core, y las fuentes Inter reducidas con `pyftsubset`) → pestaña de example.com con un `<input type=file>` propio → `file_upload` de `b.js` → `K=await FILM.init({W:1080})` y `FILM.enc(K,{ns:56,br:24e6})` → enlace y **clic real** (Chrome bloquea sin avisar la segunda descarga automática de una página) → comprobar el archivo en Descargas antes de cerrar la pestaña → `device_stage_files` y ffmpeg con `mix.wav`. Antes, `still.js all 270 8 <nombre>` saca aquí un fotograma de cada plano.
 - Los finales van a `~/Contenidos/Reels 404 Growth/`. Sin disparos de cámara ni «whoosh».
+
+## Efecto «grabadora de 2005» para sus reels (23/12/2026)
+
+- Chris mandó como referencia un reel de @jacob.scruggmp4 (voz grave y de micro barato, vídeo oscuro en una franja 4:3 sobre negro) y pidió su voz así y el vídeo como grabado con una cámara de 2005. Fuentes en `instagram/reels/grabadora2005/`; pendiente de que elija entre las dos pruebas:
+  - **A, de día:** cámara doméstica (720×576, códec DV real, color corrido, blancos quemados, halo en los bordes, fecha «23 DIC 2005») y voz 3 semitonos más grave.
+  - **B, de noche:** visión nocturna gris lavanda, como la referencia, y voz 6 semitonos más grave.
+- `voz.py entrada.wav salida.wav <semitonos> [nota 0-1]` (tono, corte 230–4300 Hz, compresión, saturación, soplido y una nota grave sintetizada; con 0, sin nota). `img.py dia|noche [segundo]` y `monta.py` (título, subtítulos de una línea). El recorte de `img.py` va a mano para cada vídeo.
