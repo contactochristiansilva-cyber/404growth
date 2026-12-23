@@ -43,9 +43,9 @@ def bn(im):           # captura 3: blanco y negro nítido, fondo oscuro; la luz 
   g*=1-.30*np.clip((xx-.02)/.16,0,1)*np.clip(m*1.2,0,1)                                              # luz de lado: un lado de la cara en sombra
   g=np.interp(np.clip(g,0,255),[0,6,20,45,80,115,150,200,255],[0,2,16,43,84,136,186,232,250]).astype(f32);g=g+.9*(g-cv2.GaussianBlur(g,(0,0),1.4))+.25*(g-cv2.GaussianBlur(g,(0,0),14))
   return np.stack([g,g*.975,g*1.0],-1)
-FUN=C.get('fundido',[])                                                             # si el clip ya empieza con fundido: ganancia de los primeros fotogramas
+FI,FO=C.get('fundido',([],[]));LUZ={**{k:g for k,g in enumerate(FI)},**{n-len(FO)+k:g for k,g in enumerate(FO)}}   # fundidos que ya trae el clip (luz de cada fotograma): se respetan, también la palabra
 def frame(im,i):
-  if 0<=i<len(FUN): im=cv2.convertScaleAbs(im,alpha=FUN[i])
+  g=LUZ.get(i,1.);im=cv2.convertScaleAbs(im,alpha=1/g) if .1<g<1 else im
   im=cv2.warpAffine(im,f32([[1,0,-x0],[0,1,-y0]]),(cw,ch),flags=cv2.INTER_NEAREST)
   if L=='bn': o=bn(im)
   else:
@@ -57,6 +57,7 @@ def frame(im,i):
   if OSC: o=255*np.power(np.clip(o,0,255)/255,1+.55*OSC)*(1-.24*OSC)*(1-.22*OSC*np.clip(xx**2*.8+yy**2*.6,0,1.2))[...,None]   # menos luz: antes de la palabra, que se queda igual de blanca
   w=word(i)
   if w: o=o*(1-(.12 if L=='bn' else .42)*SOM[w][...,None]);m=ROT[w][...,None];o=o*(1-m)+250*m
+  o=o*g
   z=np.zeros((1920,1080,3),np.uint8);z[Y0:Y0+OH]=np.clip(o,0,255);return z
 CARA=None
 if C.get('cara'):                                                                 # cara tapada (cara.py); la voz mueve algunos efectos
@@ -69,7 +70,7 @@ if stills:
   for t in stills: cv2.imwrite(f'{b}_{t}.png',frame(leer(rd(t,.04)),round((t-A)*FPS))[...,::-1])
   sys.exit()
 END=n/FPS;subprocess.run(['ffmpeg','-v','error','-y','-i',C['audio'],'-ss',str(A),'-t',str(END),'-ac','1','-ar','48000',b+'.o.wav'],check=True)
-subprocess.run([sys.executable,AQ+'/avion.py',b+'.o.wav',b+'.voz.wav'],check=True)
+subprocess.run([sys.executable,AQ+'/avion.py',b+'.o.wav',b+'.voz.wav',str(C.get('distorsion',1))],check=True)
 wr=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','25','-i','-','-i',b+'.voz.wav','-vf','scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p','-af',f'afade=t=in:d=0.02,afade=t=out:st={END-.06:.2f}:d=0.06','-c:v','libx264','-preset','medium','-crf','16','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','192k','-movflags','+faststart',b+'.mp4'],stdin=subprocess.PIPE)
 p=rd(A,B-A+.2)
 for i in range(n): wr.stdin.write(frame(leer(p),i).tobytes())

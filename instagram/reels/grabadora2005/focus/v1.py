@@ -1,1 +1,1 @@
-video='v.mov';audio='a.wav';palabras='w1.json';salida='Video 1 focus';tramo=(.16,60.68);acabado='apagado';medida=(1920,1080);recorte=(275,105,1296,972);oscuro=0.9;fundido=[1.5,1.2]
+video='v.mov';audio='a.wav';palabras='w1.json';salida='Video 1 completo';tramo=(0,60.92);acabado='apagado';medida=(1920,1080);recorte=(275,105,1296,972);oscuro=0.9;distorsion=.6;fundido=([0,.166,.333,.5,.666,.833],[.833,.666,.5,.333,.166,0])
