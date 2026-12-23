@@ -34,7 +34,7 @@ la siguiente ejecución. El 14/12/2026 se guardaron las salidas pero no el códi
   contactochristiansilva@gmail.com con el flujo y el enlace a la ejecución. Shopify avisa una vez por versión del flujo cada 7 días.
 - Creada el 23/12 (`trig_01DKiFrygoSkemu1TmB5LubF`): tarea programada de Claude «Intenso: revisar que los pedidos descuentan los ml», cada día a las 8:43 (Madrid), solo lectura:
   compara cada pedido con `custom.ml_stock` (`updatedAt` y cantidades = floor(ml/tamaño)) y busca cambios de cantidades a mano.
-- Los pedidos #1029–#1052 no se descuentan (Chris, 23/12: «no restes nada»). El Nº 222 quedó en 500 ml (16/10/5/1).
+- Los pedidos #1029–#1052 no se descuentan (Chris, 23/12: «no restes nada»). El Nº 222 quedó en 5.000 ml (166/100/50/10): Chris, 23/12 a las 19:03. El resto, como estaba (también el Nº 167 y el Nº 7008). Puede haber perfumes con más de 500 ml: el código del flujo no tiene tope.
 
 ## Correo de los lunes (cambiado el 23/12/2026, sustituye al «por debajo del 30 %»)
 - Flujo «Stock: correo de los lunes con los perfumes que menos tienen (11:00)»: consulta `metafields.custom.ml_stock:<=350 AND status:active`
