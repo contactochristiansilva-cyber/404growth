@@ -32,6 +32,6 @@ la siguiente ejecución. El 14/12/2026 se guardaron las salidas pero no el códi
 ## Protección desde el 23/12/2026
 - Flujo «AVISO: ha fallado un flujo (stock u otro)» (activador «Se produjo un error en el flujo de trabajo»): correo interno a
   contactochristiansilva@gmail.com con el flujo y el enlace a la ejecución. Shopify avisa una vez por versión del flujo cada 7 días.
-- Tarea programada de Claude «Intenso: revisar que los pedidos descuentan los ml», cada día a las 8:43 (Madrid), solo lectura:
+- PENDIENTE (sin crear, falta el sí de Chris): tarea programada de Claude «Intenso: revisar que los pedidos descuentan los ml», cada día a las 8:43 (Madrid), solo lectura:
   compara cada pedido con `custom.ml_stock` (`updatedAt` y cantidades = floor(ml/tamaño)) y busca cambios de cantidades a mano.
 - Los pedidos #1029–#1052 no se descuentan (Chris, 23/12: «no restes nada»). El Nº 222 quedó en 500 ml (16/10/5/1).
