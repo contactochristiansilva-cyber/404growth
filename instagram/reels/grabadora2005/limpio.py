@@ -43,7 +43,9 @@ def bn(im):           # captura 3: blanco y negro nítido, fondo oscuro; la luz 
   g*=1-.30*np.clip((xx-.02)/.16,0,1)*np.clip(m*1.2,0,1)                                              # luz de lado: un lado de la cara en sombra
   g=np.interp(np.clip(g,0,255),[0,6,20,45,80,115,150,200,255],[0,2,16,43,84,136,186,232,250]).astype(f32);g=g+.9*(g-cv2.GaussianBlur(g,(0,0),1.4))+.25*(g-cv2.GaussianBlur(g,(0,0),14))
   return np.stack([g,g*.975,g*1.0],-1)
+FUN=C.get('fundido',[])                                                             # si el clip ya empieza con fundido: ganancia de los primeros fotogramas
 def frame(im,i):
+  if 0<=i<len(FUN): im=cv2.convertScaleAbs(im,alpha=FUN[i])
   im=cv2.warpAffine(im,f32([[1,0,-x0],[0,1,-y0]]),(cw,ch),flags=cv2.INTER_NEAREST)
   if L=='bn': o=bn(im)
   else:
