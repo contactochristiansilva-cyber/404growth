@@ -1,5 +1,5 @@
 """Tapa la cara con un efecto. Lo usa limpio.py con cara='<estilo>' y pista='<json>' (puntos de MediaPipe Face Mesh por fotograma del clip, ver sigue_cara.py).
-Estilos: numeros | barras | cristal | voz | deshace | luces | garabato. Trabaja sobre la franja 1080x810, antes de bajar la luz y de poner la palabra."""
+Estilos: numeros | barras | cristal | voz | deshace | luces | garabato; discretos y sin ningún rasgo: sombra | lisa | desenfoque | pixelfino | cinta | grano. Trabaja sobre la franja 1080x810, antes de bajar la luz y de poner la palabra."""
 import json,numpy as np,cv2
 from PIL import Image,ImageDraw,ImageFont
 f32=np.float32
@@ -81,3 +81,24 @@ class Cara:
       n=300;t=np.linspace(0,1,n);v=np.array([17,13,15][tr]);an=[.35,-.5,1.45][tr]+r.normal(0,.05);y=(t*2-1);x=np.sign(np.sin(t*np.pi*v*2))*np.abs(np.sin(t*np.pi*v*2))**.8*np.sqrt(np.clip(1.04-y**2,0,1));x=x+np.interp(t,np.linspace(0,1,40),r.normal(0,.07,40));y=y+np.interp(t,np.linspace(0,1,40),r.normal(0,.04,40))
       X=x*np.cos(an)-y*np.sin(an);Y=x*np.sin(an)+y*np.cos(an);p=np.stack([c[0]+X*s.w*.62,c[1]+Y*s.h*.60],-1);cv2.polylines(im,[np.round(p*2**sh).astype(np.int32)],False,255,5 if tr<2 else 4,cv2.LINE_AA,sh)
     a=(im.astype(f32)/255)[...,None];return o*(1-a)+f32([232,232,224])*a
+  # --- discretos: todos salen de un campo de color muy borroso (campo), así que debajo no queda ningún rasgo que recuperar ---
+  def ruido(s,i,am=2.2):                                           # el mismo grano blando del vídeo, para que la zona no se vea "limpia"
+    if not hasattr(s,'_ru'): r=np.random.default_rng(9);s._ru=[cv2.resize(cv2.GaussianBlur(r.standard_normal((360,480)).astype(f32),(0,0),sigmaX=1.6,sigmaY=.5)*2,(s.W,s.H),interpolation=cv2.INTER_LINEAR) for _ in range(8)]
+    return s._ru[(i*5+1)%8][...,None]*am
+  def campo(s,o,i,sx,sy=None,k=.98):                               # color medio de la piel, sin que se cuele el pelo ni la pared
+    q=4;m=cv2.resize(s.hull(i,k,.0),(s.W//q,s.H//q),interpolation=cv2.INTER_AREA)+1e-4;z=cv2.resize(o,(s.W//q,s.H//q),interpolation=cv2.INTER_AREA);kw=dict(sigmaX=sx*s.w/q,sigmaY=(sy or sx)*s.w/q)
+    d=cv2.GaussianBlur(m,(0,0),**kw)+1e-6;z=cv2.GaussianBlur(z*m[...,None],(0,0),**kw)/d[...,None];return cv2.resize(z,(s.W,s.H),interpolation=cv2.INTER_LINEAR)
+  def suave(s,i,k=1.13,arr=.07,sg=9): return cv2.GaussianBlur(s.hull(i,k,arr),(0,0),sg)[...,None]
+  def sombra(s,o,i): m=s.suave(i,1.08,.09,8);return o*(1-m)+(s.campo(o,i,.30)*f32([.20,.215,.21])+4+s.ruido(i,1.6))*m
+  def lisa(s,o,i): m=s.suave(i,1.08,.04,8);return o*(1-m)+(s.campo(o,i,.24)+s.ruido(i))*m
+  def desenfoque(s,o,i): m=s.suave(i,1.20,.10,15);z=cv2.resize(cv2.GaussianBlur(cv2.resize(o,(s.W//4,s.H//4),interpolation=cv2.INTER_AREA),(0,0),.17*s.w/4),(s.W,s.H),interpolation=cv2.INTER_LINEAR);return o*(1-m)+(z+s.ruido(i,1.6))*m
+  def pixelfino(s,o,i):                                            # píxel pequeño con el color ya borroso: se ve la trama, no la cara
+    b=10;m=s.hull(i,1.08,.05);q,ok,M,sz=s.celdas(s.campo(o,i,.20),i,b,b,m,0);mm=cv2.resize(cv2.warpAffine(cv2.GaussianBlur(m,(0,0),7),M,sz),(q.shape[1],q.shape[0]),interpolation=cv2.INTER_AREA)
+    r,k=np.mgrid[0:q.shape[0],0:q.shape[1]];g=s.G[(r*37+k*91+(i//5)*(((r*13+k*29)%7)==0))%400,3]-.5;q=q*(1+.11*g[...,None]);N=lambda a:cv2.resize(a.astype(f32),sz,interpolation=cv2.INTER_NEAREST)
+    return s.vuelve(o,N(q),N(np.clip(mm*1.25-.1,0,1)),M)+s.ruido(i,1.)*m[...,None]
+  def cinta(s,o,i):                                                # la cara arrastrada en horizontal, como una cinta mal leída
+    m=s.suave(i,1.09,.06,8)[...,0];z=s.campo(o,i,.55,.085);r=np.random.default_rng(i//2);d=np.repeat(r.normal(0,1,s.H//5+1),5)[:s.H].astype(f32);l=np.repeat(s.G[:,i%8],5)[:s.H] if s.H<=2000 else 0
+    d=d*5*(np.abs(d)>1.1);x=s.xx+d[:,None];m=cv2.remap(m,x,s.yy,cv2.INTER_LINEAR)[...,None];z=z*(1+.10*(l-.5))[:,None,None].astype(f32);return o*(1-m)+(z+s.ruido(i))*m
+  def grano(s,o,i):                                                # la cara se pierde en el grano
+    m=s.suave(i,1.09,.06,9);r=np.random.default_rng(i);g=cv2.resize(cv2.GaussianBlur(r.standard_normal((s.H//3,s.W//3)).astype(f32),(0,0),.7),(s.W,s.H),interpolation=cv2.INTER_LINEAR)[...,None]
+    z=s.campo(o,i,.24);return o*(1-m)+np.clip(z*.94+g*z*.24,0,250)*m
