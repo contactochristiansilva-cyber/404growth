@@ -32,6 +32,13 @@ la siguiente ejecución. El 14/12/2026 se guardaron las salidas pero no el códi
 ## Protección desde el 23/12/2026
 - Flujo «AVISO: ha fallado un flujo (stock u otro)» (activador «Se produjo un error en el flujo de trabajo»): correo interno a
   contactochristiansilva@gmail.com con el flujo y el enlace a la ejecución. Shopify avisa una vez por versión del flujo cada 7 días.
-- PENDIENTE (sin crear, falta el sí de Chris): tarea programada de Claude «Intenso: revisar que los pedidos descuentan los ml», cada día a las 8:43 (Madrid), solo lectura:
+- Creada el 23/12 (`trig_01DKiFrygoSkemu1TmB5LubF`): tarea programada de Claude «Intenso: revisar que los pedidos descuentan los ml», cada día a las 8:43 (Madrid), solo lectura:
   compara cada pedido con `custom.ml_stock` (`updatedAt` y cantidades = floor(ml/tamaño)) y busca cambios de cantidades a mano.
 - Los pedidos #1029–#1052 no se descuentan (Chris, 23/12: «no restes nada»). El Nº 222 quedó en 500 ml (16/10/5/1).
+
+## Correo de los lunes (cambiado el 23/12/2026, sustituye al «por debajo del 30 %»)
+- Flujo «Stock: correo de los lunes con los perfumes que menos tienen (11:00)»: consulta `metafields.custom.ml_stock:<=350 AND status:active`
+  y mensaje de `correo_lunes.liquid`, que los ordena de menos a más (recorre tramos de 5 ml) y marca REPONER (<150) y AGOTADO (0).
+  A holaintenso@ y contactochristiansilva@. Antes solo listaba los de menos de 150 ml y llegaba vacío.
+- Este flujo sí se puede simular («Seleccionar evento de prueba» > paso del correo > «Resultados de la prueba»). Hacerlo siempre antes de aplicar:
+  el mensaje pegado no se guardó a la primera (hay que hacer clic en un hueco del panel, no en otro campo).

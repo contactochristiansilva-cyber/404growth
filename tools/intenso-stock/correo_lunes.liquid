@@ -1,0 +1,11 @@
+Hola:
+
+Estos son los perfumes con menos stock, del que menos tiene al que más (cada uno parte de 500 ml):
+
+{% for i in (0..70) %}{% assign lo = i | times: 5 %}{% assign hi = lo | plus: 5 %}{% for p in getProductData %}{% assign v = p.mlEnStock.value | plus: 0 %}{% if v >= lo and v < hi %}- {{ p.title }} ({{ p.productType }}): {{ v }} ml{% if v == 0 %} - AGOTADO{% elsif v < 150 %} - REPONER{% endif %}
+{% endif %}{% endfor %}{% endfor %}
+Salen los perfumes con 350 ml o menos. Los que no están en la lista tienen más de 350 ml.
+
+Cuando repongáis alguno, no cambiéis las unidades en Shopify: decidle a Christian los ml que tenéis y los pone él. Si no, la siguiente venta borra vuestro cambio.
+
+Intenso Fragancias · resumen semanal de stock (cada lunes)
