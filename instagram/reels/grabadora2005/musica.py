@@ -1,5 +1,5 @@
 """Pone música de fondo a un reel ya hecho, sin volver a codificar la imagen.
-python3 musica.py <reel.mp4> <pista.mp3> <salida.mp4> [LU por debajo de la voz, 18] [segundo de la pista donde empieza]
+python3 musica.py <reel.mp4> <pista.mp3> <salida.mp4> [LU por debajo de la voz, 18] [segundo de la pista donde empieza] [segundos de entrada de la música, 0.12]
 La voz sale de <reel>.voz.wav si está al lado (sin pérdida). Sin segundo, elige el tramo más estable y lo cuadra con un ataque."""
 import sys,os,re,subprocess,numpy as np,librosa
 from scipy.signal import butter,sosfiltfilt
@@ -19,7 +19,7 @@ else:
   if len(o): s=max(0,s-1)+float(min(o,key=lambda t:abs(t-1)))-.04
 if s+dur+.1>len(m)/SR: sys.exit('la pista se acaba antes que el reel: elige otro segundo')
 m=m[int(s*SR):int(s*SR)+n];m=m-.3*sosfiltfilt(butter(2,[1000,3500],'band',fs=SR,output='sos'),m,axis=0).astype(np.float32)      # hueco para la voz
-f=int(.12*SR);m[:f]*=np.linspace(0,1,f)[:,None];f=int(.7*SR);m[-f:]*=np.linspace(1,0,f)[:,None]**1.3
+f=int((float(sys.argv[6]) if len(sys.argv)>6 else .12)*SR);m[:f]*=np.linspace(0,1,f)[:,None];f=int(.7*SR);m[-f:]*=np.linspace(1,0,f)[:,None]**1.3
 f=int(.02*SR);a[:f]*=np.linspace(0,1,f)[:,None];f=int(.06*SR);a[-f:]*=np.linspace(1,0,f)[:,None]
 lv=med(a)[0];m*=10**((lv-dif-med(m)[0])/20);x=a+m;pk=np.abs(x).max();g=min(1,10**(-1.5/20)/pk);x*=g
 subprocess.run(['ffmpeg','-v','error','-y','-i',v,'-f','f32le','-ar',str(SR),'-ac','2','-i','-','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','256k','-movflags','+faststart',out],input=x.astype(np.float32).tobytes(),check=True)

@@ -4,12 +4,12 @@
 import sys,os,json,subprocess,numpy as np,cv2,runpy
 from PIL import Image,ImageDraw,ImageFont
 C=runpy.run_path(sys.argv[1]);stills=[float(x) for x in sys.argv[2:]];AQ=os.path.dirname(os.path.abspath(__file__))
-L=C['acabado'];SW,SH=C['medida'];A,B=C['tramo'];FPS=25;OW,OH,Y0=1080,810,555;x0,y0,cw,ch=C['recorte'];n=round((B-A)*FPS)
+L=C['acabado'];SW,SH=C['medida'];A,B=C['tramo'];FPS=25;OW,OH,Y0=1080,810,555;x0,y0,cw,ch=C['recorte'];ARR=C.get('arranque',0);n=round((B-A)*FPS)+ARR   # arranque: fotogramas de entrada desde negro, antes de que hable (los 3 anteriores al corte, a cámara muy lenta)
 f32=np.float32;rng=np.random.default_rng(5);PX,PY=144,C.get('py',.545);OSC=C.get('oscuro',.9 if L=='apagado' else 0.)
 F=ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf',40)
 W=json.load(open(os.path.join(os.path.dirname(sys.argv[1]),C['palabras'])))
 fr=[]
-for w,t in W: k=round((t-A)*FPS);fr.append(max(0,k,fr[-1]+3 if fr else 0))      # cada palabra, 3 fotogramas como mínimo
+for w,t in W: k=round((t-A)*FPS)+ARR;fr.append(max(0,k,fr[-1]+3 if fr else 0))      # cada palabra, 3 fotogramas como mínimo
 def rot(w):                                                                       # letra apretada, como en la referencia
   im=Image.new('L',(OW,OH));d=ImageDraw.Draw(im);x=PX
   for a,b in zip(w,w[1:]+' '): d.text((x,OH*PY),a,255,F,anchor='ls');x+=F.getlength(a+b)-F.getlength(b)-1.5
@@ -45,7 +45,7 @@ def bn(im):           # captura 3: blanco y negro nítido, fondo oscuro; la luz 
   return np.stack([g,g*.975,g*1.0],-1)
 FI,FO=C.get('fundido',([],[]));LUZ={**{k:g for k,g in enumerate(FI)},**{n-len(FO)+k:g for k,g in enumerate(FO)}}   # fundidos que ya trae el clip (luz de cada fotograma): se respetan, también la palabra
 def frame(im,i):
-  g=LUZ.get(i,1.);im=cv2.convertScaleAbs(im,alpha=1/g) if .1<g<1 else im
+  g=LUZ.get(i,1.);im=cv2.convertScaleAbs(im,alpha=1/g) if .1<g<1 and i>=ARR else im
   im=cv2.warpAffine(im,f32([[1,0,-x0],[0,1,-y0]]),(cw,ch),flags=cv2.INTER_NEAREST)
   if L=='bn': o=bn(im)
   else:
@@ -70,8 +70,18 @@ if stills:
   for t in stills: cv2.imwrite(f'{b}_{t}.png',frame(leer(rd(t,.04)),round((t-A)*FPS))[...,::-1])
   sys.exit()
 END=n/FPS;subprocess.run(['ffmpeg','-v','error','-y','-i',C['audio'],'-ss',str(A),'-t',str(END),'-ac','1','-ar','48000',b+'.o.wav'],check=True)
+if ARR:
+  import soundfile as sf
+  v,_=sf.read(C['audio']);k=int((A-C.get('antes',0))*48000);v=v[k:round(B*48000)].copy();v[:240]*=np.linspace(0,1,240);sf.write(b+'.o.wav',np.concatenate([np.zeros(round(ARR/FPS*48000)-(round(A*48000)-k)),v]),48000)
 subprocess.run([sys.executable,AQ+'/avion.py',b+'.o.wav',b+'.voz.wav',str(C.get('distorsion',1))],check=True)
 wr=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r','25','-i','-','-i',b+'.voz.wav','-vf','scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p','-af',f'afade=t=in:d=0.02,afade=t=out:st={END-.06:.2f}:d=0.06','-c:v','libx264','-preset','medium','-crf','16','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','192k','-movflags','+faststart',b+'.mp4'],stdin=subprocess.PIPE)
+if ARR:
+  p=rd(A-3/FPS,.3);E=[leer(p).copy() for _ in range(4)];p.kill();dis=cv2.DISOpticalFlow_create(1);Q=[cv2.cvtColor(e,cv2.COLOR_RGB2GRAY) for e in E]
+  FL=[(dis.calc(a,b,None),dis.calc(b,a,None)) for a,b in zip(Q,Q[1:])];gx,gy=np.meshgrid(np.arange(SW,dtype=f32),np.arange(SH,dtype=f32))
+  for i in range(ARR):
+    q=3*np.exp(-(ARR-i)/3);j=min(int(q),2);u=float(q-j);f1,f2=FL[j]                    # casi quieto al principio y a velocidad real al llegar al corte
+    a=cv2.remap(E[j],gx-u*f1[...,0],gy-u*f1[...,1],cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE);b2=cv2.remap(E[j+1],gx-(1-u)*f2[...,0],gy-(1-u)*f2[...,1],cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
+    wr.stdin.write(frame(cv2.addWeighted(a,1-u,b2,u,0),i).tobytes())
 p=rd(A,B-A+.2)
-for i in range(n): wr.stdin.write(frame(leer(p),i).tobytes())
+for i in range(ARR,n): wr.stdin.write(frame(leer(p),i).tobytes())
 p.kill();wr.stdin.close();wr.wait();print(b,n,END,[(w,k,k2-k) for (w,_),k,k2 in zip(W,fr,fr[1:]+[n])])
