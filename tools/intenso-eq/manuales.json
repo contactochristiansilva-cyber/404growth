@@ -1,25 +1,38 @@
 {
-  "_": "Equivalencias añadidas a mano en assets/intenso-eqn.json (no salen de su catálogo). Si se regenera con build2.py, volver a añadirlas.",
-  "marcas": [
-    [
-      "French Avenue",
-      [
-        "fragrance world"
-      ]
-    ]
+ "_": "Equivalencias añadidas a mano en assets/intenso-eqn.json (no salen de su catálogo). Si se regenera con build2.py, volver a añadirlas.",
+ "marcas": [
+  [
+   "French Avenue",
+   [
+    "fragrance world"
+   ]
   ],
-  "perfumes": [
-    [
-      "Liquid Brun",
-      "French Avenue",
-      "pdm9",
-      "Pedido por Juan (Intenso), 2/12/2026: además de Althaïr"
-    ],
-    [
-      "Good Girl Jasmine Absolute",
-      "Carolina Herrera",
-      "1133",
-      "Pedido por Juan (Intenso), 18/12/2026: perfume nuevo Esenciales de mujer"
-    ]
+  [
+   "Spirit of Kings",
+   [
+    "spirit of king",
+    "spiritofkings"
+   ]
   ]
+ ],
+ "perfumes": [
+  [
+   "Liquid Brun",
+   "French Avenue",
+   "pdm9",
+   "Pedido por Juan (Intenso), 2/12/2026: además de Althaïr"
+  ],
+  [
+   "Good Girl Jasmine Absolute",
+   "Carolina Herrera",
+   "1133",
+   "Pedido por Juan (Intenso), 18/12/2026: perfume nuevo Esenciales de mujer"
+  ],
+  [
+   "Harmony",
+   "Spirit of Kings",
+   "harm",
+   "Pedido por Juan (Intenso), 23/12/2026: perfume nuevo Nicho"
+  ]
+ ]
 }
