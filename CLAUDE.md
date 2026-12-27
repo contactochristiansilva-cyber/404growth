@@ -1775,3 +1775,12 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
 - Sus reels hablados van dirigidos a quien quiere montar un negocio online, está empezando y aún no tiene resultados. El infoproducto que quiere lanzar se vende a ese público. **Nada de cifras de dinero suyas** (ingresos, facturación, compras, viajes): el objetivo se cuenta en tiendas abiertas.
 - Tres formatos: un día entero a la semana (10–12 min, todo real, sin IA), tres trozos de ese día y tres reels de valor de 30–40 s (él con la BASE 2, más uno o dos planos de IA).
 - Guiones de las dos primeras semanas en `instagram/reels/guiones/gen.py <salida.pdf>` (PDF A5, Inter). Habla a unas 4 palabras por segundo sin pausas: de 95 a 115 palabras son 30–40 s. Pendientes de su visto bueno; falta el número de tiendas [N].
+
+## Plataformas B2B para distribuidores (27/12/2026)
+
+- Lista de 100 distribuidores sin tienda online ni portal B2B: Sheet «100 distribuidores B2B» (claude.ai/artifact/HZgeXPsvenfkhmBq6WSXQb). Chris quiere llegar por correo con una propuesta en una página web y un vídeo personal; plan elegido: base por sector y vídeo propio para las 24 de prioridad alta.
+- **Propuestas por sector en Claude Design:** «Plataformas B2B · 4 sectores» (claude.ai/artifact/E767NXknjWsdUxvazNo11X), una página del lienzo por sector: Obra (Termalde), Industria (M. Lago), Hostelería (Vidico) y Producto para tiendas (Almacenes Moyano). Cada una lleva la propuesta completa, la plataforma que se puede probar, el panel interno y el móvil. Pendiente de su visto bueno; después se pasan a HTML para 404growth.com.
+- Fuentes en `tools/b2b/` (se ejecutan desde una carpeta con `img/`, `out/` y `root/project/`): `lib.py` (colores por sector, iconos, tablas), `plat_*.py`, `movil.py`, `panel.py`, `prop.py` (textos, calculadora y cifras), `caps.py` (capturas para la propuesta) y `build.py` (escribe los `.dc.html` y `canvas.json`). Las fotos, hechas con la IA de Figma, están en `404growth-subir/fuentes-b2b/`.
+- **La cuenta del retorno** (`calc` en `prop.py`): tiempo (minutos por pedido × 26,42 €/h, INE 3T 2026) + errores (2 % × coste × 75 %) + margen de la compra extra. El primer año cuenta la mitad. Los volúmenes por empresa son supuestos nuestros y la página lo dice.
+- Sin precio nuestro y con «diez semanas» de plazo: las dos cosas las tiene que confirmar Chris.
+- Millarto (GSmart) y Vere 85 (intranet) pueden tener ya una forma de pedir: avisado en la columna Notas.
