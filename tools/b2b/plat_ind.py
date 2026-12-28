@@ -1,7 +1,9 @@
 from lib import *
+import presu as PZ
 t=T['ind']; k='ind'
 P=[('Autómata compacto, 24 E/S','LG-PLC24',312.00,14,'Mañana'),('Pantalla HMI 7"','LG-HMI07',428.00,5,'Mañana'),('Variador de frecuencia 2,2 kW','LG-VF22',386.00,8,'Mañana'),('Sensor inductivo M12, PNP','LG-SI12P',27.40,96,'Mañana'),('Transmisor de presión 0–10 bar','LG-TP10',148.00,0,'6 días'),('Contactor tripolar 25 A','LG-CT25',34.90,61,'Mañana'),('Seta de emergencia en caja','LG-SE40',29.80,33,'Mañana'),('Cámara termográfica 160 × 120','LG-TG160',1190.00,2,'Mañana'),('Fotocélula réflex 4 m','LG-FR04',61.50,27,'Mañana')]
-SC=['catalogo','ficha','maquinas','ofertas']
+SC=['catalogo','ficha','maquinas','presu','ofertas']
+presu=PZ.html(k)
 def card(x,st=''): return f'<div style="background: #fff; border: 1px solid {t["line"]}; border-radius: {t["r"]}px; padding: 20px; min-width: 0; {st}">{x}</div>'
 def h1(x,sub=''): return f'<div><h1 style="margin: 0; font-size: 27px; letter-spacing: -0.022em">{x}</h1>'+(f'<p style="margin: 6px 0 0; font-size: 16px; color: {t["mut"]}">{sub}</p>' if sub else '')+'</div>'
 def h2(x): return f'<h2 style="margin: 0 0 10px; font-size: 18px; letter-spacing: -0.01em">{x}</h2>'
@@ -10,7 +12,7 @@ def navb(n,l,i):
     return f'<button type="button" onClick="{{{{go{c}}}}}" style="display: flex; align-items: center; gap: 12px; background: {{{{b{c}}}}}; color: {{{{c{c}}}}}; border: 0; border-radius: {t["r"]}px; font: inherit; font-weight: 600; font-size: 15px; padding: 0 14px; min-height: 46px; cursor: pointer; text-align: left">{ic(i,20)}{l}</button>'
 side=f'''<aside style="flex: 1 1 216px; background: {t['dk']}; color: #fff; padding: 24px 18px; display: flex; flex-direction: column; gap: 6px; box-sizing: border-box">
 <div style="font-size: 22px; font-weight: 800; font-style: italic; letter-spacing: -0.03em; padding: 0 14px 20px">m. lago <span style="font-weight: 400; font-style: normal; color: {t['ac']}">directo</span></div>
-{navb('catalogo','Catálogo','search')}{navb('ficha','Ficha técnica','doc')}{navb('maquinas','Mis máquinas','plug')}{navb('ofertas','Ofertas','chart')}
+{navb('catalogo','Catálogo','search')}{navb('ficha','Ficha técnica','doc')}{navb('maquinas','Mis máquinas','plug')}{navb('presu','Presupuestos','calc')}{navb('ofertas','Ofertas y pedidos','chart')}
 <div style="margin-top: auto; padding: 22px 14px 0; font-size: 14px; line-height: 1.5; color: {t['dkm']}">Conservas Ría Norte<br>Mantenimiento<br><b style="color: #fff">Condiciones 2027</b></div></aside>'''
 bar=f'''<div style="display: flex; gap: 14px; flex-wrap: wrap; align-items: center"><label style="flex: 1 1 380px; display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #9FB0C6; color: {t['mut']}; border-radius: {t['r']}px; padding: 0 14px; height: 48px">{ic('search',20)}<span style="position: absolute; width: 1px; height: 1px; overflow: hidden">Buscar referencia</span><input type="search" placeholder="Referencia, equivalencia o descripción" style="border: 0; font: inherit; font-size: 16px; width: 100%; background: transparent; color: {t['ink']}"></label>{btn(t,'Pegar lista de Excel',None,'s',icon='doc')}{btn(t,'Pedido · {{n}}','goOfertas','p',icon='box')}</div>'''
 def st(n,pl): return tag(f'{n} en almacén',*OK) if n>4 else (tag(f'Quedan {n}',*WA) if n else tag(f'Llega en {pl}',*NO))
@@ -32,14 +34,14 @@ maquinas=f'''<div style="display: flex; justify-content: space-between; gap: 16p
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 {card(f'<div style="display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; align-items: center; padding: 14px 14px 6px"><h2 style="margin: 0; font-size: 20px">Línea 2, llenadora</h2>{btn(t,"Reponer lo que falta (2)","goOfertas","p")}</div>'+table(t,[('Repuesto',44),('En vuestra nave',20,'right'),('Mínimo',14,'right'),('En M. Lago',22,'right')],[(f'<span style="display: flex; align-items: center; gap: 12px">{pic(k,i,46,r=2)}<span>{n}</span></span>',a,b,c) for i,n,a,b,c in [(4,'Sensor inductivo M12, PNP',tag('1',*NO),'4',tag('96',*OK)),(9,'Fotocélula réflex 4 m','3','2',tag('27',*OK)),(3,'Variador de frecuencia 2,2 kW','1','1',tag('8',*OK)),(6,'Contactor tripolar 25 A',tag('0',*NO),'2',tag('61',*OK)),(5,'Transmisor de presión 0–10 bar','1','1',tag('6 días',*WA))]],pad='9px 14px'),'padding: 6px 8px')}
 <div style="background: {t['soft']}; border-radius: {t['r']}px; padding: 18px 20px; font-size: 16px; line-height: 1.5"><b>Etiqueta con QR en la máquina.</b> El técnico la escanea con el móvil y ve sus repuestos, el esquema y el botón de pedir.</div></div></div>'''
-ofertas=f'''{h1('Ofertas y pedidos','Lo que habéis pedido presupuestar, con su validez y su botón de aceptar.')}
+ofertas=f'''{h1('Ofertas y pedidos','Vuestros presupuestos guardados, con su validez y su botón de aceptar.')}
 {card(table(t,[('Oferta',34),('Importe',16,'right'),('Válida hasta',18),('Estado',16),('',16,'right')],[('Ampliación del cuadro nave B<br><span style="font-weight: 400; font-size: 13px; color: %s">OF-2612, 23 líneas</span>'%t['mut'],'4.218,60 €','15 de enero',tag('Lista',*OK),btn(t,'Aceptar',None,'p')),('Sondas de nivel para depósito 4<br><span style="font-weight: 400; font-size: 13px; color: %s">OF-2619, 3 líneas</span>'%t['mut'],'912,00 €','22 de enero',tag('Lista',*OK),btn(t,'Aceptar',None,'p')),('Robot de paletizado, fase 1<br><span style="font-weight: 400; font-size: 13px; color: %s">OF-2623, con visita técnica</span>'%t['mut'],'–','–',tag('La prepara Marta',*WA),btn(t,'Ver',None,'s'))]),'padding: 6px 8px')}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px">
 {card(h2('Pedido abierto')+table(t,[('Artículo',60),('Uds.',14,'right'),('Importe',26,'right')],[('Sensor inductivo M12, PNP','3','82,20 €'),('Contactor tripolar 25 A','2','69,80 €')],foot=('Base','','152,00 €'),pad='10px 14px')+f'<div style="padding: 10px 14px 4px">{btn(t,"Pedir con nº de pedido interno",None,"p","width: 100%")}</div>')}
 {card(h2('Permisos')+f'<p style="margin: 0; font-size: 16px; line-height: 1.55; color: {t["mut"]}">Mantenimiento pide solo hasta 500 €. A partir de ahí, Compras recibe el aviso y aprueba desde el móvil.</p>')}
 </div>'''
 body=f'<div style="font-family: {F}; background: {t["bg"]}; color: {t["ink"]}; min-height: 100vh; display: flex; flex-wrap: wrap; align-items: stretch">{side}<main style="flex: 999 1 560px; min-width: 0; padding: 28px 32px 44px; display: flex; flex-direction: column; gap: 20px; box-sizing: border-box">'+''.join(sc('s'+s[0].upper()+s[1:],globals()[s]) for s in SC)+'</main></div>'
-logic=nav_logic(SC,'catalogo','n:2','n: this.state.n, add: ()=>this.setState({n:this.state.n+1})',on='#0B1F3A',off='#E4ECF6',lon='#FFCC00')
-def vals(s): return nav_def(SC,s,'#0B1F3A','#E4ECF6','#FFCC00',dict(n=2))
-W,H=1280,840
-DC=dc('M. Lago Directo, la plataforma para industria',t,body,logic,W,H)
+logic=nav_logic(SC,'catalogo','n:2, '+PZ.state(k),PZ.js(k)+', n: this.state.n, add: ()=>this.setState({n:this.state.n+1})',pre=PZ.pre(k),on='#0B1F3A',off='#E4ECF6',lon='#FFCC00')
+def vals(s,p=0): return nav_def(SC,s,'#0B1F3A','#E4ECF6','#FFCC00',dict(PZ.vals(k,p),n=2))
+W,H=1280,1000
+DC=dc('M. Lago Directo, la plataforma para industria',t,body,logic,W,H,PZ.CSS)

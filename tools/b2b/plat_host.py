@@ -1,7 +1,8 @@
 from lib import *
+import presu as PZ
 t=T['host']; k='host'; RED='#A3283A'
 P=[('Cerveza tercio retornable','Caja de 24',19.20,6),('Barril de cerveza','30 litros',78.50,2),('Agua mineral 1,5 l','Pack de 6',2.40,8),('Vino tinto crianza','Caja de 6',29.40,1),('Refresco de cola, vidrio','Caja de 24',17.80,4),('Café en grano','1 kg',14.90,5),('Zumo de naranja 20 cl','Pack de 6',4.30,4),('Leche entera 1 l','Pack de 6',6.30,6),('Tónica 20 cl','Caja de 24',15.60,2)]
-SC=['pedido','ofertas','cuenta']; US=[0,1,4,7,5,2,8]
+SC=['pedido','ofertas','presu','cuenta']; presu=PZ.html(k); US=[0,1,4,7,5,2,8]
 def card(x,st=''): return f'<div style="background: #fff; border: 1px solid {t["line"]}; border-radius: {t["r"]}px; padding: 20px; min-width: 0; {st}">{x}</div>'
 def h2(x): return f'<h2 style="margin: 0 0 8px; font-size: 19px; letter-spacing: -0.01em">{x}</h2>'
 def navb(n,l):
@@ -9,7 +10,7 @@ def navb(n,l):
     return f'<button type="button" onClick="{{{{go{c}}}}}" style="background: {{{{b{c}}}}}; color: {{{{c{c}}}}}; border: 0; border-radius: 99px; font: inherit; font-weight: 600; font-size: 15px; padding: 0 18px; min-height: 44px; cursor: pointer">{l}</button>'
 top=f'''<header style="background: {t['dk']}; color: #fff"><div style="max-width: 1216px; margin: 0 auto; padding: 14px 32px; display: flex; align-items: center; gap: 20px; flex-wrap: wrap; box-sizing: border-box">
 <div style="font-size: 23px; font-weight: 800; letter-spacing: -0.03em">Vidico <span style="font-weight: 300">en tu barra</span></div>
-<nav style="display: flex; gap: 6px; flex-wrap: wrap; margin-left: 10px">{navb('pedido','Mi pedido')}{navb('ofertas','Ofertas del mes')}{navb('cuenta','Entregas y facturas')}</nav>
+<nav style="display: flex; gap: 6px; flex-wrap: wrap; margin-left: 10px">{navb('pedido','Mi pedido')}{navb('ofertas','Ofertas del mes')}{navb('presu','Eventos y presupuestos')}{navb('cuenta','Entregas y facturas')}</nav>
 <div style="margin-left: auto; font-size: 15px; text-align: right; line-height: 1.35">Bar La Marina<br><span style="color: {t['dkm']}">Badalona, ruta 4</span></div></div></header>'''
 def stp(i,n): return f'<span style="display: inline-flex; align-items: center; border: 1px solid #B9BFB4; border-radius: 99px"><button type="button" onClick="{{{{m{i}}}}}" aria-label="Quitar uno de {n}" style="width: 44px; height: 44px; border: 0; background: none; color: {t["ink"]}; cursor: pointer; display: grid; place-items: center">{ic("minus",18)}</button><b style="min-width: 26px; text-align: center; font-size: 17px">{{{{q{i}}}}}</b><button type="button" onClick="{{{{p{i}}}}}" aria-label="Añadir uno de {n}" style="width: 44px; height: 44px; border: 0; background: none; color: {t["ink"]}; cursor: pointer; display: grid; place-items: center">{ic("plus",18)}</button></span>'
 rows=[(f'<span style="display: flex; align-items: center; gap: 14px">{pic(k,i+1,56,r=10)}<span style="font-size: 16px">{P[i][0]}<br><span style="font-weight: 400; font-size: 14px; color: {t["mut"]}">{P[i][1]}</span></span></span>',eur(P[i][2]),stp(i,P[i][0]),f'<b>{{{{l{i}}}}}</b>') for i in US]
@@ -33,10 +34,10 @@ cuenta=f'''<h1 style="margin: 0; font-size: 34px; letter-spacing: -0.03em">Entre
 body=f'<div style="font-family: {F}; background: {t["bg"]}; color: {t["ink"]}; min-height: 100vh">{top}<main style="max-width: 1216px; margin: 0 auto; padding: 30px 32px 44px; display: flex; flex-direction: column; gap: 22px; box-sizing: border-box">'+''.join(sc('s'+s[0].upper()+s[1:],globals()[s]) for s in SC)+'</main></div>'
 pr='['+','.join(str(p[2]) for p in P)+']'; qs='['+','.join(str(p[3]) if i in US else '0' for i,p in enumerate(P))+']'
 ex=',\n'.join(f"q{i}: Q[{i}], l{i}: eu(Q[{i}]*PR[{i}]), p{i}: ()=>ch({i},1), m{i}: ()=>ch({i},-1)" for i in US)
-logic=nav_logic(SC,'pedido',f'q: {qs}, d:1, ok:false',ex+",\ntotal: eu(Q.reduce((a,x,i)=>a+x*PR[i],0)), abierto: !this.state.ok, hecho: this.state.ok, confirmar: ()=>this.setState({ok:true}), reinicia: ()=>this.setState({ok:false}), dia: ['','lunes','martes','miércoles'][this.state.d], "+', '.join(f"d{j}: this.state.d==={j}?'#06752F':'#DEDBCF', sd{j}: ()=>this.setState({{d:{j}}})" for j in (1,2,3)),
- pre=f"const PR={pr}, Q=this.state.q;\nconst eu=(x)=>x.toFixed(2).replace('.',',').replace(/\\B(?=(\\d{{3}})+(?!\\d))/g,'.')+' €';\nconst ch=(i,d)=>{{const n=Q.slice(); n[i]=Math.max(0,n[i]+d); this.setState({{q:n}});}};",on='#0E3A21',off='#FFFFFF',lon='#FFFFFF')
-def vals(s):
-    e={f'q{i}':P[i][3] for i in US}; e.update({f'l{i}':eur(P[i][2]*P[i][3]) for i in US}); e.update(total=eur(sum(P[i][2]*P[i][3] for i in US)),abierto=True,hecho=False,d1='#06752F',d2='#DEDBCF',d3='#DEDBCF')
+logic=nav_logic(SC,'pedido',f'q: {qs}, d:1, ok:false, '+PZ.state(k),PZ.js(k)+',\n'+ex+",\ntotal: eu(Q.reduce((a,x,i)=>a+x*PR[i],0)), abierto: !this.state.ok, hecho: this.state.ok, confirmar: ()=>this.setState({ok:true}), reinicia: ()=>this.setState({ok:false}), dia: ['','lunes','martes','miércoles'][this.state.d], "+', '.join(f"d{j}: this.state.d==={j}?'#06752F':'#DEDBCF', sd{j}: ()=>this.setState({{d:{j}}})" for j in (1,2,3)),
+ pre=PZ.pre(k)+f"const PR={pr}, Q=this.state.q;\nconst eu=(x)=>x.toFixed(2).replace('.',',').replace(/\\B(?=(\\d{{3}})+(?!\\d))/g,'.')+' €';\nconst ch=(i,d)=>{{const n=Q.slice(); n[i]=Math.max(0,n[i]+d); this.setState({{q:n}});}};",on='#0E3A21',off='#FFFFFF',lon='#FFFFFF')
+def vals(s,p=0):
+    e=PZ.vals(k,p); e.update({f'q{i}':P[i][3] for i in US}); e.update({f'l{i}':eur(P[i][2]*P[i][3]) for i in US}); e.update(total=eur(sum(P[i][2]*P[i][3] for i in US)),abierto=True,hecho=False,d1='#06752F',d2='#DEDBCF',d3='#DEDBCF')
     return nav_def(SC,s,'#0E3A21','#FFFFFF','#FFFFFF',e)
-W,H=1280,820
-DC=dc('Vidico en tu barra, la plataforma para hostelería',t,body,logic,W,H)
+W,H=1280,970
+DC=dc('Vidico en tu barra, la plataforma para hostelería',t,body,logic,W,H,PZ.CSS)

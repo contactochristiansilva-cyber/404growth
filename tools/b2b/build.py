@@ -10,7 +10,7 @@ for k,(pg,nm,em) in P.items():
     M=importlib.import_module('plat_'+k); pre=prop.X[k]['pre']
     b,l=prop.build(k); main='Main.dc.html' if k=='obra' else f'{pre}-Propuesta.dc.html'
     W={main:prop.dc('Propuesta para '+em,prop.T[k],b,l,1440,hs[k]),f'{pre}-Plataforma.dc.html':M.DC,f'{pre}-Panel.dc.html':panel.DCS[k],f'{pre}-Movil.dc.html':movil.DCS[k]}
-    pos={main:(0,0,1440,hs[k],'La propuesta',True,'fill'),f'{pre}-Plataforma.dc.html':(1540,0,M.W,M.H,'La plataforma, lo que ve el cliente',True,'fill'),f'{pre}-Panel.dc.html':(1540,M.H+140,1280,925,'Por dentro, lo que veis vosotros',False,'fill'),f'{pre}-Movil.dc.html':(2920,0,390,844,'En el móvil',True,None)}
+    pos={main:(0,0,1440,hs[k],'La propuesta',True,'fill'),f'{pre}-Plataforma.dc.html':(1540,0,M.W,M.H,'La plataforma, lo que ve el cliente',True,'fill'),f'{pre}-Panel.dc.html':(1540,M.H+140,1280,panel.H,'Por dentro, lo que veis vosotros',True,'fill'),f'{pre}-Movil.dc.html':(2920,0,390,844,'En el móvil',True,None)}
     for n,h in W.items():
         open(R+n,'w').write(h); files.append(n); x,y,w,hh,ti,ia,ex=pos[n]
         e=dict(x=x,y=y,w=w,h=hh,title=f'{em} · {ti}',page=pg)

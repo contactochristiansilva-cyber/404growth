@@ -27,6 +27,8 @@ IC={
 'cal':'<path d="M4 5.5h16V21H4zM4 10h16M8 3v4M16 3v4"/>',
 'plug':'<path d="M8 3v5M16 3v5M5.5 8h13v3.5a6.5 6.5 0 01-13 0zM12 18v3.5"/>',
 'crate':'<path d="M3 8h18v12H3zM3 13h18M8 8v12M16 8v12M7 4h10"/>',
+'calc':'<path d="M5 2.5h14v19H5zM8.5 6.5h7v3h-7zM8.5 13.5h.01M12 13.5h.01M15.5 13.5h.01M8.5 17.5h.01M12 17.5h.01M15.5 17.5h.01"/>',
+'print':'<path d="M7 8V3h10v5M7 17H3.5V8h17v9H17M7 14h10v7H7z"/>',
 'scan':'<path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4M7 9v6M10.5 9v6M14 9v6M17 9v6"/>',
 }
 def ic(n,s=20,c='currentColor',w=1.7):
@@ -103,5 +105,6 @@ def twin(dcsrc,vals):
         b=n
     b=re.sub(r' on[A-Z]\w+="\{\{[^}]*\}\}"','',b)
     b=re.sub(r'\{\{\s*(\w+)\s*\}\}',lambda x: str(vals.get(x.group(1),'??'+x.group(1))),b)
+    b=re.sub(r'<textarea([^>]*?) value="([^"]*)"([^>]*)></textarea>',r'<textarea\1\3>\2</textarea>',b)
     b=b.replace('/_blob/','ASSET/')
     return '<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+re.sub(r'<link[^>]*>','',head)+'</head><body>'+b+'</body></html>'
