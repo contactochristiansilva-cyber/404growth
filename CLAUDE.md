@@ -1805,3 +1805,13 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
   - Con `--web` lleva el contador con el slug `<slug>-demo` y `/agenda.js`. Ojo: al reservar, la agenda manda a `/metodo` y la invitación habla de los 8 vídeos de tiendas: hay que cambiarlo para los distribuidores antes de enviar nada.
   - Las fotos salen de Figma en rejillas de 3×3 (`404growth-subir/fuentes-b2b/obra2-10a18.png`). Pruebas en `demo/test/` (Playwright, 4 tamaños).
 - Millarto (GSmart) y Vere 85 (intranet) pueden tener ya una forma de pedir: avisado en la columna Notas.
+- **Las 100 propuestas, hechas (28/12/2026):** `404growth.com/b2b/<empresa>/` (propuesta) y `/b2b/<empresa>/demo/` (su plataforma, que se puede usar). En el Mac, en `web117-404growth/b2b/` (63 MB, con `noindex`; las imágenes no van al repositorio). Se abren sin publicar desde `~/Downloads/propuestas-b2b.html`, que nunca va en la carpeta de la web. La Sheet tiene la columna «Propuesta» con cada enlace.
+  - Fuentes en `tools/b2b/` (en el contenedor eran `/home/claude/b2b/`):
+    - `empresas.py`: las 100, con familia de catálogo, almacenes, frase de apertura (solo hechos publicados) y `ya=1` para Millarto y Vere 85, que pueden tener ya un portal: su carta no dice que no se les pueda pedir;
+    - `demo/cat/*.js`: 16 catálogos; `demo/motor.js`: el motor común;
+    - `web/textos.py` (textos por oficio y familia, y los volúmenes supuestos), `web/temas.py` (colores), `web/prop.py` (la página) y `web/propuesta.js` (calculadora, fechas, índice).
+  - Orden para rehacerlas: `arma.py` (comunes y demos) → `cap.js <n> <k>` (capturas de la demo de cada empresa y total del presupuesto de ejemplo) → `props.py` → `og.js` (miniatura del enlace) → `indice.py`. Pruebas: `tprop.js` y `tdemo.js`. Un «texto nan» en las de limpieza es la palabra «gobernanta», y «1.440» en Suministros Ibiza son pedidos: no son fallos.
+  - **La agenda** es la real (`agenda.js` con `data-b2b="1"`): confirma en la propia página, sin ir a /metodo.
+  - **El admin** (huella 4b7c95e57a812bda, copia en `anterior/worker-28dic-antes-reservas-b2b.js`): si la reserva viene de una propuesta B2B, la invitación, el .ics, la confirmación, los recordatorios, el cambio de hora y el «no viniste» hablan de la plataforma y enlazan su propuesta, nunca de tiendas ni de los 8 vídeos. `tools/b2b/admin/patch_b2b.mjs` y prueba `t_b2b.mjs` (13 comprobaciones).
+  - Contador con los slugs `<empresa>-b2b` (propuesta) y `<empresa>-b2b-demo`; avisan como las de tiendas.
+  - Falta `subir.command` (admin) y `subir-web.command` (web), los dos antes de enviar nada. Quedan por hacer el correo y los vídeos. Casalma, Divelsa y Recambios Jesús están haciendo web nueva.

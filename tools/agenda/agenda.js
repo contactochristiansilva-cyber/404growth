@@ -10,6 +10,9 @@
   /* prueba interna: los navegadores marcados con ?interno=1 (el mismo aviso que /book y el contador de visitas; ?interno=0 lo quita)
      hacen todo el recorrido con los huecos reales, pero el servidor no crea nada (dry): ni evento en Google, ni lead, ni CRM, ni aviso */
   var INT = false; try { var iq = /[?&]interno=([01])/.exec(location.search); if (iq) { if (iq[1] === '1') localStorage.setItem('c404int', '1'); else localStorage.removeItem('c404int'); } INT = !!localStorage.getItem('c404int'); } catch (e) {}
+  /* b2b (28/12/2026): propuestas de plataforma para distribuidores (data-b2b="1", en /b2b/<slug>/). No van a /metodo (son vídeos de tiendas)
+     ni hablan de precio: la confirmación sale aquí mismo, y el servidor manda una invitación sin nada de tiendas */
+  var B2B = root.getAttribute('data-b2b') === '1', BASE = ((d.currentScript && d.currentScript.src) || '/').replace(/agenda\.js.*$/, '');
   var SLUG = root.getAttribute('data-slug') || '', BIZ = root.getAttribute('data-biz') || '', SEC = root.getAttribute('data-sec') || 'otro';
   function $(id) { return d.getElementById(id); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -89,8 +92,8 @@
     tag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4.5A1.5 1.5 0 0 1 4.5 3H12l9 9-9 9z"/><circle cx="8" cy="8" r="1.4"/></svg>' };
   var app = root.querySelector('.ag-app') || root;
   app.innerHTML =
-    '<div class="ag-card" id="ag-card"><aside class="ag-me"><div class="ag-who"><img src="/christian-hola.jpg" alt="Christian Silva" width="60" height="60" loading="lazy"><div><small>Vas a hablar con</small><b>Christian Silva</b><span>Fundador de 404 Growth</span></div></div>' +
-    '<ul class="ag-li"><li>' + I.cal + '30 minutos</li><li>' + I.vid + 'Google Meet</li><li>' + I.tag + 'Precio cerrado, sin compromiso</li></ul>' +
+    '<div class="ag-card" id="ag-card"><aside class="ag-me"><div class="ag-who"><img src="' + BASE + 'christian-hola.jpg" alt="Christian Silva" width="60" height="60" loading="lazy"><div><small>Vas a hablar con</small><b>Christian Silva</b><span>Fundador de 404 Growth</span></div></div>' +
+    '<ul class="ag-li"><li>' + I.cal + '30 minutos</li><li>' + I.vid + 'Google Meet</li><li>' + I.tag + (B2B ? 'Sin compromiso' : 'Precio cerrado, sin compromiso') + '</li></ul>' +
     '<p class="ag-sel" id="ag-sel" hidden></p></aside>' +
     '<div class="ag-main">' + (INT ? '<p class="ag-test">Prueba interna · no se reserva nada ni llega invitación</p>' : '') + '<div id="ag-1"><div class="ag-h"><b>Elige un día</b><span>Hora de España</span></div>' +
     '<div class="ag-days" id="ag-days" role="listbox" aria-label="Días disponibles"><span class="ag-load">Cargando huecos libres…</span></div>' +
@@ -161,10 +164,11 @@
     if (!ok.name) return q(1);
     if (!all) { T(7, !ok.email && !ok.phone ? 'sin email ni WhatsApp' : !ok.email ? 'sin email válido' : 'sin WhatsApp válido'); err.textContent = !ok.email && v.email ? 'Revisa el email.' : !ok.phone && v.phone ? 'Revisa el número de WhatsApp.' : 'Rellena el email y el WhatsApp, por favor.'; err.hidden = false; return; }
     err.hidden = true; T(5); var go = $('ag-go'); go.disabled = true; go.firstChild.textContent = 'Reservando… ';
-    var body = { k: '', start: pick, name: v.name, email: v.email, phone: tel, biz: BIZ || 'Tienda de la propuesta ' + SLUG, bud: '', sec: SEC, n: SEC !== 'otro' ? SEC : 'tienda', p: SLUG,
-      utm: { utm_source: 'propuesta', utm_medium: 'agenda', utm_campaign: SLUG, utm_content: 'agenda' }, tz: (Intl.DateTimeFormat().resolvedOptions().timeZone || TZ), mc: false, fbp: '', fbc: '', dry: INT ? 1 : 0 };
+    var body = { k: '', start: pick, name: v.name, email: v.email, phone: tel, biz: BIZ || 'Tienda de la propuesta ' + SLUG, bud: '', sec: SEC, n: B2B ? '' : SEC !== 'otro' ? SEC : 'tienda', p: SLUG,
+      utm: { utm_source: B2B ? 'propuesta-b2b' : 'propuesta', utm_medium: 'agenda', utm_campaign: SLUG, utm_content: 'agenda' }, b2b: B2B ? 1 : 0, tz: (Intl.DateTimeFormat().resolvedOptions().timeZone || TZ), mc: false, fbp: '', fbc: '', dry: INT ? 1 : 0 };
     var done = function (j) { go.disabled = false; go.firstChild.textContent = 'Confirmar llamada ';
       if (j && j.ok) { T(6, cap(fL.format(new Date(j.start || pick))));
+        if (B2B) { go.disabled = true; var cu = cap(fL.format(new Date(j.start || pick))); $('ag-2').innerHTML = '<div class="ag-ok" role="status"><b>Reservada: ' + esc(cu) + '</b><span>' + (PROD ? 'Te acaba de llegar la invitación de Google a ' + esc(v.email) + ', con el enlace de la videollamada. Acéptala y te lo recuerda.' : 'Muestra: aquí no se reserva nada. En la web llega la invitación de Google con el enlace.') + '</span></div>'; $('ag-card').classList.remove('s2'); return; }
         try { sessionStorage.setItem('c404bk', JSON.stringify({ c: j.id || '', name: v.name.split(' ')[0], email: v.email, start: j.start || pick, join: j.join || '', gcal: j.gcal || '', mailed: !!j.mailed, google: /meet\.google\.com/.test(j.join || ''), fresh: 1 })); } catch (x) {}
         go.disabled = true; go.firstChild.textContent = '¡Reservada! ';
         if (!PROD) { $('ag-2').innerHTML = '<div class="ag-ok"><b>¡Reservada! (prueba)</b><span>En la web real ahora pasaría a la página de gracias: /metodo?c=…</span></div>'; return; }

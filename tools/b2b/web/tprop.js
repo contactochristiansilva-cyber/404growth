@@ -1,0 +1,9 @@
+const run=require('./srv.js'),fs=require('fs');const L=process.argv.slice(2);
+run(async(b,U)=>{for(const s of L)for(const w of [1440,390]){const c=await b.newContext({viewport:{width:w,height:w>500?900:844},isMobile:w<500,hasTouch:w<500,locale:'es-ES',timezoneId:'Europe/Madrid'}),p=await c.newPage();const er=[];
+ p.on('pageerror',e=>er.push('JS '+e.message));p.on('response',r=>{if(r.status()>=400&&r.url().startsWith(U))er.push(r.status()+' '+r.url().slice(U.length))});await p.route(/googleapis|gstatic/,r=>r.abort());
+ await p.goto(U+'/b2b/'+s+'/');await p.evaluate(async()=>{document.querySelectorAll('img').forEach(i=>{i.loading='eager';i.decoding='sync'});await Promise.all([...document.images].filter(i=>!i.complete).map(i=>new Promise(r=>{i.onload=i.onerror=r})))});await p.evaluate(()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>0))));await p.waitForTimeout(700);
+ const r=await p.evaluate(()=>({sw:document.documentElement.scrollWidth-innerWidth,h:document.documentElement.scrollHeight,rot:[...document.images].filter(i=>!i.naturalWidth).map(i=>i.src),vac:[...document.querySelectorAll('[data-b]')].filter(e=>!e.textContent).map(e=>e.dataset.b),y:document.querySelector('[data-b=y]').textContent,op:document.querySelector('[data-b=zop]').textContent,tx:document.body.innerText,ag:document.querySelectorAll('.ag-app button').length}));
+ const mal=[];if(r.sw>0)mal.push('lateral '+r.sw);if(r.rot.length)mal.push('rotas '+r.rot);if(r.vac.length)mal.push('vacíos '+r.vac);const m=r.tx.match(/\?\?|undefined|NaN|\{\w+\}|precio cerrado|1\.440|1\.740/i);if(m)mal.push('texto '+m[0]);if(!r.ag)mal.push('agenda vacía');
+ console.log(s,w,er.concat(mal).join(' | ')||'bien',r.h,r.y,r.op);
+ if(process.env.FOTO){await p.evaluate(()=>{const f=document.querySelector('.wa-fab');if(f)f.style.position='absolute';});await p.screenshot({path:`/tmp/s/p-${s}-${w}.jpg`,type:'jpeg',quality:80,fullPage:true});}
+ await c.close();}},8300+(process.pid%400));
