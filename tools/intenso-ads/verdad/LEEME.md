@@ -16,3 +16,13 @@
 - Sin puertas de ascensor: ella guiña un ojo una vez con el dedo en los labios y se queda en pantalla; el logo, el buscador y la web salen sobre el vestido. El audio es exactamente el mismo (`-c:a copy`).
 - Omni no sabe guiñar si se le pide con texto: cierra también el otro ojo. Lo que funciona: una foto del guiño con Nano Banana Pro (`wk.py`), animarla abriendo el ojo (`vidK.py`, toma KB) y montarla hacia atrás y hacia delante (`guino` en `montar.py`), saltando el parpadeo de los fotogramas 17–25 con flujo óptico.
 - `montar.py r <fotograma> cola.mp4` rehace solo el final; `fin2.sh` lo une.
+
+## Variantes A y B (29/12/2026, tras los audios de Raúl y Juan en el grupo)
+
+- **Lo que pidieron.** Raúl: más despacio, con más pausas, más sensual, y los nombres enteros («Flamenco de Ramón Monegal, en extracto», «Babycat de Yves Saint Laurent, en extracto», «Oud Cadenza, en extracto»). Juan: empezar por el final («¿Y tú? ¿Vas a decir la verdad?»). Chris les prometió variantes para decidir una.
+- **A (47 s):** empieza con el guiño y «¿Y tú? ¿Vas a decir la verdad?»; voz Clara; termina en «shhh» y enlaza con el principio.
+- **B (45 s):** empieza con «Cuando te pregunten qué perfume llevas… ¿vas a decir la verdad?»; voz Beatriz, más susurrada; «Este. En extracto.» sobre el frasco de Intenso; cierra con el guiño.
+- **Voz:** ElevenLabs (Eleven v4, cuenta de Chris), «Clara - Elegant, Sultry and Soft» y «Beatriz - Breathy, Sultry and Warm». `seed-audio-1.5` ya no deja con menos de 1 $ de saldo. Castellano comprobado (z/s de «decir» y «once»: 0,2 a 0,5).
+- **Montaje:** `v3/montar3.py` con `VA=A|B`: cada plano lleva sus frases con su segundo en la toma, y el corte cae en el medio pulso siguiente (Suno, 143,55). Cámara lenta con flujo óptico solo donde hay movimiento y los dos sentidos cuadran; en lo quieto, mezcla simple (el flujo solo inventaba manchas en el líquido).
+- **Hacer el vídeo:** un archivo por plano (`v3/segA/NN.mp4`), se retoma donde se quedó. Dos montajes a la vez con todo en memoria la agotaron (8 GB): la grabación de la web se carga solo en su plano. Unos 15 min los dos.
+- Tomas nuevas: N1 (cuello), N2 (labios; solo los primeros 1,3 s, luego el humo hace una espiral) y N3 (pasillo de espaldas), con Omni.
