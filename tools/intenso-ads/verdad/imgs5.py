@@ -1,0 +1,3 @@
+import imgs4; from imgs4 import *
+S.update({'LX':(f"The woman of the first reference image (same face, hair, black silk satin slip dress) walks confidently straight towards the camera down a long, opulent hotel corridor at night, dark walnut walls, brass wall lamps, deep burgundy carpet. A faint golden wisp of perfume trails behind her in the air. On both sides, elegantly dressed adult men and women have stopped and turn their heads towards her with their eyes half closed, inhaling, captivated by her scent. She looks straight into the lens, ironic and self-assured, dress flowing with her step. Full body to knees, low camera angle, symmetrical perspective. {LOOK}",['C0'])})
+if __name__=='__main__': many(['LX'],S)

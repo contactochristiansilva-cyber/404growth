@@ -1,0 +1,7 @@
+import imgs7; from imgs7 import *
+S.update({
+'LY':("Edit this image: remove completely the glowing golden ribbon of light and every golden swirl around the woman. No light trails, no magic effects. Everything else stays identical: the woman, her face, the dress, the people, the corridor, the light, the framing.",['LX']),
+'P2':("Edit this image: remove completely all the remaining red glass fragments and the red shape in the centre. In the centre there is only pure black background with a soft deep ruby-red glow behind, the crown of clear water droplets in mid-air and the calm black water mirror with nothing standing on it. The passion fruit halves, the pineapple, the droplets, the light and the framing stay identical.",['P1']),
+'B1x':("Place the perfume bottle of the second image (tall slim rectangular CLEAR glass, pale golden perfume, black spray pump on top, black label with a gold S-shaped logo and the word INTENSO), copied exactly, same proportions, upright, label facing the camera, into the first image: standing in the shallow black water in the centre, between the fruit, base at 72% of the frame height, total height about 46% of the frame height. "
+ "The glass is transparent and neutral with dark, nearly black edges and thin bright highlights; the perfume keeps its golden amber colour, glowing from a soft warm light behind; no pink or red tint on the glass. Natural reflection in the water. Everything else in the first image stays identical.",['P2','real/nicho.png'])})
+if __name__=='__main__': many(['LY','P2'],S); many(['B1x'],S)

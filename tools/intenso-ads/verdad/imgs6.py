@@ -1,0 +1,4 @@
+import imgs5; from imgs5 import *
+S.update({'G2':(f"The woman from the first reference image (same face, hair, black silk satin slip dress), incredibly beautiful and glamorous, soft flattering beauty light, sits behind a polished black marble bar counter at night, one hand near her chin, looking straight into the lens with an ironic smile. Her face is in the upper third of the frame, fully visible. In front of her, on the counter, in sharp focus, stand {INT5}. "
+ f"Exactly five bottles, evenly spaced, not overlapping each other, all upright, labels facing the camera, all bases exactly on the same horizontal line at 70% of the frame height; each bottle is about 27% of the frame height, so their caps stay below her chin. The lower 30% of the frame is empty polished black marble with soft reflections of the bottles. Dark elegant bar with brass and amber lights out of focus. {LOOK}",['C0','real/nicho.png','real/ext.png'])})
+if __name__=='__main__': many(['G2'],S)
