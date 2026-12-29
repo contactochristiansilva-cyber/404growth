@@ -26,3 +26,8 @@
 - **Montaje:** `v3/montar3.py` con `VA=A|B`: cada plano lleva sus frases con su segundo en la toma, y el corte cae en el medio pulso siguiente (Suno, 143,55). Cámara lenta con flujo óptico solo donde hay movimiento y los dos sentidos cuadran; en lo quieto, mezcla simple (el flujo solo inventaba manchas en el líquido).
 - **Hacer el vídeo:** un archivo por plano (`v3/segA/NN.mp4`), se retoma donde se quedó. Dos montajes a la vez con todo en memoria la agotaron (8 GB): la grabación de la web se carga solo en su plano. Unos 15 min los dos.
 - Tomas nuevas: N1 (cuello), N2 (labios; solo los primeros 1,3 s, luego el humo hace una espiral) y N3 (pasillo de espaldas), con Omni.
+
+## «El nuestro» en lugar de «Este» (29/12/2026, 21:30)
+
+- A Chris le encanta la intro y el vídeo; lo único que no: que la voz diga «Este» al salir el frasco de Intenso («quiero algo mucho más serio, por ejemplo, el nuestro»). Ahora: «¿Usas Harmony?… Prueba el nuestro. ¿Flamenco…?… El nuestro.» en las dos variantes (en B, «El nuestro. En extracto.»).
+- `v4/montar4.py` y `v4/audio4.py` con `VA=A|B`: tomas nuevas de la misma voz (`nc1`, `nb1`) solo para esas frases; ningún corte se mueve, así que solo se rehacen los 5 planos B1–B5 (unos 4 min).
