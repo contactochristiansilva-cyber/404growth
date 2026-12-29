@@ -1,0 +1,5 @@
+from imgs import *
+ED="Edit the reference photo. Keep absolutely everything identical: framing, camera, pose, hand, finger on the lips, hair, dress, elevator, light, colors, skin, moles, earrings. Change only the expression around the eyes: she is giving a perfect, clean, playful wink with ONE eye. "
+S2={'K1':(ED+"The eye on the RIGHT side of the picture is completely closed, lids shut, with natural light crinkles at its outer corner and that cheek slightly raised. The eye on the LEFT side of the picture stays fully open, exactly as in the reference, iris clearly visible, looking straight into the lens. The smile behind the finger is a touch wider. Photorealistic.",['Ez']),
+'K2':(ED+"The eye on the LEFT side of the picture is completely closed, lids shut, with natural light crinkles at its outer corner and that cheek slightly raised. The eye on the RIGHT side of the picture stays fully open, exactly as in the reference, iris clearly visible, looking straight into the lens. The smile behind the finger is a touch wider. Photorealistic.",['Ez'])}
+many(['K1','K2'],S2)

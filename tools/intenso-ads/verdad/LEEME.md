@@ -10,3 +10,9 @@
 - **Música:** Suno v6.1 (`mus.py`), 95,7 pulsos por minuto; todos los cortes van a compás. Efectos hechos por código, sin disparos ni «whoosh».
 - **Web:** grabación real de la búsqueda «babycat», puesta en el móvil (pantalla verde).
 - `montar.py still` saca fotogramas para revisar; `montar.py r` hace el vídeo; `audio.py`, la mezcla. Los materiales no están en el repositorio.
+
+## Cierre v2 (29/12/2026, Chris: «que solo guiñe un ojo manteniendo lo del dedo»)
+
+- Sin puertas de ascensor: ella guiña un ojo una vez con el dedo en los labios y se queda en pantalla; el logo, el buscador y la web salen sobre el vestido. El audio es exactamente el mismo (`-c:a copy`).
+- Omni no sabe guiñar si se le pide con texto: cierra también el otro ojo. Lo que funciona: una foto del guiño con Nano Banana Pro (`wk.py`), animarla abriendo el ojo (`vidK.py`, toma KB) y montarla hacia atrás y hacia delante (`guino` en `montar.py`), saltando el parpadeo de los fotogramas 17–25 con flujo óptico.
+- `montar.py r <fotograma> cola.mp4` rehace solo el final; `fin2.sh` lo une.

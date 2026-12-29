@@ -74,13 +74,28 @@ def V(n,ss,sp,z0,z1,fx=.5,fy=.5):
         return cam(im,z0+(z1-z0)*ease(t/d) if z1!=z0 else z0,fx,fy)
     return f
 h=BT*1.5
+# cierre: un solo guiño con el dedo en los labios (toma KB; se salta el parpadeo de los fotogramas 17–25)
+_br=[]
+def bridge():
+    if not _br:
+        a,b=clip('KB').fr[14].astype(np.float32),clip('KB').fr[26].astype(np.float32); ga,gb=[cv2.cvtColor(x.astype(np.uint8),cv2.COLOR_BGR2GRAY) for x in(a,b)]
+        fl=[cv2.calcOpticalFlowFarneback(p,q,None,.5,5,45,4,7,1.5,0) for p,q in((ga,gb),(gb,ga))]; yy,xx=np.mgrid[0:a.shape[0],0:a.shape[1]].astype(np.float32)
+        for q in map(float,np.linspace(0,1,9)):
+            u=cv2.remap(a,xx-q*fl[0][...,0],yy-q*fl[0][...,1],1,borderMode=cv2.BORDER_REPLICATE); v=cv2.remap(b,xx-(1-q)*fl[1][...,0],yy-(1-q)*fl[1][...,1],1,borderMode=cv2.BORDER_REPLICATE); _br.append((u*(1-q)+v*q).astype(np.uint8))
+    return _br
+GK=[(0,66),(1.35,34),(1.57,26),(1.66,14),(1.86,9),(2.06,14),(2.16,26),(2.46,34),(6.1,121)]
+def guino(t,d):
+    c=clip('KB'); p=float(np.interp(t,*zip(*GK)))
+    im=bridge()[int(round((p-14)/12*8))] if 14<p<26 else c.at(p/c.fps)
+    return cam(im,1.0+.045*ease(t/d),.5,.30)
+RAMP=np.clip((YY0:=np.arange(H,dtype=np.float32)-800)/260,0,1); RAMP=(RAMP*RAMP*(3-2*RAMP))[:,None,None]
 S=[(0,b(3),V('M1',.55,1.12,1.0,1.0)),(b(3),b(5),V('M2',.95,1.1,1.0,1.04)),(b(5),b(8),V('LY',.4,1.25,1.0,1.0)),
 (b(8),b(10),V('A1',.25,1,1.08,1.10,fy=.545)),(b(10),b(12),V('B1',.5,1.1,1.08,1.16,fy=.535))]
 for i,(k,q,s0) in enumerate((('A2','B2',.75),('A3','B3',.7),('A4','B4',.3),('A5','B5',.55))):
     z=1.22 if i==1 else 1.05; y=(.53,.5,.49,.53)[i]
     S+=[(P[i],P[i]+h,V(k,s0,1.1,z,z*1.03,fx=.5 if i!=1 else .52,fy=y)),(P[i]+h,P[i]+2*h,V(q,(.9,.7,.5,1.55)[i],1.1,z,z*1.09,fx=.5 if i!=1 else .52,fy=y))]
 S+=[(G,Wb,V('G3',.3,1.05,1.0,1.10,fy=.46)),(Wb,R,lambda t,d:cam(web(tw(t)),1.52+.05*ease(t/d),.505,.492)),
-(R,E,lambda t,d:cam(MA,1.02+.10*ease(t/d),.50,.47)),(E,END,V('E',.15,1.28,1.0,1.0))]
+(R,E,lambda t,d:cam(MA,1.02+.10*ease(t/d),.50,.47)),(E,END,guino)]
 YY,XX=np.mgrid[0:H,0:W].astype(np.float32); r=np.hypot((XX-W/2)/(W/2),(YY-H/2)/(H/2))/1.414; VG=(1-.34*np.clip(r-.4,0,1)**1.5*2).clip(.6,1)[...,None]
 ENDC=np.array(Image.open('END.png').convert('RGBA')); EC=E+3.55
 SI={}
@@ -98,7 +113,7 @@ def frame(t):
     if n:
         x*=1+.9*max(0,1-hit/.13)**2
         x=over(x,NUM[n[0]],min(1,hit/.14))
-    if t>=EC-.35: x*=1-.42*ease((t-EC+.35)/.6)
+    if t>=EC-.35: x*=1-(.10+.58*RAMP)*ease((t-EC+.35)/.6)
     if t>=EC: x=over(x,ENDC,ease((t-EC)/.45))
     for w,p,q in SUB:
         if p<=t<q: k=min(1,(t-p)/.08); x=over(x,subimg(w),.45+.55*k)
@@ -111,6 +126,6 @@ if __name__=='__main__':
         while len(fr)%6: fr.append(np.zeros_like(fr[0]))
         cv2.imwrite('still.jpg',np.vstack([np.hstack(fr[i:i+6]) for i in range(0,len(fr),6)])); print([round(s[0],2) for s in S],round(END,2),round(EC,2))
     else:
-        p=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r {FPS} -i - -c:v libx264 -preset medium -crf 15 -pix_fmt yuv420p base.mp4',shell=True,stdin=subprocess.PIPE)
-        for i in range(int(END*FPS)): p.stdin.write(frame(i/FPS).tobytes())
+        p=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r {FPS} -i - -c:v libx264 -preset medium -crf 15 -pix_fmt yuv420p {sys.argv[3] if len(sys.argv)>3 else "base.mp4"}',shell=True,stdin=subprocess.PIPE)
+        for i in range(int(sys.argv[2]) if len(sys.argv)>2 else 0,int(END*FPS)): p.stdin.write(frame(i/FPS).tobytes())
         p.stdin.close(); p.wait(); print('ok',END)
