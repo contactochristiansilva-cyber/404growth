@@ -1678,6 +1678,7 @@ Cualquier animación, título o gráfico con fondo transparente se entrega SIEMP
   - Subir vídeos al Administrador de anuncios desde Chrome: el `input` de archivo se crea al pulsar «Subir» y desaparece; se intercepta `HTMLInputElement.prototype.click` para dejarlo en la página y se usa `file_upload` (menos de 10 MB por llamada y solo archivos de `/mnt/user-data/uploads`, pasados por el Mac con `device_commit_files` + `device_stage_files`). Las versiones de 9 MB están en `~/Downloads/404growth-subir/anuncios-meta/`.
 
 - **Presupuesto a 10 €/día desde el 29/12/2026 a las 00:00 (Chris, 28/12):** la campaña activa es «Intenso · Ventas · Navidad 2026 · v2 (A1, A5, A6)», con el presupuesto en la campaña (20 €/día hasta entonces). Lo baja la regla de Meta «Intenso · 29/12 00:00 · Bajar presupuesto a 10 €» (id 1487902932814810: −50 %, mínimo 10 €, entre las 0:00 y la 1:00). Se repite cada noche, así que el 29/12, ya con el presupuesto en 10 €, se desactivó (no está borrada: no volver a activarla).
+- **A7 «Nunca digo la verdad» (30/12/2026):** la variante A con «El nuestro» entra el 31/12 a las 00:00 en el mismo conjunto de la v2, con su propia fecha de inicio, y sale A5 (hombre: 5 € gastados y 0 compras). Quedan A1, A6 y A7. Detalle en `tools/intenso-ads/meta/campana-7dic.md`.
 
 ## Intenso · perfume de bienvenida (10/12/2026)
 

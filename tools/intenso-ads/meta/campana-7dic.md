@@ -49,3 +49,13 @@ Envío gratis desde 59 € y 2 decants de regalo en cada pedido.»
 - Titular: «Nº 187 · 100 ml por 16,95 €»
 - Descripción: «Envío gratis desde 59 €»
 - Botón: Comprar
+
+## A7 · Nunca digo la verdad (30/12/2026, entra el 31/12 a las 00:00)
+
+- Chris eligió la variante A con «El nuestro» y pidió lanzarla sin perder lo aprendido por la v2: no se duplica la campaña. A7 se añade al mismo conjunto de «Intenso · Ventas · Navidad 2026 · v2» y sale **A5** (hombre), apagado el 30/12 sobre las 11:35.
+- Cifras de la v2 hasta el 29/12: A1, 239,89 €, 7 compras, 501,30 €, ROAS 2,09; A6, 72,84 €, 3 compras, 101,40 €, ROAS 1,39; A5, 5,04 €, 13 clics, 0 compras (Meta casi no le dio presupuesto: no está demostrado que sea malo).
+- Vídeo: `verdad/v4/meta.sh` (1080p, 6,3 Mbps a dos pasadas, 39 MB). Destino, la portada; `utm_content=a7-nunca-digo-la-verdad` y `utm_campaign=navidad26`.
+- Texto: «Siempre me preguntan qué perfume llevo. Y nunca digo la verdad. 🤫 / Escribe tu perfume favorito en el buscador de intensofragancias.com y encuentra el nuestro en segundos. Desde 11,95 €. / En tu primer pedido te regalamos un perfume de 30 ml. Envío gratis desde 59 € y 2 decants de regalo en cada pedido.» Título «Escribe tu perfume favorito», descripción «Envío gratis desde 59 €», botón Comprar.
+- **Un anuncio puede tener su propia fecha de inicio:** formulario del anuncio › «Mostrar más opciones de configuración» › Programación › Editar. No hacen falta reglas automáticas para que entre a una hora.
+- Al duplicar un anuncio, Meta vuelve a encender cosas: recomendaciones del primer cuadro, collage, secuencia, colección, película de vídeo y enlaces a sitios (se apagan en «Opciones de visualización del formato»), y desmarca la casilla de IA.
+- Subir el vídeo: trozos de 3,7 MB con `file_upload` a un `input` propio, se unen en la página (comprobando el SHA-256) y se entregan al `input` de Meta, capturado al interceptar `HTMLInputElement.prototype.click`.
